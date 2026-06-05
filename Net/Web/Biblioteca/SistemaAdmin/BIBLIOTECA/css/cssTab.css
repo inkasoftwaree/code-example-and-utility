@@ -1,0 +1,51 @@
+﻿ 
+	
+	#tabmenu {
+		color: #000;
+		border-bottom: 2px solid black;
+		margin: 12px 0px 0px 0px;
+		padding: 0px;
+		z-index: 1;
+		padding-left: 10px }
+ 
+	#tabmenu li {
+		display: inline;
+		overflow: hidden;
+		list-style-type: none; }
+ 
+	#tabmenu a, a.active
+{
+    color: #336699;
+    background: #b3def8;
+    font: bold 12pt Verdana, Arial, sans-serif;
+    border: 2px solid black;
+    padding: 2px 5px 0px 5px;
+    margin: 0px;
+    text-decoration: none;
+}
+ 
+	#tabmenu a.active
+{
+    
+    color: #336699;
+    font-size: 13pt;
+    background: #FFFFFF;
+    border-bottom: 3px solid #ABAD85;
+    border-bottom-color: #FFFFFF;
+}
+ 
+	#tabmenu a:hover {
+		color: #fff;
+		background: #ADC09F; }
+ 
+	#tabmenu a:visited {
+		color: #336699; }
+ 
+	#tabmenu a.active:hover
+{
+    
+    background: #FFFFFF;
+    color: #336699;
+}
+ 
+	

@@ -1,0 +1,45 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Razor">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AddRazorSupportForMvc>true</AddRazorSupportForMvc>
+    <SignAssembly>false</SignAssembly>
+    <AssemblyName>$(MSBuildProjectName)</AssemblyName>
+    <RootNamespace>$(MSBuildProjectName.Replace(" ", "_"))</RootNamespace>
+    <Title>Compartido Proyecto Elección</Title>
+    <Version>1.0.7</Version>
+    <Company>Jurado Nacional de Elecciones</Company>
+    <Authors>Jonatan Abregu Chalco</Authors>
+    <PackageId>ResxElec</PackageId>
+  </PropertyGroup>
+
+
+ 
+  <ItemGroup>
+    <Compile Remove="UIConfigureOptions.cs" />
+  </ItemGroup>
+
+
+
+
+  <ItemGroup>
+    <ProjectReference Include="..\Eleccio.Implement\Eleccion.Implement.csproj" />
+    <ProjectReference Include="..\Eleccion.Entity\Eleccion.Model.csproj" />
+    <ProjectReference Include="..\Eleccion.Utility\Eleccion.Utility.csproj" />
+  </ItemGroup>
+
+
+
+
+  <ItemGroup>
+    <Folder Include="wwwroot\assetscustom\js\area\" />
+  </ItemGroup>
+
+
+  
+
+ 
+  
+</Project>

@@ -1,0 +1,43 @@
+Cantidad de Expedientes Por abogados:
+
+SELECT     COUNT(Expediente.codigo) AS cantidad, Personal.nombre + ' ' + Personal.apellidop + ' ' + Personal.apellidom AS Abogado
+FROM         Expediente LEFT OUTER JOIN
+                      Personal ON Expediente.idresponsable = Personal.codigo
+GROUP BY Expediente.idresponsable, Personal.nombre, Personal.apellidop, Personal.apellidom
+ORDER BY Personal.nombre
+
+
+Cantidad de Expedientes Por Materia:
+
+SELECT     COUNT(Expediente.codigo) AS Cantidad, TipoMateria.nombre AS materia
+FROM         Expediente LEFT OUTER JOIN
+                      TipoMateria ON Expediente.idmateria = TipoMateria.codigo LEFT OUTER JOIN
+                      TipoExpediente ON Expediente.idtipo = TipoExpediente.codigo
+WHERE     (TipoExpediente.expediente = '1')
+GROUP BY Expediente.idmateria, TipoMateria.nombre
+ORDER BY TipoMateria.nombre
+
+
+Cantidad de Expedientes Por Abogado y Materia:
+
+SELECT     COUNT(Expediente.codigo) AS Cantidad, Personal.nombre + ' ' + Personal.apellidop + ' ' + Personal.apellidom AS Abogado, 
+                      TipoMateria.nombre AS materia
+FROM         Expediente LEFT OUTER JOIN
+                      Personal ON Expediente.idresponsable = Personal.codigo LEFT OUTER JOIN
+                      TipoMateria ON Expediente.idmateria = TipoMateria.codigo
+GROUP BY Expediente.idresponsable, Personal.nombre, Personal.apellidop, Personal.apellidom, TipoMateria.nombre
+ORDER BY Personal.nombre, TipoMateria.nombre
+
+
+Cantidad de Expedientes Por Abogado y Materia y estado:
+
+
+SELECT     COUNT(Expediente.codigo) AS cantidad, Personal.nombre + ' ' + Personal.apellidop + ' ' + Personal.apellidom AS Abogado, 
+                      TipoMateria.nombre AS materia, Estado.nombre As estado
+FROM         Expediente LEFT OUTER JOIN
+                      Personal ON Expediente.idresponsable = Personal.codigo LEFT OUTER JOIN
+                      TipoMateria ON Expediente.idmateria = TipoMateria.codigo
+LEFT OUTER JOIN
+                     Estado ON Expediente.idestado = Estado.codigo
+GROUP BY Expediente.idresponsable, Personal.nombre, Personal.apellidop, Personal.apellidom, TipoMateria.nombre,  Estado.nombre
+ORDER BY Personal.nombre, TipoMateria.nombre, Estado.nombre

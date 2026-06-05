@@ -1,0 +1,49 @@
+@model Paging<TachaModel>
+@{
+    Layout = null;
+}
+@await Html.PartialAsync("~/Views/General/ProblemDetails.cshtml")
+@if (Model.Any())
+{
+    <div mz-grid="head">
+        <div class="col-md-2">Tipo tacha</div>
+        <div class="col-md-1">Lista</div>
+        <div class="col-md-5">Nombre Candidato</div>
+        <div class="col-md-3">Motivo tacha</div>
+        <div class="col-md-1"></div>
+    </div>
+    @foreach (TachaModel item in Model)
+    {
+        <div mz-grid="body" scope="row">
+            <div class="d-md-none d-lg-none d-xl-none d-sm-block col-3 col-sm-3"> Tipo tacha</div>
+            <div class="col-9 col-sm-9 col-md-2">
+                @item.TXTIPOTACHA
+            </div>
+            <div class="d-md-none d-lg-none d-xl-none d-sm-block col-3 col-sm-3"> Lista</div>
+            <div class="col-9 col-sm-9 col-md-1">
+                @item.NUORDEN
+            </div>
+            <div class="d-md-none d-lg-none d-xl-none d-sm-block col-3 col-sm-3"> Nombre Candidato</div>
+            <div class="col-9 col-sm-9 col-md-5">
+                @item.TxNombreCompleto
+            </div>
+            <div class="d-md-none d-lg-none d-xl-none d-sm-block col-3 col-sm-3"> Motivo tacha</div>
+            <div class="col-7 col-sm-7 col-md-3">
+                @if(item.IDTIPOTACHA ==1){
+                    @item.TXMOTIVOLISTA
+                }else{
+                    @item.TXMOTIVOCANDIDATO
+                }
+            </div>
+            <div class="col-sm-2 col-2 col-md-1">
+                <div is="mz-menu" data-mz-nmspc="tacha">
+                    <ul>
+                        <li skin="edit"><a data-codigo='@Html2.Codigo(new {  item.IDTACHA, IdEstadoPagina = Enu.EstadoPagina.Edicion})'></a></li>
+                        <li skin="delete"><a data-codigo='@Html2.Codigo(new {  item.IDTACHA })'></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    }
+}
+@Model.Pager()

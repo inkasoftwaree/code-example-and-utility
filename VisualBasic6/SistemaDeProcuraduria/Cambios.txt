@@ -1,0 +1,22 @@
+aumentar en CONFIGURACION :
+17
+
+
+aumentar en Personal:
+2	codigo	smallint	2	0
+0	orden	smallint	2	1
+0	nombre	nvarchar	50	1
+0	apellidop	nvarchar	50	1
+0	apellidom	nvarchar	50	1
+0	le	char	8	1
+0	idarea	smallint	2	1
+0	usuario	nvarchar	20	1
+0	clave	char	10	1
+0	pconfiguracion	bit	1	1
+0	ppersonal	bit	1	1
+0	pedita	bit	1	1
+0	pelimina	bit	1	1
+0	pgraba	bit	1	1
+0	pcambio	bit	1	1
+0	pacceso	bit	1	1
+1	pmensaje	bit	1	1

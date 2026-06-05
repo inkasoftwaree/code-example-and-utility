@@ -1,0 +1,5 @@
+***MENUGROUP=JONATAN
+***POP1
+[&Ejecutar]
+[Dibujar &Dpl]^C^C-VBALOAD c:/Com/Dpl.dvb;-VBARUN Module1.Ejecutar;VBAUNLOAD c:/Com/Dpl.dvb;
+[Dibujar &Limite Plastico]^C^C-VBALOAD c:/Com/LimitesPlastico.dvb;-VBARUN Module1.Ejecutar;VBAUNLOAD c:/Com/LimitesPlastico.dvb;

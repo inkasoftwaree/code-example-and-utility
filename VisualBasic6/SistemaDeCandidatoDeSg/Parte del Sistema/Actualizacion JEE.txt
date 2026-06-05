@@ -1,0 +1,63 @@
+UPDATE    dbo.Lista
+SET              idjurado = provincia.idjurado
+FROM         lista, provincia
+WHERE     (lista.idprovincia = provincia.codigo)
+
+UPDATE    dbo.Lista
+SET              idjurado = provincia.idjurado
+FROM         lista, provincia
+WHERE     (lista.idregion = provincia.idregion) AND Lista.idtipo = 1 AND provincia.capital = 1
+
+para los distritos de Lima:
+UPDATE    lista
+SET              lista.idjurado = distrito.idjurado
+FROM         lista, distrito
+WHERE     lista.iddistrito = distrito.codigo AND lista.idtipo = 3 AND lista.idprovincia = 135
+
+Lista provincial Lima:
+UPDATE    Lista
+SET       Lista.idjurado = 83
+FROM      Lista
+WHERE     Lista.idtipo = 2 AND lista.idprovincia = 135
+
+**********************************************************************
+
+Actualizacion Organizacion JEE
+
+UPDATE    organizacion
+SET              organizacion.idjurado = provincia.idjurado
+FROM         organizacion, provincia
+WHERE     (organizacion.idprovincia = provincia.codigo)
+
+UPDATE    organizacion
+SET              organizacion.idjurado = provincia.idjurado
+FROM         organizacion, provincia
+WHERE     (organizacion.idregion = provincia.idregion) AND organizacion.idtipo = 2 AND provincia.capital = 1
+
+UPDATE    organizacion
+SET              organizacion.idjurado = distrito.idjurado
+FROM         organizacion, distrito
+WHERE     (organizacion.iddistrito = distrito.codigo) AND organizacion.idtipo = 4 AND organizacion.idprovincia = 135
+
+provincial de Lima el codigo es 83
+
+***************************************************************************
+Listas sin candidatos
+SELECT     *
+FROM         dbo.Lista
+WHERE     (codigo NOT IN
+                          (SELECT     idlista
+                           FROM          candidato))
+
+SELECT     *
+FROM         dbo.Lista
+WHERE     (idjurado = 0) OR
+                      (idjurado IS NULL)
+
+identificadodr de usuario de listas
+SELECT     *
+FROM         dbo.Lista LEFT OUTER JOIN
+                      dbo.Usuario ON dbo.Lista.ingreso = dbo.Usuario.codigo
+WHERE     (dbo.Lista.codigo = 9650)
+
+'lsita cuyos candidatos no los que nu tinene nuemros

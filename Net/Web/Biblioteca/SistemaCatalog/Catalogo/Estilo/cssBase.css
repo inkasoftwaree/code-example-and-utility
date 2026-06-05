@@ -1,0 +1,344 @@
+﻿body
+{
+	margin: 0,0,0,0;
+}
+/*Estados de los Links cuando se pasa el Mouse*/
+a:focus {
+	color: #00CC00;
+	text-decoration: none;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+a:link {
+	color: #0066FF;
+	text-decoration: none;
+	font-family: Arial, Helvetica, sans-serif;
+}
+a:visited {
+	color: #cc0033;
+	text-decoration: none;	
+}
+a:hover {text-decoration:none;}
+a:active {
+	color: #996633;
+}
+/*Fin Estados de los Links cuando se pasa el Mouse */
+/*Border de los imagenes*/
+img
+{
+	border: none;
+}
+/*Fin Border de los imagenes*/
+
+
+.DataItems
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: Black;
+}
+
+
+/*input 2009*/
+.text, .texthora, .textfecha, .textnumerico, .texthorarequerido, .textfecharequerido, .textnumericorequerido, .textrequerido, .textpais, .texteditorial
+{
+	font-family: sans-serif, Arial, Verdana;
+	font-size: 10pt;
+	border-style: inset;
+	border-width: 2px;
+}
+.select .selectrequerido
+{
+	font-family: sans-serif, Arial, Verdana;
+	font-size: 10pt;
+}
+
+.link_btn
+{
+	border-style: none;
+	color: #0000FF;
+	text-decoration: underline;
+	cursor: hand;
+	background-color: transparent;
+}
+
+.submit
+{
+	border-bottom: #f2ad48 4px solid;
+	border-left: #f2ad48 4px solid;
+	text-transform: none;
+	background-color: #f2961b;
+	font-family: sans-serif, Arial, Verdana;
+	color: #ffffff;
+	font-size: 11pt;
+	border-top: #f2ad48 4px solid;
+	cursor: hand;
+	font-weight: normal;
+	border-right: #f2ad48 4px solid;
+}
+/*input 2009*/
+
+
+
+#p_Bienvenida
+{
+	font-size: 24px;
+	font-family: Arial;
+}
+
+
+
+/*Estilos de los contenidos */
+#divTitulo800, #divTitulo100por, #divBotones100por, #divBotones800, #divContenido100por, #divContenido800
+{
+	background-color: #d3d2d3;
+	font-size: 15pt;
+	font-weight: bold;
+	border-width: 1px;
+	border-style: outset;
+	padding: 2px;
+	height: auto;
+	margin: 0 auto;
+	text-align: center;
+	font-family: sans-serif, Arial, Verdana;
+}
+
+#divTitulo100por, #divBotones100por, #divContenido100por
+{
+	width: 100%;
+}
+#divTitulo800, #divBotones800, #divContenido800
+{
+	width: 800px;
+}
+
+
+#divBotones100por, #divBotones800
+{
+	height: 30px;
+	text-align: left;
+}
+
+#divContenido100por, #divContenido800
+{
+	vertical-align: text-top;
+	background-color: #FFFFFF;
+	text-align: left;
+}
+/*Fin Estilos de los contenidos*/
+
+/*Fondo de todas las paginas*/
+#Fondo
+{
+	border-bottom: 0px;
+	text-align: center;
+	border-left: 0px;
+	padding-bottom: 1px;
+	padding-left: 1px;
+	width: 100%;
+	padding-right: 1px;
+	background: url(../imagenes/fondo_catalogo.jpg) #b3def8;
+	height: 100%;
+	border-top: 0px;
+	border-right: 0px;
+	padding-top: 1px;
+}
+#Fondo td
+{
+	vertical-align: top;
+}
+/*Fin Fondo de todas las paginas*/
+
+#pError
+{
+	font-size: 12pt;
+	color: red;
+	font-family: Arial;
+	background-color: white;
+}
+
+#EncabezadoPagina
+{
+	text-align: center;
+}
+#EncabezadoPagina span
+{
+	height: 0px;
+}
+
+/*DataGrid*/
+.GridHeader
+{
+	border: #ffffff 1px solid;
+	padding: 3px;
+	font-size: 11pt;
+	color: #ffffff;
+	font-family: sans-serif, Arial, Helvetica;
+	background-color: #336699;
+	font-weight:bold;
+	text-align: center;
+}
+
+.GridFooter
+{
+	font-family: sans-serif, Arial, Helvetica;
+	color: #000000;
+	background-color: #eeeee6;
+	padding: 5px;
+	font-size: 10pt;
+	border: 0px;
+}
+
+.GridItem
+{
+	background-color: #D3DCE7;
+	font-family: sans-serif, Arial, Helvetica;
+	font-size: 11pt;
+	font-weight: normal;
+	color: #000000;
+	text-decoration: none;
+	border: 1px solid #fff;
+	padding: 3px;
+}
+.GridAltItem
+{
+	background-color: #ffffff;
+	font-family: sans-serif, Arial, Helvetica;
+	font-size: 11pt;
+	font-weight: normal;
+	color: #000000;
+	text-decoration: none;
+	border: 1px solid #fff;
+	padding: 3px;
+}
+
+.GridPager
+{
+	background-color: #FFFFFF;
+	font-family: sans-serif, Arial, Helvetica;
+	font-size: 11pt;
+	font-weight: normal;
+	color: #000000;
+	border: 1px solid #C0C0C0;
+	padding: 3px;
+	text-align: center;
+}
+
+.GridDataEmpty
+{
+	background-color: #d3e3f3;
+	font-family: sans-serif, Arial, Helvetica;
+	font-size: 14pt;
+	font-weight: normal;
+	color: #2894FF;
+	border: 1px solid #fff;
+	padding: 3px;
+	text-align: center;
+}
+
+.GridCaption  caption
+{
+	background-color:#d3d2d3;
+	font-size: 13pt;
+	font-weight: bold;
+	border-width: 1px;
+	border-style: outset;
+	padding: 2px;
+	height: auto;
+	margin:0 auto;
+	text-align:center;
+	font-family: sans-serif, Arial, Verdana;
+	
+}
+/*Fin DataGrid*/
+/*******************tabla comun**********/
+.tbl
+{
+	text-align: left;
+	border-collapse: collapse;
+	border: 0px;
+	width: 100%;
+}
+
+.tbl tbody td
+{
+	margin: 0px;
+	font-weight: normal;
+	padding: 3px;
+	border: 1px solid #666666;
+	background-color: #FFFFFF;
+	font-family: sans-serif, Arial, Helvetica;
+	color: #000000;
+	font-size: 12pt;
+}
+
+
+.tbl tbody th
+{
+	border-bottom: #ffffff 1px solid;
+	text-align: left;
+	border-left: #ffffff 1px solid;
+	padding-bottom: 3px;
+	background-color: #f2961b;
+	padding-left: 3px;
+	padding-right: 3px;
+	font-family: sans-serif, Arial, Helvetica;
+	color: #ffffff;
+	font-size: 12pt;
+	border-top: #ffffff 1px solid;
+	font-weight: normal;
+	border-right: #ffffff 1px solid;
+	padding-top: 3px;
+}
+.tbl caption
+{
+	background-color:#d3d2d3;
+	font-size: 13pt;
+	font-weight: bold;
+	border-width: 1px;
+	border-style: outset;
+	padding: 2px;
+	height: auto;
+	margin:0 auto;
+	text-align:center;
+	font-family: sans-serif, Arial, Verdana;
+		
+}
+
+.tbl thead td
+{
+	border: #336699 1px solid;
+	padding: 3px;
+	font-weight: bold;
+	font-size: 12pt;
+	color: #336699;
+	font-family: sans-serif, Arial, Helvetica;
+	background-color: #ffffff;
+	text-align: center;
+}
+
+.tbl thead th
+{
+	border: #ffffff 1px solid;
+	font-size: 12pt;
+	color: #ffffff;	
+	font-family: sans-serif, Arial, Helvetica;
+	background-color: #336699;
+	text-align: center;
+	font-weight:bold;
+	padding: 3px;
+}
+.tbl tfoot td
+{
+	border: 0px;
+	padding: 5px;
+	font-size: 12pt;
+	background: none transparent scroll repeat 0% 0%;
+	vertical-align: bottom;
+	font-family: sans-serif, Arial, Helvetica;
+	height: 45px;
+	text-align: center;
+}
+/*******************fin tabla comun**********/
+.error{font-family: sans-serif, Arial, Verdana; border-collapse:collapse; border:1px solid #FEE8D8; padding-left:25px; margin:0px; text-align:left; color:#F00; line-height:22px;  font-size:9pt; background:url(../imagenes/error.jpg) left center no-repeat; background-color:#FFFFF2}
+.ok{font-family: sans-serif, Arial, Verdana;  border-collapse:collapse; border:1px solid #BFFFD1; padding-left:25px; margin:0px; text-align:left; color:#090; line-height:22px;  font-size:9pt; background:url(../imagenes/ok.jpg) left center no-repeat; background-color:#DFFFE8}

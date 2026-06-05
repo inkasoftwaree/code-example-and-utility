@@ -1,0 +1,30 @@
+@model Paging<ListaModel>
+@{
+    Layout = null;
+}
+@await Html.PartialAsync("~/Views/General/ProblemDetails.cshtml")
+@if (Model.Any())
+{
+    <div mz-grid="head">
+        <div class="col-md-2">Número</div>
+    </div>
+    @foreach (ListaModel item in Model)
+    {
+        <div mz-grid="body" scope="row">
+            <div class="d-md-none d-lg-none d-xl-none d-sm-block col-3 col-sm-3"> Número</div>
+            <div class="col-1 col-sm-2 col-md-1">
+               @Html2.StateRow(item.IdEstReg)  @item.NUORDEN
+            </div>
+            <div class="col-sm-2 col-2 col-md-1">
+                <div is="mz-menu" data-mz-nmspc="lista">
+                    <ul>
+                        <li skin="edit"><a data-codigo='@Html2.Codigo(new {  item.IDLISTA, IdEstadoPagina = Enu.EstadoPagina.Edicion})'></a></li>
+                        <li skin="check"><a data-codigo='@Html2.Codigo(new { item.IDLISTA, item.IdEstReg})'></a></li>
+                        <li skin="delete"><a data-codigo='@Html2.Codigo(new {  item.IDLISTA })'></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    }
+}
+@Model.Pager()

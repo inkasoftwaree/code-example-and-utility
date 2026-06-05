@@ -1,0 +1,24 @@
+@model ListaModel
+@{
+    Layout = null;
+}
+@await Component.InvokeAsync("ModalPageTitle", new TitleModalModel()
+{
+    TxTitle = "Lista de Candidatos",
+    TxDescription = "Mantenimiento de Lista de Candidatos"    
+})
+@await Html.PartialAsync("~/Views/General/ProblemDetails.cshtml")
+<form id='FrmListaGetById' data-codigo='@Html2.Codigo(new {Model.IDLISTA, Model.IDELECCION, Model.IdEstadoPagina })'>
+    <div class="row mb-3">
+        <label class="col-md-5 form-label required" for="NUORDEN">Número de Lista:</label>
+        <div class="col-xl-7 col-lg-7 col-md-7">
+            <input type="number" class="form-control" id="NUORDEN" name="NUORDEN" value="@Model.NUORDEN" required="required" />
+        </div>
+    </div>
+    <div class="separator separator-dashed my-6"></div>
+    @if (Model.IdEstadoPagina == Enu.EstadoPagina.Edicion)
+    {
+
+        <div id="Inject@("Candidato")Container" class="pt-2"></div>
+    }
+</form>

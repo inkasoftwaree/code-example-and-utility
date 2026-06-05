@@ -1,0 +1,58 @@
+﻿@model EleccionModel
+@{
+    ViewBag.Title = "Votación - Principal";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+@*@{
+    
+    
+     ContentModel Content = new()
+    {
+        Id = "Principal",
+        Title = new() { TxTitle = "Principal" },
+        //Toolbar = new()
+        //{
+        //   // Filter = new()
+        //}
+    };
+    ViewBag.Content = Content;
+}*@
+
+@if(Model.ListaLst !=null){
+
+    <div data-kt-buttons="true">
+        @foreach (ListaModel item in Model.ListaLst ){
+            <label class="btn btn-outline btn-outline-dashed btn-active-light-primary d-flex flex-stack text-start p-6 mb-5">
+                <!--end::Description-->
+                <div class="d-flex align-items-center me-2">
+                    <!--begin::Radio-->
+                    <div class="form-check form-check-custom form-check-solid form-check-primary me-6">
+                        <input class="form-check-input" type="radio" name="lista" value="@item.IDLISTA" />
+                    </div>
+                    <!--end::Radio-->
+                    <!--begin::Info-->
+                    <div class="flex-grow-1">
+                        <h2 class="d-flex align-items-center fs-3 fw-bold flex-wrap">
+                            Lista @item.NUORDEN
+                        </h2>
+                        <div class="fw-semibold opacity-50">
+                            Lista @item.NUORDEN
+                        </div>
+                    </div>
+                    <!--end::Info-->
+                </div>
+                <!--end::Description-->
+                <!--begin::Price-->
+                <div class="ms-5">
+                    <button type="button" data-codigo='@Html2.Codigo(new {item.IDELECCION, item.IDLISTA})' skin="preview" is="mz-button">Ver Candidatos</button>
+                </div>
+                <!--end::Price-->
+            </label>
+
+        }
+    </div>
+    <button id="BtnEnterLogin" size="lg" skin="accept" is="mz-button">Votar</button>    
+
+}

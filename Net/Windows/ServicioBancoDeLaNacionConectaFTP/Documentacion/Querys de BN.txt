@@ -1,0 +1,36 @@
+select sum(nu_importe) from tbl_detalle_data where id_proceso = 23
+
+select count(*) from tbl_detalle_data where id_proceso = 2
+
+select dd.id_tributo, sum(dd.nu_importe)*ct.nu_comision/100 
+from tbl_detalle_data dd, trf_tributo tr, trf_comision_tributo ct 
+where dd.id_proceso = 23 and
+tr.id_tributo = dd.id_tributo and ct.id_tributo = tr.id_tributo and ct.tx_fecha_inicio = (select max(c.tx_fecha_inicio) from trf_comision_tributo c where c.id_tributo = ct.id_tributo)
+
+group by dd.id_tributo, ct.nu_comision
+
+select sum(nu_total_ingreso) from tbl_resumen_dia where tx_fecha_mov = '20050119'
+
+
+select sum(nu_importe) from tbl_detalle_data_tmp
+select count(*) from tbl_detalle_data_tmp
+
+
+delete from tbl_detalle_data_tmp
+
+
+insert into TBL_DETALLE_DATA
+(ID_PROCESO, ID_DETALLE, ID_TIP_DOC,ID_TRIBUTO,TX_NUMDOC, NU_IMPORTE,TX_FECHA_MOV,TX_HORA_MOV)
+(select 1, NU_CORRELATIVO, ID_TIP_DOC,ID_TRIBUTO,TX_NUMDOC, NU_IMPORTE,TX_FECHA_MOV,TX_HORA_MOV from TBL_DETALLE_DATA_TMP);
+
+
+select max(id_proceso) from tbl_proceso
+
+call PKG_VALIDACIONES.sp_copia_data()
+
+call PKG_VALIDACIONES.sp_calcula_resumen()
+
+delete from tbl_resumen_dia where tx_fecha_mov = '20041202'
+
+
+

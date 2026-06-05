@@ -1,0 +1,124 @@
+﻿@model Tuple<IEnumerable<ModuloUsuarioModel>, PaginaModel, SubPaginaModel, string>;
+@{ Layout = null;
+
+    IEnumerable<ModuloUsuarioModel> ModuloList = Model.Item1;
+    PaginaModel PaginaSeleccionada = Model.Item2;
+    SubPaginaModel SubPaginaSeleccionada = Model.Item3;
+    string UrlServerAndApp = Model.Item4; 
+}
+<!--begin::Menu wrapper-->
+<div class="header-menu align-items-stretch" data-kt-drawer="true" data-kt-drawer-name="header-menu" data-kt-drawer-activate="{default: true, lg: false}" data-kt-drawer-overlay="true" data-kt-drawer-width="{default:'200px', '300px': '250px'}" data-kt-drawer-direction="end" data-kt-drawer-toggle="#kt_header_menu_mobile_toggle" data-kt-place="true" data-kt-place-mode="prepend" data-kt-place-parent="{default: '#kt_body', lg: '#kt_header_nav'}">
+    <!--begin::Menu-->
+    <div class="menu menu-lg-rounded menu-column menu-lg-row menu-state-bg menu-title-gray-700 menu-state-title-primary menu-state-icon-primary menu-state-bullet-primary menu-arrow-gray-400 fw-bold my-5 my-lg-0 align-items-stretch" id="#kt_header_menu" data-kt-menu="true">
+
+        <div class="menu-item me-lg-1">
+            <a class="menu-link py-3" href="@string.Concat(UrlServerAndApp, "Home/Index")">
+                <span class="menu-title" is="mz-span" zlang="layout.header.startMenu" >Inicio</span>
+            </a>
+        </div>
+
+        @foreach (ModuloUsuarioModel Modulo in ModuloList.AsNotNull())
+        {
+            string ClassBottomStart = null;
+
+            @foreach (MenuModel Menu in Modulo.MenuCol.AsNotNull())
+            {
+                if (PaginaSeleccionada != null)
+                {
+                    PaginaModel Ptmp = Menu.PaginalCol.FirstOrDefault(x => x.IdPagina == PaginaSeleccionada.IdPagina);
+                    if (Ptmp != null)
+                    {
+                        ClassBottomStart = " here show";
+
+                    }
+                }
+            }
+
+            <div data-kt-menu-trigger="click" data-kt-menu-placement="bottom-start" class="menu-item @ClassBottomStart menu-lg-down-accordion me-lg-1">
+                @*menu-item here show menu-lg-down-accordion me-lg-1 menu-dropdown*@
+                <span class="menu-link py-3">
+                    <span class="menu-title">@Modulo.TxModulo</span>
+                    <span class="menu-arrow d-lg-none"></span>
+                </span>
+                <div class="menu-sub menu-sub-lg-down-accordion menu-sub-lg-dropdown menu-rounded-0 py-lg-4 w-lg-225px">
+                    @foreach (MenuModel Menu in Modulo.MenuCol.AsNotNull())
+                    {
+
+
+                        string ClassDataKtMenuTrigger = null;
+                        if (PaginaSeleccionada != null)
+                        {
+                            PaginaModel Ptmp = Menu.PaginalCol.FirstOrDefault(x => x.IdPagina == PaginaSeleccionada.IdPagina);
+                            if (Ptmp != null)
+                            {
+                                ClassDataKtMenuTrigger = " here";
+
+                            }
+                        }
+                        if (SubPaginaSeleccionada != null)
+                        {
+                            //PaginaModel Ptmp hover show = Menu.PaginalCol.FirstOrDefault(x => x.NoArea == PaginaSeleccionada.NoArea && x.NoControlador == PaginaSeleccionada.NoControlador && x.NoAccion == PaginaSeleccionada.NoAccion);
+                            PaginaModel Ptmp = Menu.PaginalCol.FirstOrDefault(x => x.IdPagina == SubPaginaSeleccionada.IdPaginaPadre);
+                            if (Ptmp != null)
+                            {
+                                ClassDataKtMenuTrigger = " here";
+                            }
+                        }
+
+
+                        <div data-kt-menu-trigger="{default:'click', lg: 'hover'}" data-kt-menu-placement="right-start" class="menu-item @ClassDataKtMenuTrigger menu-lg-down-accordion">
+                            @*menu-item here menu-lg-down-accordion*@
+                            <span class="menu-link py-3">
+                                <span class="menu-icon">
+                                    <!--begin::Svg Icon | path: icons/duotone/Code/Compiling.svg-->
+                                    <span class="svg-icon svg-icon-2">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+                                            <path d="M2.56066017,10.6819805 L4.68198052,8.56066017 C5.26776695,7.97487373 6.21751442,7.97487373 6.80330086,8.56066017 L8.9246212,10.6819805 C9.51040764,11.267767 9.51040764,12.2175144 8.9246212,12.8033009 L6.80330086,14.9246212 C6.21751442,15.5104076 5.26776695,15.5104076 4.68198052,14.9246212 L2.56066017,12.8033009 C1.97487373,12.2175144 1.97487373,11.267767 2.56066017,10.6819805 Z M14.5606602,10.6819805 L16.6819805,8.56066017 C17.267767,7.97487373 18.2175144,7.97487373 18.8033009,8.56066017 L20.9246212,10.6819805 C21.5104076,11.267767 21.5104076,12.2175144 20.9246212,12.8033009 L18.8033009,14.9246212 C18.2175144,15.5104076 17.267767,15.5104076 16.6819805,14.9246212 L14.5606602,12.8033009 C13.9748737,12.2175144 13.9748737,11.267767 14.5606602,10.6819805 Z" fill="#000000" opacity="0.3" />
+                                            <path d="M8.56066017,16.6819805 L10.6819805,14.5606602 C11.267767,13.9748737 12.2175144,13.9748737 12.8033009,14.5606602 L14.9246212,16.6819805 C15.5104076,17.267767 15.5104076,18.2175144 14.9246212,18.8033009 L12.8033009,20.9246212 C12.2175144,21.5104076 11.267767,21.5104076 10.6819805,20.9246212 L8.56066017,18.8033009 C7.97487373,18.2175144 7.97487373,17.267767 8.56066017,16.6819805 Z M8.56066017,4.68198052 L10.6819805,2.56066017 C11.267767,1.97487373 12.2175144,1.97487373 12.8033009,2.56066017 L14.9246212,4.68198052 C15.5104076,5.26776695 15.5104076,6.21751442 14.9246212,6.80330086 L12.8033009,8.9246212 C12.2175144,9.51040764 11.267767,9.51040764 10.6819805,8.9246212 L8.56066017,6.80330086 C7.97487373,6.21751442 7.97487373,5.26776695 8.56066017,4.68198052 Z" fill="#000000" />
+                                        </svg>
+                                    </span>
+                                    <!--end::Svg Icon-->
+                                </span>
+                                <span class="menu-title">@Menu.TxMenu</span>
+                                <span class="menu-arrow"></span>
+                            </span>
+                            <div class='menu-sub menu-sub-lg-down-accordion menu-sub-lg-dropdown menu-active-bg py-lg-4 w-lg-225px'>
+
+                                @foreach (PaginaModel Pagina in Menu.PaginalCol.AsNotNull())
+                                {
+                                    int QtSubPagina = Pagina.SubPaginaCol.AsNotNull().Count();
+                                    if (QtSubPagina == 0)
+                                    {
+                                        if (PaginaSeleccionada == null) { PaginaSeleccionada = new(); }
+
+                                        <div class="menu-item" @(Pagina.TxDescripcion.NoNulo() ? string.Concat("title='", Pagina.TxDescripcion, "'") : "")>
+                                            <a class="menu-link @(Pagina.IdPagina == PaginaSeleccionada.IdPagina? "active":"") py-3" href="@(Pagina.TxControlador.EsNulo() ? "#" : string.Concat(UrlServerAndApp,Pagina.TxArea, "/", Pagina.TxControlador, "/", Pagina.TxAccion))">
+                                                <span class="menu-bullet">
+                                                    <span class="bullet bullet-dot"></span>
+                                                </span>
+                                                <span class="menu-title">@Pagina.TxOpcion</span>
+                                            </a>
+                                        </div>
+
+                                    }
+                                    else
+                                    {
+
+
+                                    }
+                                }
+                            </div>
+                        </div>
+
+
+
+                    }
+                </div>
+            </div>
+
+        }
+
+    </div>
+    <!--end::Menu-->
+</div>
+<!--end::Menu wrapper-->

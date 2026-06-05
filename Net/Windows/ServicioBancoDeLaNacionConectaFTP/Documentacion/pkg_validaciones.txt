@@ -1,0 +1,57 @@
+CREATE OR REPLACE package pkg_validaciones is
+type refCursor is ref cursor;
+
+procedure sp_copia_data;
+procedure sp_calcula_resumen;
+procedure sp_verif_carga(varArchivo in varchar2, varFecha in varchar2, rc out refCursor);
+
+end pkg_validaciones;
+
+
+CREATE OR REPLACE package body pkg_validaciones is
+
+procedure sp_copia_data is
+  vint_proceso number;
+begin
+
+  select max(id_proceso) into vint_proceso from tbl_proceso;
+  if vint_proceso is null then
+    vint_proceso := 1;
+  end if;
+  insert into tbl_detalle_data
+  (id_proceso, id_detalle, id_tip_doc, id_tributo, tx_numdoc, nu_importe, tx_fecha_mov, tx_hora_mov)
+  (select vint_proceso, nu_correlativo, id_tip_doc, id_tributo, tx_numdoc, nu_importe, tx_fecha_mov, tx_hora_mov from tbl_detalle_data_tmp);
+
+end sp_copia_data;
+
+procedure sp_calcula_resumen is
+  vint_proceso number;
+  vstr_fecha char(8);
+begin
+  --Obtenemos el Proceso actual
+  select max(id_proceso) into vint_proceso from tbl_proceso;
+  if vint_proceso is null then
+    vint_proceso := 1;
+  end if;
+  --Obtenemos la fecha del archivo
+  select TX_FECHA_ARCHIVO into vstr_fecha from tbl_proceso where id_proceso = vint_proceso;
+  --Calculamos totales de ingresos por tributo
+  insert into tbl_resumen_dia
+  (id_tributo, tx_fecha_mov, nu_total_ingreso, nu_total_abono, nu_total_cargo, nu_total_recurso)
+  (select id_tributo, vstr_fecha, sum(nu_importe), 0, 0, 0 from tbl_detalle_data where id_proceso = vint_proceso group by id_tributo);
+  --Calculamos totales de abonos por tributo
+  update tbl_resumen_dia r set r.nu_total_abono = r.nu_total_ingreso*(select c.nu_porcentaje from trf_recaudacion c, trf_tributo t where t.id_tributo = r.id_tributo and c.id_concepto = t.id_concepto and c.fg_estado = '1')/100 where r.tx_fecha_mov = vstr_fecha;
+  --Calculamos totales de cargos por tributo
+  update tbl_resumen_dia r set r.nu_total_cargo = r.nu_total_abono*(select c.nu_comision from trf_comision_tributo c where c.id_tributo = r.id_tributo and c.fg_estado = '1')/100 where r.tx_fecha_mov = vstr_fecha;
+  --Calculamos recurso por tributo
+  update tbl_resumen_dia r set r.nu_total_recurso = r.nu_total_abono - r.nu_total_cargo where r.tx_fecha_mov = vstr_fecha;
+end sp_calcula_resumen;
+
+procedure sp_verif_carga(varArchivo in varchar2, varFecha in varchar2, rc out refCursor) is
+begin
+  open rc for
+  select id_proceso as "Nro Proceso", tx_fecha_proceso as "Fecha Carga", tx_hora_proceso as "Hora Carga", tx_fecha_archivo as "Fecha Transacciones", nu_registros as "Nro Transacciones", tx_nombre_archivo as "Nombre Archivo", tx_usuario as "Usuario" 
+  from tbl_proceso where tx_nombre_archivo = varArchivo or tx_fecha_archivo = varFecha;
+end sp_verif_carga;
+
+end pkg_validaciones;

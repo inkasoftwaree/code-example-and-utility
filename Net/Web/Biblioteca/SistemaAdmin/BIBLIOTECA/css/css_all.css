@@ -1,0 +1,414 @@
+﻿body
+{
+    background-position: #E2EAF0 url("../images/fondo.gif") repeat-x;
+    margin: 0 0 0 0;
+    padding: 0;
+    font: normal 10pt sans-serif,Arial,Helvica;
+    background: #E2EAF0 url("../images/fondo.gif") repeat-x;
+}
+/*Border de los imagenes*/
+img {border:none;}
+/*Fin Border de los imagenes*/
+
+/*input 2009*/
+input[type='text'],textarea
+{
+    border: 1px solid #55AAFF;
+    font-family: sans-serif, Arial, Verdana;
+    font-size: 10pt;
+    padding:0px 2px 0px 2px;
+    height:18px;
+    width: 99%;
+}
+
+textarea { height:36px;}
+
+input[formato='buscar']
+{
+	background: url(../images/search_icon.gif) no-repeat 2px 2px;	
+	padding-left: 25px;
+	width: 50%;	
+}
+
+input[formato='autocompleta']
+{
+    background-position: 2px 2px;
+    background: url(../images/search_autocomplete.jpg) no-repeat 2px 2px;
+    background-color: #CADFFF;
+    padding-left: 35px;
+    width: 50%;
+}
+
+input[formato='fecha']
+{	
+     width:75px;
+     background: url(../images/icn_calendario.gif) no-repeat 2px 2px;
+     padding-left: 25px;
+}
+input[formato='numero'],input[formato='moneda']
+{	
+     width:50px;
+     text-align:right;
+}
+
+select
+{
+	font-family: sans-serif, Arial, Verdana;
+	font-size: 10pt;
+	 border: 1px solid #55AAFF;	 
+}
+
+.submit
+{
+	border: #538cc6 4px solid;
+	font-weight: normal;
+	font-size: 11pt;
+	text-transform: none;
+	cursor: hand;
+	color: #ffffff;
+	font-family: sans-serif, Arial, Verdana;
+	background-color: #336699;
+}
+
+label
+{
+    font-weight: normal;
+	font-size: 10pt;
+	color: #000000;
+	font-family:  sans-serif,Verdana, Garamond, Tahoma, Arial;
+	text-decoration: none;
+}
+/*input 2009*/
+
+
+
+#p_Bienvenida
+{
+	font-size:24px;
+	font-family:Arial; 	
+}
+
+
+
+/*Estilos de los contenidos */
+#divTitulo800, #divTitulo100por, #divBotones100por, #divBotones800, #divContenido100por, #divContenido800, .divBotones100por
+{
+    border-color: #3366CC;
+    background-color: #FFFFFF;
+    border-width: 0px 1px 1px 1px;
+    border-style: dotted;
+    padding: 0px;
+    height: auto;
+    margin: 0 auto;
+    font-family: sans-serif, Arial, Verdana;
+}
+
+#divTitulo100por, #divBotones100por,#divContenido100por{width:100%;}
+#divTitulo800,#divBotones800,#divContenido800{width:800px;}
+	
+	
+#divContenido100por,#divContenido800
+	{
+	vertical-align: text-top;
+	text-align:left;
+}	
+/*Fin Estilos de los contenidos*/
+	
+#EncabezadoPagina
+{
+    margin: 0 auto;
+    text-align: center;
+    width: 800px;
+    padding: 0px;
+    height: auto;
+}
+
+/*Estado Busqueda*/
+.userError{font-family: sans-serif, Arial, Verdana; border-collapse:collapse; border:1px solid #FEE8D8; padding-left:25px; margin:0px; text-align:left; color:#F00; line-height:22px;  font-size:9pt; background:url(../images/error.jpg) left center no-repeat; background-color:#FFFFF2}
+.userMsg{font-family: sans-serif, Arial, Verdana;  border-collapse:collapse; border:1px solid #BFFFD1; padding-left:25px; margin:0px; text-align:left; color:#090; line-height:22px;  font-size:9pt; background:url(../images/ok.jpg) left center no-repeat; background-color:#DFFFE8}
+.pregunta{font-family: sans-serif, Arial, Verdana;  border-collapse:collapse; border:1px solid #BFFFD1; padding-left:25px; margin:0px; text-align:left; color:#0097DF; line-height:22px;  font-size:9pt; background:url(../images/question.png) left center no-repeat; background-color:#DFFFE8}
+.errorSys{font-family: sans-serif, Arial, Verdana; border-collapse:collapse; border:1px solid #FEE8D8; padding-left:25px; margin:0px; text-align:left; color:#F00; line-height:22px;  font-size:9pt; background:url(../images/16/warning.png) left center no-repeat; background-color:#FFFFF2}
+/*Fin Estado Busqueda*/
+
+/* Botones Normales */
+a.btnNormal
+{
+    border-style: solid;
+    border-width: 1px;
+    border-color: #CCCCCC #000 #000 #CCCCCC;
+    color: #000;
+    display: block;
+    float: left;
+    margin: 0 5px 0 0;
+    background-color: #E0E7F8;
+    text-transform: uppercase;
+    font-family: sans-serif, Verdana;
+    font-size: 10px;
+    line-height: 18px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 3px 4px 2px 3px; /* Links */
+}
+
+a.btnNormal:hover
+{
+    background-color: #AABFEA;
+     border-style: solid;
+    border-width: 1px;
+   border-color: #CCCCCC #000 #000 #CCCCCC;
+    color:  #000;
+}
+
+a.btnNormal:active
+{
+    background-color: #fff;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #CCCCCC #000 #000 #CCCCCC;
+    color: #000;
+}
+
+a.btnNormal span.add{
+background:url(../images/16/add-item.gif) no-repeat 1px 1px;
+text-indent:17px;
+display:block;
+}
+a.btnNormal span.edit{
+background:url(../images/16/edit.gif) no-repeat 1px 1px;
+text-indent:17px;
+display:block;
+}
+a.btnNormal span.search{
+background:url(../images/16/search.gif) no-repeat 1px 1px;
+text-indent:17px;
+display:block;
+}
+a.btnNormal span.delete{
+background:url(../images/16/delete-item.gif) no-repeat 1px 1px;
+text-indent:17px;
+display:block;
+}
+a.btnNormal span.save{
+background:url(../images/16/save.gif) no-repeat 1px 1px;
+text-indent:17px;
+display:block;
+}
+a.btnNormal span.close{
+background:url(../images/16/close.gif) no-repeat 1px 1px;
+text-indent:17px;
+display:block;
+}
+a.btnNormal span.excel{
+background:url(../images/16/excel.gif) no-repeat 1px 1px;
+text-indent:18px;
+display:block;
+}
+a.btnNormal span.pdf{
+background:url(../images/16/pdf.gif) no-repeat 1px 1px;
+text-indent:18px;
+display:block;
+}
+a.btnNormal span.word{
+background:url(../images/16/word.gif) no-repeat 1px 1px;
+text-indent:18px;
+display:block;
+}
+a.btnNormal span.jpg{
+background:url(../images/16/jpg.gif) no-repeat 1px 1px;
+text-indent:18px;
+display:block;
+}
+a.btnNormal span.acepta{
+background:url(../images/16/ok.gif) no-repeat 1px 1px;
+text-indent:17px;
+display:block;
+}
+
+/* Fin Botones Normales */
+/* Botones para Grillas */
+a.btnGrilla
+{
+    color: #000000;
+    display: block;
+    float: left;
+    margin: 0 2px 0 0;
+    background-color: #C7D5F1;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #CCCCCC #000 #000 #CCCCCC;
+    font-family: sans-serif, Verdana;
+    font-size: 10px;
+    line-height: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 1px 2px 1px 2px; /* Links */
+}
+a.btnGrilla:hover{
+    background-color:#AABFEA;
+      border-style: solid;
+    border-width: 1px;
+    border-color: #CCCCCC #000 #000 #CCCCCC; 
+    color:#000;
+}
+a.btnGrilla:active{
+     background-color: #fff;
+     border-style: solid;
+    border-width: 1px;
+    border-color: #CCCCCC #000 #000 #CCCCCC; 
+    color: #000;
+}
+a.btnGrilla span.add{
+background:url(../images/14/add-item.gif) no-repeat 1px 1px;
+text-indent:17px;
+display:block;
+}
+a.btnGrilla span.edit{
+background:url(../images/14/edit.gif) no-repeat 1px 1px;
+text-indent:17px;
+display:block;
+}
+a.btnGrilla span.search{
+background:url(../images/14/search.gif) no-repeat 1px 1px;
+text-indent:17px;
+display:block;
+}
+a.btnGrilla span.delete{
+background:url(../images/14/delete-item.gif) no-repeat 1px 1px;
+text-indent:17px;
+display:block;
+}
+a.btnGrilla span.save{
+background:url(../images/14/save.gif) no-repeat 1px 1px;
+text-indent:17px;
+display:block;
+}
+a.btnGrilla span.acepta{
+background:url(../images/14/ok.gif) no-repeat 1px 1px;
+text-indent:17px;
+display:block;
+}
+a.btnGrilla span.cancela{
+background:url(../images/14/cancel.png) no-repeat 1px 1px;
+text-indent:17px;
+display:block;
+}
+a.btnGrilla span.detalletecnico{
+background:url(../images/14/configuration02.gif) no-repeat 1px 1px;
+text-indent:17px;
+display:block;
+}
+a.btnGrilla span.e1{
+background:url(../images/13/1.gif) no-repeat 1px 1px;
+text-indent:17px;
+display:block;
+}
+a.btnGrilla span.e0{
+background:url(../images/13/0.gif) no-repeat 1px 1px;
+text-indent:17px;
+display:block;
+}
+a.btnGrilla span.serie{
+background:url(../images/14/addressbook.gif) no-repeat 1px 1px;
+text-indent:17px;
+display:block;
+}
+
+a.btnGrilla span.PDF{
+background:url(../images/14/pdf.gif) no-repeat 1px 1px;
+text-indent:17px;
+display:block;
+}
+a.btnGrilla span.DOC, a.btnGrilla span.DOCX{
+background:url(../images/14/word.gif) no-repeat 1px 1px;
+text-indent:17px;
+display:block;
+}
+a.btnGrilla span.JPG{
+background:url(../images/14/jpg.gif) no-repeat 1px 1px;
+text-indent:17px;
+display:block;
+}
+
+/* Fin Botones para Grillas */
+/* Ventanas flotantes */
+.cargando
+{
+    position: absolute;
+    display: none;
+    border: 1px solid #5c9ccc;
+    padding: 2px;
+    background-color: #B6E9FC;
+    color: #333333;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    text-align: center;
+    z-index: 100000;
+    font-size: 10pt;
+    width:100px;
+}
+
+.VentanaAdquisicion
+{
+    position: absolute;
+    display: none;
+    border: 1px solid #5c9ccc;
+    padding: 2px;
+    background-color: #FFFFCC;
+    color: #333333;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    text-align: center;
+    z-index: 100000;
+    width: 520px;
+}
+
+
+.VentanaBuscarMaterial
+{
+    position: absolute;
+    display: none;
+    border: 1px solid #5c9ccc;
+    padding: 2px;
+    background-color: #FFFFFF;
+    color: #333333;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    text-align: center;
+    z-index: 100000;
+    width: 600px;
+}
+.VentanaDevolverMaterial
+{
+    position: absolute;
+    display: none;
+    border: 1px solid #5c9ccc;
+    padding: 2px;
+    background-color: #FFFFFF;
+    color: #333333;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    text-align: center;
+    z-index: 1;
+    width: 400px;
+}
+
+/* Fin Ventanas flotantes */
+sup
+{
+   color:Red;
+   font-size:12pt;
+}
+
+
+
+.divContador
+{
+    font-size: 9pt;
+    font-family: sans-serif;
+    font-style: italic;
+    color: #666666;
+    float:left;
+}
+

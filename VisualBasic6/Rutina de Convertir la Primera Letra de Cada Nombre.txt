@@ -1,0 +1,28 @@
+Sub Macro1()
+Dim i As Integer
+Dim Texto As String
+Dim sText As Variant
+
+i = 1
+ While Trim(Range("d" & i).Text) <> ""
+      Texto = Trim(Range("d" & i).Value)
+      
+      sText = Split(Texto, " ")
+      
+      Texto = ""
+      
+      For j = LBound(sText) To UBound(sText)
+          Texto = Texto & UCase(Left(Trim(sText(j)), 1)) & Mid(Trim(sText(j)), 2) & " "
+      Next j
+      
+      Range("e" & i).Value = Texto
+      
+      i = i + 1
+      
+  
+ Wend
+
+End Sub
+
+o lo ultim averiguado es :
+PCaracter = Trim$(StrConv("hola como estas ha", vbProperCase))

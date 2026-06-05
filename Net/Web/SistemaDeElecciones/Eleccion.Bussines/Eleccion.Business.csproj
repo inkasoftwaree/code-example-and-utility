@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>Eleccion.Business</AssemblyName>
+    <RootNamespace>Eleccion.Business</RootNamespace>
+    <Platforms>AnyCPU;x64</Platforms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Oracle.ManagedDataAccess.Core" Version="3.21.80" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Eleccion.DataAccess\Eleccion.Data.csproj" />
+    <ProjectReference Include="..\Eleccion.Entity\Eleccion.Model.csproj" />
+    <ProjectReference Include="..\Eleccion.Utility\Eleccion.Utility.csproj" />
+  </ItemGroup>
+
+
+
+</Project>

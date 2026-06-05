@@ -1,0 +1,7 @@
+ftp://200.60.75.85 Antiguo
+ftp://200.48.202.46 Nuevo
+usuario: jne
+clave: jnebn7593
+
+
+ce_caacceso03@bn.com.pe

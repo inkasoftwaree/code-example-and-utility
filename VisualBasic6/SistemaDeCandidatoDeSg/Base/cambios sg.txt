@@ -1,0 +1,11 @@
+en organizacion el campo foto convertirlo al tipo de datos image
+en tipooranizacion poner el campo lugar con tipo de dato stinyin
+
+EN LA TABLA LISTA PONER :
+EN IDTIPO:es de tipo de datos tinyin
+1 PARA REGIONAL
+2 PARA PROVINCIAL
+3 PARA DISTRITAL
+
+DESPUES PONER TIPO CON EL IDTIPO AL QUE PERTENECE Y LUEGO ELIMINAR TIPO.
+LUEGO RENOMBRAR IDTIPO CON TIPO.

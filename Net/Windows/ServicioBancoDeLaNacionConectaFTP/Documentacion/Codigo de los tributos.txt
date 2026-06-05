@@ -1,0 +1,6 @@
+/* Formatted on 2009/02/16 11:24 (Formatter Plus v4.8.6) */
+SELECT trf_concepto.ID_CONCEPTO, trf_tributo.id_tributo, trf_concepto.tx_nombre AS tx_concepto,
+       trf_tributo.tx_nombre AS tx_tributo
+  FROM trf_tributo left join   trf_concepto ON trf_concepto.id_concepto =
+                                                       trf_tributo.id_concepto
+      

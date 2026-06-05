@@ -1,0 +1,132 @@
+
+create or replace package pkg_consultas is
+type refCursor is ref cursor;
+   
+procedure sp_ConsultaResumen(varFechaInicio in varchar2, 
+                             varFechaFinal in varchar2, 
+                             varTributo in varchar2, 
+                             rc out refCursor);
+								
+procedure sp_ConsultaProceso(varFecha1 IN TBL_PROCESO.TX_FECHA_PROCESO%TYPE, 
+                             varFecha2 IN TBL_PROCESO.TX_FECHA_PROCESO%TYPE,
+                             RC OUT RefCursor);
+							 
+procedure sp_ConsultaLogError(varFecha1 IN TBL_PROCESO.TX_FECHA_PROCESO%TYPE, 
+                              varFecha2 IN TBL_PROCESO.TX_FECHA_PROCESO%TYPE, 
+                              RC OUT RefCursor);							 								
+
+procedure sp_ConsultaTributos(RC OUT RefCursor);
+
+end pkg_consultas;
+/
+
+
+create or replace package body pkg_consultas is
+
+procedure sp_ConsultaResumen(varFechaInicio in varchar2,
+                             varFechaFinal in varchar2,
+                             varTributo in varchar2,
+                             rc out refCursor) is
+
+begin
+
+open rc for
+select r.id_tributo AS CodigoTributo,
+       t.tx_nombre AS Tributo,
+       sum(r.nu_total_ingreso) AS Ingreso ,
+       sum(r.nu_total_abono) AS Abono,
+       sum(r.nu_total_cargo) As Cargo,
+       sum(r.nu_total_recurso) AS Recurso
+from tbl_resumen_dia r, trf_tributo t
+where
+r.id_tributo = t.id_tributo and
+(r.tx_fecha_mov >=  varFechaInicio OR varFechaInicio is null) and
+(r.tx_fecha_mov <=  varFechaFinal OR varFechaFinal is null) and
+(r.id_tributo = varTributo OR varTributo is null)
+group by r.id_tributo, t.tx_nombre
+order by r.id_tributo asc;
+
+end sp_ConsultaResumen;
+
+--*//////////////////////////////////////////////////////////////////////////////////////*--
+
+procedure sp_ConsultaProceso(varFecha1 IN TBL_PROCESO.TX_FECHA_PROCESO%TYPE, 
+                             varFecha2 IN TBL_PROCESO.TX_FECHA_PROCESO%TYPE,
+                             RC OUT RefCursor) IS
+							  
+    varFechaInicio DATE;
+	varFechaFinal DATE;
+							
+begin 
+
+	IF NOT varFecha1 IS NULL THEN
+	   varFechaInicio := TO_DATE(SUBSTR(varFecha1,7,2) || '/' || SUBSTR(varFecha1,5,2) || '/' || SUBSTR(varFecha1,1,4),'dd/mm/yyyy');
+	end IF;
+	
+	IF NOT varFecha2 IS NULL THEN
+	   varFechaFinal  := TO_DATE(SUBSTR(varFecha2,7,2) || '/' || SUBSTR(varFecha2,5,2) || '/' || SUBSTR(varFecha2,1,4),'dd/mm/yyyy');
+	end IF; 
+	
+	OPEN RC FOR 
+	SELECT PROCESO.ID_PROCESO AS PROCESOCODIGO, 
+	TO_DATE(SUBSTR(PROCESO.TX_FECHA_PROCESO, 7, 2)	|| '/' || SUBSTR(PROCESO.TX_FECHA_PROCESO, 5, 2) || '/' || SUBSTR(PROCESO.TX_FECHA_PROCESO, 1, 4), 'dd/mm/yyyy') AS PROCESOFECHA, 
+	SUBSTR(PROCESO.TX_HORA_PROCESO, 1, 2) || ':' || SUBSTR(PROCESO.TX_HORA_PROCESO, 3, 2) || ':' || SUBSTR(PROCESO.TX_HORA_PROCESO, 5, 2) AS PROCESOHORA,
+	PROCESO.TX_USUARIO AS PROCESOUSUARIO,  
+	DECODE(LOGPROCESO.FG_ETAPA,'1','Descarga del FTP','2','Carga a la Base de Datos','3','Resumen de carga') AS LogEtapaDescripcion,
+	TO_DATE(SUBSTR(PROCESO.TX_FECHA_ARCHIVO, 7, 2) || '/' || SUBSTR(PROCESO.TX_FECHA_ARCHIVO, 5, 2) || '/' || SUBSTR(PROCESO.TX_FECHA_ARCHIVO, 1, 4), 'dd/mm/yyyy') AS LOGFECHA, 
+	PROCESO.NU_REGISTROS AS LOGNUMEROREGISTROS, 
+	PROCESO.TX_NOMBRE_ARCHIVO AS LOGNOMBREARCHIVO , DECODE(LOGPROCESO.FG_ERROR, '1', 'ERROR') AS LOGERROR,
+	LOGPROCESO.FG_ETAPA AS LOGETAPA 
+	FROM TBL_LOG_PROCESO LOGPROCESO, TBL_PROCESO PROCESO 
+    WHERE
+	LOGPROCESO.ID_PROCESO  = PROCESO.ID_PROCESO (+) AND
+	(TO_DATE(SUBSTR(PROCESO.TX_FECHA_PROCESO ,7,2) || '/' || SUBSTR(PROCESO.TX_FECHA_PROCESO ,5,2) || '/' || SUBSTR(PROCESO.TX_FECHA_PROCESO,1,4),'dd/mm/yyyy') >= TO_DATE(varFechaInicio,'dd/mm/yyyy') OR varFechaInicio IS NULL) AND 
+	(TO_DATE(SUBSTR(PROCESO.TX_FECHA_PROCESO ,7,2) || '/' || SUBSTR(PROCESO.TX_FECHA_PROCESO ,5,2) || '/' || SUBSTR(PROCESO.TX_FECHA_PROCESO,1,4),'dd/mm/yyyy') <= TO_DATE(varFechaFinal,'dd/mm/yyyy') OR varFechaFinal IS NULL); 
+ 
+  
+end sp_ConsultaProceso;
+  
+--*//////////////////////////////////////////////////////////////////////////////////////*--
+procedure sp_ConsultaLogError(varFecha1 IN TBL_PROCESO.TX_FECHA_PROCESO%TYPE, 
+                              varFecha2 IN TBL_PROCESO.TX_FECHA_PROCESO%TYPE, 
+                              RC OUT RefCursor) IS 
+    varFechaInicio DATE;
+	varFechaFinal DATE; 
+		
+begin
+
+	IF NOT varFecha1 IS NULL THEN
+	   varFechaInicio := TO_DATE(SUBSTR(varFecha1,7,2) || '/' || SUBSTR(varFecha1,5,2) || '/' || SUBSTR(varFecha1,1,4),'dd/mm/yyyy');
+	end IF;
+	
+	IF NOT varFecha2 IS NULL THEN
+	   varFechaFinal  := TO_DATE(SUBSTR(varFecha2,7,2) || '/' || SUBSTR(varFecha2,5,2) || '/' || SUBSTR(varFecha2,1,4),'dd/mm/yyyy');
+	end IF; 
+
+    OPEN RC FOR 
+	SELECT TBL_LOG_ERROR.ID_PROCESO AS LogErrorCodigo, 
+	 TBL_LOG_ERROR.FG_ETAPA  AS LogErrorEtapa,  
+	 TBL_LOG_ERROR.NU_CORR_ERROR AS LogErrorCorrelativo,TRF_TIPO_ERROR.TX_DESCRIPCION AS LogErrorTipoError, 
+	TBL_LOG_ERROR.TX_DESCRIPCION AS LogErrorDescripcion
+	FROM TBL_PROCESO, TBL_LOG_ERROR, TRF_TIPO_ERROR
+    WHERE 
+	TBL_PROCESO.ID_PROCESO = TBL_LOG_ERROR.ID_PROCESO (+) AND
+	TBL_LOG_ERROR.ID_TIPO_ERROR = TRF_TIPO_ERROR.ID_TIPO_ERROR (+) AND 
+	(TO_DATE(SUBSTR(TBL_PROCESO.TX_FECHA_PROCESO ,7,2) || '/' || SUBSTR(TBL_PROCESO.TX_FECHA_PROCESO ,5,2) || '/' || SUBSTR(TBL_PROCESO.TX_FECHA_PROCESO,1,4),'dd/mm/yyyy') >= TO_DATE(varFechaInicio,'dd/mm/yyyy') OR varFechaInicio IS NULL) AND 
+	(TO_DATE(SUBSTR(TBL_PROCESO.TX_FECHA_PROCESO ,7,2) || '/' || SUBSTR(TBL_PROCESO.TX_FECHA_PROCESO ,5,2) || '/' || SUBSTR(TBL_PROCESO.TX_FECHA_PROCESO,1,4),'dd/mm/yyyy') <= TO_DATE(varFechaFinal,'dd/mm/yyyy') OR varFechaFinal IS NULL);
+ 
+ 
+
+end sp_ConsultaLogError;
+--*//////////////////////////////////////////////////////////////////////////////////////*--
+procedure sp_ConsultaTributos(RC OUT RefCursor) IS
+begin
+	OPEN RC FOR
+	SELECT  id_tributo AS Codigo, id_tributo || ' - ' || tx_nombre AS Nombre FROM TRF_TRIBUTO Order by id_tributo;
+end sp_ConsultaTributos;
+
+
+end pkg_consultas;
+/
+
+

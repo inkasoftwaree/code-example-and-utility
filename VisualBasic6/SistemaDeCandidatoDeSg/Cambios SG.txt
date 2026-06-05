@@ -1,0 +1,1 @@
+Mostrar el Proceso de eleccion a la hora de mostrar el reporte de Lista de candidatos

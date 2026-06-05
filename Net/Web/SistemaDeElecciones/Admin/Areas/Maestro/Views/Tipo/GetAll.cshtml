@@ -1,0 +1,58 @@
+﻿@model Paging<TipoModel>
+@{
+    Layout = null;
+    TipoModel Grupo = Model.FirstOrDefault();
+}
+@if (Model.Any())
+{
+
+    <div mz-grid="head">
+        <div class="col-md-1">Orden</div>
+        <div class="col-md-10">Nombre</div>        
+        <div class="col-md-1"></div>
+    </div>
+
+    @foreach (TipoModel Item in Model)
+    {
+        <div mz-grid="body" scope="row">
+            <div class="col-3 col-sm-3 col-md-1 text-center">
+                <strong>@Item.NUORDEN</strong>
+            </div>
+            <div class="col-7 col-sm-7 col-md-10">
+                <div class="d-flex flex-column justify-content-start">
+                    <span class="fs-6 text-dark">
+                        @Html2.StateRow(Item.IdEstReg)
+                        @if (Item.FlDefault == 1)
+                        {
+                            @(new IconModel(IconType.General.Default) { Title = "Item por defecto", OtherCss = "ms-1" }.Get())
+                        }
+                        @Item.TXTIPO
+
+                    </span>
+                    @if (Item.TXSIGLA.NoNulo())
+                    {
+                        <span class="fs-7 text-muted">@Item.TXSIGLA</span>
+                    }
+                    @if (Item.TXVALOR.NoNulo())
+                    {
+                        <span class="fs-7 text-muted">Valor: @Item.TXVALOR</span>
+                    }
+                </div>
+            </div>           
+            <div class="col-sm-2 col-2 col-md-1">
+                <div is="mz-menu" data-mz-nmspc="tipo">
+                    <ul>
+                        <li skin="edit"><a data-codigo='@Html2.Codigo(new {Item.IDGRUPO,  Item.IDTIPO, CoEstadoPagina = Enu.EstadoPagina.Edicion})'></a></li>
+                        <li skin="check"><a data-codigo='@Html2.Codigo(new { Item.IDGRUPO,  Item.IDTIPO,  Item.IdEstReg})'></a></li>
+                        <li skin="delete"><a data-codigo='@Html2.Codigo(new {  Item.IDGRUPO,  Item.IDTIPO})'></a></li>
+                        <li skin="check"><a data-mz-cmd="default" data-codigo='@Html2.Codigo(new { Item.IDGRUPO,  Item.IDTIPO, IdEstReg = Item.FlDefault, FlDefault = (Item.FlDefault==1?0:1) })'>Por defecto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    }
+
+
+
+}
+@Model.Pager()

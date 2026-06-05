@@ -1,0 +1,8 @@
+Sistema de Registro de Organizaciones Politicas:
+
+usuario= secretariaw
+clave = electas
+Sistema de SIPROCURA:
+
+migrasql
+servantiv

@@ -1,0 +1,18 @@
+Con el usuario Owner
+
+Usuario : bnuser
+password : ftp
+Servidor: SIRC2004
+
+Con el usuario desarrollo
+
+Usuario : bnapp
+password : ftp
+Servidor: SIRC2004
+
+
+Con el usuario produccion - 07/01/2009
+
+Usuario : bnuser
+password : ftp
+Servidor: opint

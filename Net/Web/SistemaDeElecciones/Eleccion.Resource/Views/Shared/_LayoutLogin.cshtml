@@ -1,0 +1,28 @@
+﻿<!DOCTYPE html>
+@{
+    //ViewBag.UrlLogoDarkEmpresa = "~/assetscustom/image/logo/logo-dark.png";
+    //ViewBag.UrlLogoLigthEmpresa = "~/assetscustom/image/logo/logo-light.png";
+}
+<html lang="en">
+<head>
+    @await Html.PartialAsync("~/Views/General/_headStyle.cshtml"))
+    @RenderSection("Styles", required: false)
+</head>
+<!--end::Head-->
+<!--begin::Body-->
+<body id="kt_body" class="app-blank app-blank">
+    <!--begin::Theme mode setup on page load-->
+    <script>var defaultThemeMode = "light"; var themeMode; if (document.documentElement) { if (document.documentElement.hasAttribute("data-theme-mode")) { themeMode = document.documentElement.getAttribute("data-theme-mode"); } else { if (localStorage.getItem("data-theme") !== null) { themeMode = localStorage.getItem("data-theme"); } else { themeMode = defaultThemeMode; } } if (themeMode === "system") { themeMode = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"; } document.documentElement.setAttribute("data-theme", themeMode); }</script>
+    <!--end::Theme mode setup on page load-->
+    <!--begin::Root-->
+    <div class="d-flex flex-column flex-root" id="kt_app_root">
+        @RenderBody()
+        <span style="bottom: 2%; right:2%; position:fixed; float:right; z-index:20000;">
+            @await Html.PartialAsync("~/Views/General/ProblemDetails.cshtml")
+        </span>
+    </div>
+    @await Html.PartialAsync("~/Views/General/_footerScript.cshtml")
+    @RenderSection("scripts", required: false)   
+</body>
+<!-- end::Body -->
+</html>

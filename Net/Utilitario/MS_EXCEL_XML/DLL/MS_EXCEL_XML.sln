@@ -1,0 +1,23 @@
+Microsoft Visual Studio Solution File, Format Version 8.00
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "MS_EXCEL_XML", "MS_EXCEL_XML.vbproj", "{A538C6D6-E70F-4B3E-95BC-9EC90A73AF9A}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfiguration) = preSolution
+		Debug = Debug
+		Release = Release
+	EndGlobalSection
+	GlobalSection(ProjectDependencies) = postSolution
+	EndGlobalSection
+	GlobalSection(ProjectConfiguration) = postSolution
+		{A538C6D6-E70F-4B3E-95BC-9EC90A73AF9A}.Debug.ActiveCfg = Debug|.NET
+		{A538C6D6-E70F-4B3E-95BC-9EC90A73AF9A}.Debug.Build.0 = Debug|.NET
+		{A538C6D6-E70F-4B3E-95BC-9EC90A73AF9A}.Release.ActiveCfg = Release|.NET
+		{A538C6D6-E70F-4B3E-95BC-9EC90A73AF9A}.Release.Build.0 = Release|.NET
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal

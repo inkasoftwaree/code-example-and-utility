@@ -1,0 +1,133 @@
+.p_Botones_Mantenimiento{
+	text-align: center;
+	clear:both;	
+	margin-top:50px;
+}
+
+.frmingreso
+{	
+	padding: 10px;
+	border-bottom: 1px solid #fff;
+	border-left: 1px solid #fff;
+	border-right: 1px solid #fff;
+	border-top: 1px solid #fff;
+	border-color: #666661 #666661 #666661 #666661;
+	margin-bottom: 36px;
+	width: 100%;
+}
+
+.frmingreso legend
+{	
+	font: bold 13pt/16pt Calibri, sans-serif,Helvica;
+	color: #ffffff;
+	text-align:center;	
+	padding: 2px;
+	background: #395773;
+	padding: 0 10px;
+	
+	border: 1px solid #fff;
+	border-color: #e5e5c3 #505014 #505014 #e5e5c3;
+	/**
+	margin: -28px 0 0 -11px;	
+	position:absolute;*/
+}
+
+.frmingreso dl
+{
+	clear: both;
+}
+.frmingreso dt
+{
+	float: left;
+	text-align: right;
+	width: 150px;
+	line-height: 25px;
+	margin: 0 10px 10px 0;
+}
+
+.frmingreso dd
+{
+	float: left;
+	line-height: 25px;
+	margin: 0 0 10px 0;
+}
+
+.frmingreso label
+{
+	font: normal 10pt sans-serif,Arial,Helvica;
+	color: #7a4d0b;	
+	width: 150px;
+
+}
+
+.frmingreso label.contenido
+{
+	font: normal 10pt sans-serif,Arial,Helvica;
+	color: #000000;
+	background-color: #ffffff;
+	width: 90%;
+	
+}
+
+.frmingreso label.error
+{
+	font: bold 11pt sans-serif,Arial,Helvica;
+	float: none;
+	color: #FF0000;
+	padding-right:5px;
+	vertical-align: top;
+	width:6px;
+}
+
+.frmingreso em
+{
+	font: bold 12pt sans-serif,Arial,Helvica;
+	color: #FF0000;
+	padding:5px;
+	vertical-align:bottom;
+}
+
+
+/*******************tabla comun**********/
+.tbl_blanco
+{
+	border: 0px solid #FFFFFF;
+	margin: 0px;
+	padding:0px,0px,0px,0px;
+	line-height:0px;
+	height: 0px;
+	border-collapse: collapse;
+}
+
+.tbl_blanco tbody td
+{
+		border: 0px solid #FFFFFF;
+	margin: 0px;
+	padding:0px,0px,0px,0px;
+	line-height:0px;
+	height: 0px;
+	border-collapse: collapse;
+}
+
+.tbl_blanco tbody tr
+{
+	border: 0px solid #FFFFFF;
+	margin: 0px;
+	padding:0px,0px,0px,0px;
+	line-height:0px;
+	height: 0px;
+	border-collapse: collapse;
+}
+
+.tbl_blanco tbody th
+{
+	border: 0px solid #FFFFFF;
+	margin: 0px;
+	padding:0px,0px,0px,0px;
+	line-height:0px;
+	height: 0px;
+	border-collapse: collapse;
+}
+
+.
+/*******************fin tabla comun**********/

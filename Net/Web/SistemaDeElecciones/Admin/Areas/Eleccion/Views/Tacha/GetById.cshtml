@@ -1,0 +1,51 @@
+@model TachaModel
+@{
+    Layout = null;
+    List<TipoModel> TipoTachaLst = new();
+    TipoTachaLst.Add(new TipoModel() { IDTIPO = 1, TXTIPO = "Lista" });
+    TipoTachaLst.Add(new TipoModel() { IDTIPO = 2, TXTIPO = "Candidato" });
+    ViewBag.TipoTachaLst = new SelectList(TipoTachaLst, "IDTIPO", "TXTIPO", Model.IDTIPOTACHA);
+}
+@await Component.InvokeAsync("ModalPageTitle", new TitleModalModel()
+{
+    TxTitle = "Tachas",
+    TxDescription = "Mantenimiento de Tchas"
+})
+@await Html.PartialAsync("~/Views/General/ProblemDetails.cshtml")
+<form class="row gy-4" id='FrmTachaGetById' data-codigo='@Html2.Codigo(new {Model.IDELECCION,Model.IDTACHA, Model.IdEstadoPagina })'>
+    <div class="col-xl-6 col-lg-6 col-md-6">
+        <label class="form-label required" for="IDTIPOTACHA">Tipo Tacha:</label>
+        @if (Model.IdEstadoPagina == Enu.EstadoPagina.Nuevo)
+        {
+            <select id="IDTIPOTACHA" name="IDTIPOTACHA" data-type="int" required class="form-select" asp-items="@ViewBag.TipoTachaLst">
+                <option value="">.:Seleccionar:.</option>
+            </select>
+        }
+        else
+        {
+            <input type="text" class="form-control form-control-solid" id="TXTIPOTACHA" name="TXTIPOTACHA" value="@Model.TXTIPOTACHA" readonly="readonly" />
+        }
+    </div>
+    <div class="col-xl-6 col-lg-6 col-md-6">
+        <label class="form-label required" for="IDLISTA">Lista Orden:</label>
+        <select id="IDLISTA" name="IDLISTA" data-type="int" required class="form-select" asp-items="@ViewBag.ListaLst">
+            <option value="">.:Seleccionar:.</option>
+        </select>
+    </div>
+
+    
+    <div style="@(Model.IDTIPOTACHA==1?"display:none;":"")" id="DivCandidato" class="col-xl-12 col-lg-12 col-md-12">
+        <label class="form-label required" for="IDCANDIDATO">Candidato:</label>
+        <select id="IDCANDIDATO" name="IDCANDIDATO" data-type="int" required class="form-select" asp-items="@ViewBag.CandidatoLst">
+            <option value="">.:Seleccionar:.</option>
+        </select>
+    </div>
+    
+    <div class="col-xl-12 col-lg-12 col-md-12">
+        <label class="col-md-3 form-label required" for="IDMOTIVO">Motivo:</label>
+        <select id="IDMOTIVO" name="IDMOTIVO" data-type="int" required class="form-select" asp-items="@ViewBag.MotivoLst">
+            <option value="">.:Seleccionar:.</option>
+        </select>
+    </div>
+
+</form>

@@ -1,0 +1,160 @@
+@model PadronModel
+@{
+    ViewBag.Title = Yo.NoEmpresa + " - Padrón";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ContentModel Content = new()
+            {
+                Id = "Padron",
+                Title = new() { TxTitle = "Padrón", TxDescription = "Mantenimiento de Padrones" },
+                Toolbar = new()
+                {
+                    Filter = new()
+                }
+            };
+    ViewBag.Content = Content;
+}
+
+@section filterheader {
+    <div class="mb-10">
+        <label for="IDELECCION" class="form-label fw-bold required"> Elección:</label>
+        <div>
+            <select id="IDELECCION" name="IDELECCION" data-mz-name-field="TXELECCION" data-type="int" required class="form-select" asp-items="@ViewBag.EleccionLst">
+                <option value="">.:Seleccionar:.</option>
+            </select>
+        </div>
+    </div>
+}
+
+    <div id="Content@(Content.Id)Container" class="container">
+        <div class="card">
+            <div class="card-header border-0 pt-6">
+                <div class="card-title">
+                    <div class="d-flex align-items-center position-relative my-1">
+                        @(new IconModel(IconType.General.Gen021) { OtherCss = "position-absolute ms-4" }.Get())
+                    <input type="text" id="TxInputSearch" name="TxInputSearch" class="form-control w-250px ps-15" placeholder="Buscar" />
+                </div>
+            </div>
+            <div class="card-toolbar">
+                <div class="d-flex justify-content-end">
+                    <button type="button" id="Btn@(Content.Id)Exportar" skin="export" is="mz-button"></button>
+                    <button type="button" id="Btn@(Content.Id)Nuevo" accesskey="N" data-codigo='@Html2.Codigo(new {CoEstadoPagina = Enu.EstadoPagina.Nuevo })' skin="new" is="mz-button"></button>
+                </div>
+            </div>
+        </div>
+        <div id="All@(Content.Id)Container" class="card-body"></div>
+    </div>
+</div>
+
+@section scripts {
+    <script type="text/javascript">
+
+        (function (xyz, undefined) {
+            let ctn = new prefijElementStandart("Padron");
+            let winPadron;
+
+            let filter1 = param => {
+                let data = extend(param, toJson(ctn.filterHeader));
+                getV('Eleccion/Padron/Title', { d: data }).then(d => {
+                    if (nvl(d, null) !== null) {
+                        _(ctn.title).html(d);
+                        xyz.getAll();
+                        _(ctn.container).fadeIn();
+                    } else {
+                        _(ctn.container).fadeOut();
+                    }
+                });
+            };
+
+            let getParam = param => {
+                //ContentTipoHijoFilter2
+                let filter = extend(toJson(ctn.breadCrumb), param);
+                filter.TxInputSearch = _(ctn.containerY("TxInputSearch"))[0].value;
+                //let data = {};
+                //data.Filter = filter;
+                return filter;
+            }
+
+            xyz.init = () => {
+                _(ctn.container).hide();
+
+                _(ctn.filterHeaderFilter).on("click", filter1);
+                _(ctn.filterHeaderReset).on("click", () => {
+                    _(ctn.filterHeaderY("IDELECCION"))[0].value = "";
+                    filter1();
+                });
+
+                _(ctn.containerY("TxInputSearch")).on("keypress", getAll2);
+                _(ctn.containerY("BtnPadronNuevo")).on("click", xyz.getById);
+            };
+
+            let getAll2 = (data, e) => {
+                let code = e.keyCode || e.which;
+                if (code === 13) {
+                    e.preventDefault();
+                    xyz.getAll();
+                }
+            };
+
+            xyz.getAll = param => {
+                let data = getParam(param);                                
+                getV("Eleccion/Padron/GetAll", { d: data }).then(d => {
+                    MzCmd("padron",
+                        {
+                            ctn: ctn,
+                            all: "getAll",
+                            view: d,
+                            list: [["state", "updateState"], ["delete", "delete"], ["edit", "getById"]]
+                        });
+                });
+            };
+
+            xyz.getById = param => {
+                let data = extend(toJson(ctn.breadCrumb), param);
+                getV("Eleccion/Padron/GetById", { d: data }).then(d => {
+                    winPadron = new MzWin(d,
+                        {
+                            id: "PadronGetById",
+                            title: "Padron",
+                            //size: mz.sizeModal.full,
+                            saveButton: {
+                                function: ctn.nameSpace + "insertAndUpdate"
+                            },
+                            activePlugin: {
+                                formList: ["FrmPadronGetById"],
+                                validateForm: true
+                            }
+                        });
+                });
+            };
+
+            xyz.insertAndUpdate = () => {
+                if (winPadron.getValidateForm().valid()) {
+                    let data = toJson("#FrmPadronGetById");
+                    postV("Eleccion/PadronApi/" + saveState(data), { d: data, ctn: ctn }).then(item => {
+                        msgExito();
+                        xyz.getById(item);
+                        xyz.getAll();
+                    });
+                }
+            };
+
+            xyz.delete = x => {
+                postV("Eleccion/PadronApi/Delete", { d: x}).then(item => {
+                    msgExito("Se elimino el registro.");
+                    xyz.getAll();
+                });
+            };
+
+            xyz.updateState = x => {
+                postV("Eleccion/PadronApi/UpdateState", { d: x}).then(item => {
+                    msgExito();
+                    xyz.getAll();
+                });
+            };
+
+        }(window.padron = window.xyz || {}));
+
+        padron.init();
+
+    </script>
+}

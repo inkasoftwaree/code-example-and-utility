@@ -1,0 +1,28 @@
+EXPEDIENTE
+           - BORRAR IDTIENE
+           - informe aumentar a 200
+           - acuerdo a 1500
+           - observacion  500
+
+CAMBIAR ABREVIATURA POR DETALLE:
+           - privilegio
+           - procedencia
+           - tipoarea - area
+           - tipocargo - cargo
+           - tipomateria - materia
+
+IDENTIDAD:
+           - borrar area y ruc
+
+
+Borrar en Expediente :
+-idarea
+-procedencia
+-idregion	
+-idprovincia
+-iddistrito
+cambiar escritonumero a tinying y escritoletra a char (1)
+
+
+
+

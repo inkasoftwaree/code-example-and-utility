@@ -1,0 +1,20 @@
+--Validaciones de la CARGA (Etapa 2)
+
+--(7) Tipo de doumento no encontrado (Igual a 0 = OK, Mayor a 0 = Error)
+select count(*) from tbl_detalle_data_tmp 
+where id_tip_doc not in (select id_tip_doc from trf_tipo_doc)
+
+--(8) Tibuto no encontrado (Igual a 0 = OK, Mayor a 0 = Error)
+select count(*) from tbl_detalle_data_tmp 
+where id_tributo not in (select id_tributo from trf_tributo)
+
+--(9) Fecha de movimiento no corresponde con la fecha de archivo (Igual a 0 = OK, Mayor a 0 = Error)
+select count(*) from tbl_detalle_data_tmp 
+where tx_fecha_mov not in (select tx_fecha_archivo from tbl_proceso where id_proceso = (select max(id_proceso) from tbl_proceso))
+
+--(10) Error en formato de datos en el archivo al cargar
+--Si se genera el archivo jne[dd][mm].bad, entonces hay error, si no es OK
+
+--(11) El número de filas que figura en el archivo no corresponde con el calculado
+
+--(12) Suma de importe que figura en el archivo no corresponde con el calculado

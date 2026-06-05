@@ -1,0 +1,7 @@
+--Producion
+
+SQLLDR USERID=bnuser/bnprod@opint CONTROL=carga.ctl, DATA=jne0112.txt
+
+--Desarrollo
+
+SQLLDR USERID=bnuser/ftp@sirc2004 CONTROL=carga.ctl, DATA=jne0112.txt

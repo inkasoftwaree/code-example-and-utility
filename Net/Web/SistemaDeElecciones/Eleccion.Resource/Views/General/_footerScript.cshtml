@@ -1,0 +1,25 @@
+﻿@{
+    Layout = null;
+}
+<script>var hostUrl = "assets/";</script>
+<!--begin::Global Javascript Bundle(used by all pages)-->
+<script type="text/javascript" src="~/_content/ResxElec/assets/plugins/global/plugins.bundle.js"></script>
+<script type="text/javascript" src="~/_content/ResxElec/assets/js/scripts.bundle.js"></script>
+<!--end::Global Javascript Bundle-->
+<!--begin::Custom script-->
+<script type="text/javascript" src="~/_content/ResxElec/assetscustom/js/global/mz.js"></script>
+<script type="text/javascript">
+    mzlocation.setPath('@Url.Content("~/")');
+</script>
+<script type="text/javascript" src="~/_content/ResxElec/assetscustom/js/global/util.js"></script>
+@if (TempData["JavaScriptFunctionLanguage"] != null)
+{
+    <script type="text/javascript">
+        @Html.Raw(TempData["JavaScriptFunctionLanguage"])
+    </script>
+}
+
+<script type="text/javascript" src="~/_content/ResxElec/assetscustom/js/global/ajax.js"></script>
+<script type="text/javascript" src="~/_content/ResxElec/assetscustom/js/global/ajax.admin.js"></script>
+<script type="text/javascript" src="~/_content/ResxElec/assetscustom/js/plugin/plugin.js"></script>
+<script type="text/javascript" src="~/_content/ResxElec/assetscustom/js/component/button.js"></script>

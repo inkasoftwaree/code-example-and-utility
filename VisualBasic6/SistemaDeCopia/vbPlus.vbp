@@ -1,0 +1,51 @@
+Type=Exe
+Class=plusMouse; plusMouse.cls
+Reference=*\G{00020430-0000-0000-C000-000000000046}#2.0#0#C:\WINNT\system32\stdole2.tlb#OLE Automation
+Module=modAPI_Tipos; modAPI_Tipos.bas
+Module=modAPI_Declaraciones; modAPI_Declaraciones.bas
+Module=modVariables; modVariables.bas
+Module=modCallBack; modCallBack.bas
+Module=modAPI_Constantes; modAPI_Constantes.bas
+Class=plusFile; plusFile.cls
+Module=modFunciones; modFunciones.bas
+Form=frmDrawIcons.frm
+Object={831FDD16-0C5C-11D2-A9FC-0000F8754DA1}#2.0#0; MSCOMCTL.OCX
+Startup="frmDrawIcons"
+HelpFile="C:\Documents and Settings\PEREZF\My Documents\vbPlus\Ayuda\vbPlus.chm"
+Title="vbPlus"
+Command32=""
+Name="vbPlus"
+HelpContextID="0"
+Description="vbPlus - A divertirse con VB"
+CompatibleMode="0"
+CompatibleEXE32="vbPlus.dll"
+MajorVer=1
+MinorVer=0
+RevisionVer=1
+AutoIncrementVer=0
+ServerSupportFiles=0
+VersionComments="vbPlus ActiveX DLL - Libería de utilidades escrita íntegramente en VB por Luis Pérez Fernández"
+VersionCompanyName="Luis Pérez Fernández"
+VersionLegalCopyright="Creado por Luis Pérez Fernández (http://blogs.clearscreen.com/lpf)"
+VersionProductName="vbPlus"
+CompilationType=0
+OptimizationType=0
+FavorPentiumPro(tm)=0
+CodeViewDebugInfo=0
+NoAliasing=0
+BoundsCheck=0
+OverflowCheck=0
+FlPointCheck=0
+FDIVCheck=0
+UnroundedFP=0
+StartMode=0
+Unattended=0
+Retained=0
+ThreadPerObject=0
+MaxNumberOfThreads=1
+
+[AppForge Global]
+MODID=1B1D6332-0859-4F36-9C25-9BDEC6D6D899
+
+[MS Transaction Server]
+AutoRefresh=1

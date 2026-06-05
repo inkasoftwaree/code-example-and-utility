@@ -1,0 +1,33 @@
+﻿@model EleccionModel
+@{
+    Layout = null;    
+}
+@await Component.InvokeAsync("ModalPageTitle", new TitleModalModel()
+{
+    TxTitle = "Elección",
+    TxDescription = "Mantenimiento de Elecciones"
+    //BreadCrumbModalItemList = new List<BreadCrumbModalItemModel>() {
+    //    new BreadCrumbModalItemModel() {TxTitle = "Tipo Cambio: " + Articulo.CoSunat }
+    //}
+    ///new BreadCrumbItemModel() { Id="CoTipoCambio", TxValue = TipoCambio.CoTipoCambio.Text(), TxTitle = "Venta (Tipo Cambio " + TipoCambio.NoMonedaSigla +  " ) del " + TipoCambio.FeTipoCambio.FechaHora() +" => " + TipoCambio.SsTipoCambioVenta + " " + EnuContabilidad.Moneda.Sol.NoMonedaSigla },
+})
+@await Html.PartialAsync("~/Views/General/ProblemDetails.cshtml")
+<form class="row gy-4" id='FrmEleccionGetById' data-codigo='@Html2.Codigo(new {Model.IDELECCION, Model.IdEstadoPagina})'>
+    <div class="col-12 col-sm-12 col-md-6 col-lg-6">
+        <label class="form-label required" for="FeCompra">Fecha:</label>
+        <input type="date" class="form-control" id="FEELECCION" name="FEELECCION" value="@Model.FEELECCION" required="required" />
+    </div>   
+    <div class="col-md-12 col-lg-12">
+        <label class="form-label required" for="TxDescripcion">Nombre Elección:</label>
+        <textarea maxlength="250" class="form-control" id="TXELECCION" name="TXELECCION" rows="4" required="required" cols="4">@Model.TXELECCION</textarea>
+    </div>
+
+    <div class="col-md-12">
+        <div class="form-check form-switch form-check-custom form-check-solid pt-2 me-10">
+            <input class="form-check-input h-20px w-30px" type="checkbox" value="" name="FLDEFAULT" id="FLDEFAULT" @(Model.FLDEFAULT == 1 ? "checked=checked" : "") />
+            <label class="form-check-label" for="FLDEFAULT">
+                Por defecto
+            </label>
+        </div>
+    </div>
+</form>

@@ -1,0 +1,25 @@
+@model PadronModel
+@{
+    Layout = null;
+}
+<form class="row gy-4" id="FrmPadronGetById" data-codigo='@Html2.Codigo(new {Model.IDPADRON, Model.IDELECCION, Model.IdEstadoPagina })'>
+    <label class="col-md-3 form-label required" for="NUDOCUMENTO">Documento</label>
+    <div class="col-xl-9 col-lg-9 col-md-9">
+        <input type="text" class="form-control" id="NUDOCUMENTO" name="NUDOCUMENTO" maxlength="8" value="@Model.NUDOCUMENTO" required="required" />
+    </div>
+    <label class="col-md-3 form-label required" for="TXNOMBRE">Nombre:</label>
+    <div class="col-xl-9 col-lg-9 col-md-9">
+        <input type="text" class="form-control" id="TXNOMBRE" name="TXNOMBRE" maxlength="60" value="@Model.TXNOMBRE" required="required" />
+    </div>
+    <label class="col-md-3 form-label required" for="TXAPELLIDOP">Apellido Paterno:</label>
+    <div class="col-xl-9 col-lg-9 col-md-9">
+        <input type="text" class="form-control" id="TXAPELLIDOP" name="TXAPELLIDOP" maxlength="40" value="@Model.TXAPELLIDOP" required="required" />
+    </div>
+
+    
+    <label class="col-md-3 form-label required" for="TXAPELLIDOM">Apellido Materno:</label>
+    <div class="col-xl-9 col-lg-9 col-md-9">
+        <input type="text" class="form-control" id="TXAPELLIDOM" name="TXAPELLIDOM" maxlength="81" value="@Model.TXAPELLIDOM" required="required" />
+    </div>
+
+</form>

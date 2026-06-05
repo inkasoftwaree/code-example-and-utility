@@ -1,0 +1,61 @@
+﻿@model PermisoModel
+@{
+    PermisoModel Permiso = Model;
+    ViewBag.Title = "Login";
+    Layout = "~/Views/Shared/_LayoutLogin.cshtml";
+}
+<div class="d-flex flex-column flex-lg-row flex-column-fluid">
+    <a href="#" class="d-block d-lg-none mx-auto py-20">
+        <img alt="Logo" src="@Url2.Get(Enu.UrlLogoDarkEmpresa)" class="theme-light-show h-35px" />
+        <img alt="Logo" src="@Url2.Get(Enu.UrlLogoLigthEmpresa)" class="theme-dark-show h-35px" />
+    </a>
+    <div class="d-flex flex-column flex-column-fluid flex-center w-lg-50 p-10">
+        <div class="d-flex justify-content-between flex-column-fluid flex-column w-100 mw-450px">
+            <div class="d-flex flex-stack py-2">
+                <div class="me-2"></div>
+                <div class="m-0">
+                    <span class="text-gray-400 fw-bold fs-5 me-2">¿No eres miembro todavía?</span>
+                    <a href="#" class="link-primary fw-bold fs-5">Inscribete</a>
+                </div>
+            </div>
+            <div class="py-20">
+                <form class="form w-100" id="FrmLogin" novalidate="novalidate" name="FrmLogin" method="POST" data-codigo='@Html2.Codigo(new {TxFuncion="Ok" })' action="@Url2.Get("Login","Account")">
+                    @Html.AntiForgeryToken()
+                    <div class="card-body">
+                        <div class="text-start mb-10">
+                            <h1 class="text-dark mb-3 fs-3x">Iniciar Sesión</h1>
+                            <div class="text-gray-400 fw-semibold fs-6">Módulo de Votación Interna</div>
+                        </div>
+                        <div class="fv-row mb-8">
+                            <input id="NoUsuario" placeholder="Email ó usuario" tabindex="1" class="form-control form-control-lg form-control-solid" type="text" name="NoUsuario" autocomplete="off" required value="@Permiso?.NoUsuario" />
+                        </div>
+                        <div class="fv-row mb-7">
+                            <input tabindex="2" placeholder="Password" class="form-control form-control-lg form-control-solid" type="password" name="NoClave" id="NoClave" required autocomplete="off" />
+                        </div>
+                        <div class="d-flex flex-stack flex-wrap gap-3 fs-base fw-semibold mb-10">
+                            <div></div>
+                            <a href="@Url2.Get("ResetPassword", "Account")" class="link-primary">¿Has olvidado tu contraseña?</a>
+                        </div>
+                        <div class="d-flex flex-stack">
+                            <button id="BtnEnterLogin" size="lg" skin="accept" is="mz-button"></button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="d-none d-lg-flex flex-lg-row-fluid w-50 bgi-size-cover bgi-position-y-center bgi-position-x-start bgi-no-repeat" style="background-image: url(@Url.Content("~/assetscustom/image/background/welcome.png"))">
+        <span class="pt-5 ps-5">
+            <img alt="Logo" src="@Url2.Get(Enu.UrlLogoDarkEmpresa)" class="theme-light-show h-35px" />
+        </span>
+    </div>
+</div>
+<!--end::Authentication - Sign-in-->
+<!--end::Login-->
+@section scripts {
+    <script src="~/assetscustom/js/area/root/account/index.js"></script>
+    @*<script src="~/js/area/root/account/lang.index.js"></script>*@
+    <script type="text/javascript">
+        login.init();
+    </script>
+}

@@ -1,0 +1,347 @@
+ID_TIPO	ID_GRUPO	TX_TIPO	TX_USU_CRE	TX_USU_MOD	FE_CRE	FE_MOD	FG_SIT_REG	TX_SIGLA	ID_EST_REG	ID_TIPO_REF
+96	11	China	jabregu		27/03/2009 18:28:41		A	CN    	1	
+97	11	Colombia	jabregu	jabregu	27/03/2009 18:28:41	07/04/2011 09:36:05	A	CO    	1	
+98	11	Costa Rica	jabregu		27/03/2009 18:28:41		A	CR    	1	
+99	11	Serbia And Montenegro	jabregu		27/03/2009 18:28:41		A	CS    	1	
+100	11	Cuba	jabregu		27/03/2009 18:28:41		A	CU    	1	
+101	11	Cape Verde	jabregu		27/03/2009 18:28:41		A	CV    	1	
+102	11	Christmas Island	jabregu		27/03/2009 18:28:41		A	CX    	1	
+103	11	Cyprus	jabregu		27/03/2009 18:28:41		A	CY    	1	
+104	11	Czech Republic	jabregu		27/03/2009 18:28:41		A	CZ    	1	
+105	11	Germany	jabregu		27/03/2009 18:28:41		A	DE    	1	
+107	11	Denmark	jabregu		27/03/2009 18:28:41		A	DK    	1	
+108	11	Dominica	jabregu		27/03/2009 18:28:41		A	DM    	1	
+109	11	Dominican Republic	jabregu		27/03/2009 18:28:41		A	DO    	1	
+110	11	Algeria	jabregu		27/03/2009 18:28:41		A	DZ    	1	
+111	11	Ecuador	jabregu		27/03/2009 18:28:41		A	EC    	1	
+112	11	Estonia	jabregu		27/03/2009 18:28:41		A	EE    	1	
+113	11	Egypt	jabregu		27/03/2009 18:28:41		A	EG    	1	
+114	11	Western Sahara	jabregu		27/03/2009 18:28:41		A	EH    	1	
+115	11	Eritrea	jabregu		27/03/2009 18:28:41		A	ER    	1	
+116	11	España	jabregu		27/03/2009 18:28:41		A	ES    	1	
+117	11	Ethiopia	jabregu		27/03/2009 18:28:41		A	ET    	1	
+118	11	Finland	jabregu		27/03/2009 18:28:41		A	FI    	1	
+119	11	Fiji	jabregu		27/03/2009 18:28:41		A	FJ    	1	
+120	11	Falkland Islands (Malvinas)	jabregu		27/03/2009 18:28:41		A	FK    	1	
+121	11	Micronesia	jabregu		27/03/2009 18:28:41		A	FM    	1	
+122	11	Faroe Islands	jabregu		27/03/2009 18:28:41		A	FO    	1	
+123	11	Francia	jabregu		27/03/2009 18:28:41		A	FR    	1	
+124	11	France, Metropolitan	jabregu		27/03/2009 18:28:41		A	FX    	1	
+125	11	Gabon	jabregu		27/03/2009 18:28:41		A	GA    	1	
+126	11	United Kingdom	jabregu		27/03/2009 18:28:41		A	GB    	1	
+127	11	Grenada	jabregu		27/03/2009 18:28:41		A	GD    	1	
+128	11	Georgia	jabregu		27/03/2009 18:28:41		A	GE    	1	
+129	11	French Guiana	jabregu		27/03/2009 18:28:41		A	GF    	1	
+130	11	Ghana	jabregu		27/03/2009 18:28:41		A	GH    	1	
+131	11	Gibraltar	jabregu		27/03/2009 18:28:41		A	GI    	1	
+132	11	Greenland	jabregu		27/03/2009 18:28:41		A	GL    	1	
+133	11	Gambia	jabregu		27/03/2009 18:28:41		A	GM    	1	
+134	11	Guinea	jabregu		27/03/2009 18:28:41		A	GN    	1	
+135	11	Guadeloupe	jabregu		27/03/2009 18:28:41		A	GP    	1	
+136	11	Equatorial Guinea	jabregu		27/03/2009 18:28:41		A	GQ    	1	
+137	11	Greece	jabregu		27/03/2009 18:28:41		A	GR    	1	
+138	11	South Georgia And The South Sandwich Islands	jabregu		27/03/2009 18:28:41		A	GS    	1	
+139	11	Guatemala	jabregu		27/03/2009 18:28:41		A	GT    	1	
+140	11	Guam	jabregu		27/03/2009 18:28:41		A	GU    	1	
+141	11	Guinea-Bissau	jabregu		27/03/2009 18:28:41		A	GW    	1	
+142	11	Guyana	jabregu		27/03/2009 18:28:41		A	GY    	1	
+143	11	Hong Kong	jabregu		27/03/2009 18:28:41		A	HK    	1	
+144	11	Heard And Mc Donald Islands	jabregu		27/03/2009 18:28:41		A	HM    	1	
+145	11	Honduras	jabregu		27/03/2009 18:28:41		A	HN    	1	
+146	11	Croatia	jabregu		27/03/2009 18:28:41		A	HR    	1	
+147	11	Haiti	jabregu		27/03/2009 18:28:41		A	HT    	1	
+148	11	Hungary	jabregu		27/03/2009 18:28:41		A	HU    	1	
+149	11	Indonesia	jabregu		27/03/2009 18:28:41		A	ID    	1	
+150	11	Ireland	jabregu		27/03/2009 18:28:41		A	IE    	1	
+151	11	Israel	jabregu		27/03/2009 18:28:41		A	IL    	1	
+152	11	India	jabregu		27/03/2009 18:28:41		A	IN    	1	
+153	11	British Indian Ocean Territory	jabregu		27/03/2009 18:28:41		A	IO    	1	
+154	11	Iraq	jabregu		27/03/2009 18:28:41		A	IQ    	1	
+155	11	Iran (Islamic Republic Of)	jabregu		27/03/2009 18:28:41		A	IR    	1	
+156	11	Iceland	jabregu		27/03/2009 18:28:41		A	IS    	1	
+157	11	Italia	jabregu		27/03/2009 18:28:41		A	IT    	1	
+158	11	Jamaica	jabregu		27/03/2009 18:28:41		A	JM    	1	
+159	11	Jordan	jabregu		27/03/2009 18:28:41		A	JO    	1	
+160	11	Japon	jabregu		27/03/2009 18:28:41		A	JP    	1	
+161	11	Kenya	jabregu		27/03/2009 18:28:41		A	KE    	1	
+162	11	Kyrgystan	jabregu		27/03/2009 18:28:41		A	KG    	1	
+163	11	Cambodia	jabregu		27/03/2009 18:28:41		A	KH    	1	
+164	11	Kiribati	jabregu		27/03/2009 18:28:41		A	KI    	1	
+165	11	Comoros	jabregu		27/03/2009 18:28:41		A	KM    	1	
+166	11	Saint Kitts And Nevis	jabregu		27/03/2009 18:28:41		A	KN    	1	
+167	11	Korea, Democratic People'S Rep. Of	jabregu		27/03/2009 18:28:41		A	KP    	1	
+168	11	Korea, Republic Of	jabregu		27/03/2009 18:28:41		A	KR    	1	
+169	11	Kuwait	jabregu		27/03/2009 18:28:41		A	KW    	1	
+170	11	Cayman Islands	jabregu		27/03/2009 18:28:41		A	KY    	1	
+171	11	Kazakhstan	jabregu		27/03/2009 18:28:41		A	KZ    	1	
+172	11	Lao People'S Democratic Republic	jabregu		27/03/2009 18:28:41		A	LA    	1	
+173	11	Lebanon	jabregu		27/03/2009 18:28:41		A	LB    	1	
+174	11	Saint Lucia	jabregu		27/03/2009 18:28:41		A	LC    	1	
+175	11	Liechtenstein	jabregu		27/03/2009 18:28:41		A	LI    	1	
+176	11	Sri Lanka	jabregu		27/03/2009 18:28:41		A	LK    	1	
+177	11	Liberia	jabregu		27/03/2009 18:28:41		A	LR    	1	
+178	11	Lesotho	jabregu		27/03/2009 18:28:41		A	LS    	1	
+179	11	Lithuania	jabregu		27/03/2009 18:28:41		A	LT    	1	
+180	11	Luxembourg	jabregu		27/03/2009 18:28:41		A	LU    	1	
+181	11	Latvia	jabregu		27/03/2009 18:28:41		A	LV    	1	
+182	11	Libyan Arab Jamahiriya	jabregu		27/03/2009 18:28:41		A	LY    	1	
+183	11	Morocco	jabregu		27/03/2009 18:28:41		A	MA    	1	
+184	11	Monaco	jabregu		27/03/2009 18:28:41		A	MC    	1	
+185	11	Moldova	jabregu		27/03/2009 18:28:41		A	MD    	1	
+186	11	Madagascar	jabregu		27/03/2009 18:28:41		A	MG    	1	
+187	11	Marshall Islands	jabregu		27/03/2009 18:28:41		A	MH    	1	
+188	11	Macedonia F.Y.R.	jabregu		27/03/2009 18:28:41		A	MK    	1	
+189	11	Mali	jabregu		27/03/2009 18:28:41		A	ML    	1	
+190	11	Myanmar	jabregu		27/03/2009 18:28:41		A	MM    	1	
+191	11	Mongolia	jabregu		27/03/2009 18:28:41		A	MN    	1	
+192	11	Macau	jabregu		27/03/2009 18:28:41		A	MO    	1	
+193	11	Northern Mariana Islands	jabregu		27/03/2009 18:28:41		A	MP    	1	
+194	11	Martinique	jabregu		27/03/2009 18:28:41		A	MQ    	1	
+195	11	Mauritania	jabregu		27/03/2009 18:28:41		A	MR    	1	
+196	11	Montserrat	jabregu		27/03/2009 18:28:41		A	MS    	1	
+197	11	Malta	jabregu		27/03/2009 18:28:41		A	MT    	1	
+198	11	Mauritius	jabregu		27/03/2009 18:28:41		A	MU    	1	
+199	11	Maldives	jabregu		27/03/2009 18:28:41		A	MV    	1	
+200	11	Malawi	jabregu		27/03/2009 18:28:41		A	MW    	1	
+201	11	Mexico	jabregu		27/03/2009 18:28:41		A	MX    	1	
+202	11	Malaysia	jabregu		27/03/2009 18:28:41		A	MY    	1	
+203	11	Mozambique	jabregu		27/03/2009 18:28:41		A	MZ    	1	
+204	11	Namibia	jabregu		27/03/2009 18:28:41		A	NA    	1	
+205	11	New Caledonia	jabregu		27/03/2009 18:28:41		A	NC    	1	
+206	11	Niger	jabregu		27/03/2009 18:28:41		A	NE    	1	
+207	11	Norfolk Island	jabregu		27/03/2009 18:28:41		A	NF    	1	
+208	11	Nigeria	jabregu		27/03/2009 18:28:41		A	NG    	1	
+209	11	Nicaragua	jabregu		27/03/2009 18:28:41		A	NI    	1	
+210	11	Netherlands	jabregu		27/03/2009 18:28:41		A	NL    	1	
+211	11	Norway	jabregu		27/03/2009 18:28:41		A	NO    	1	
+212	11	Nepal	jabregu		27/03/2009 18:28:41		A	NP    	1	
+213	11	Nauru	jabregu		27/03/2009 18:28:41		A	NR    	1	
+214	11	Neutral Zone	jabregu		27/03/2009 18:28:41		A	NT    	1	
+215	11	Niue	jabregu		27/03/2009 18:28:41		A	NU    	1	
+216	11	New Zealand	jabregu		27/03/2009 18:28:41		A	NZ    	1	
+217	11	Oman	jabregu		27/03/2009 18:28:41		A	OM    	1	
+218	11	Panama	jabregu		27/03/2009 18:28:41		A	PA    	1	
+219	11	Peru	jabregu		27/03/2009 18:28:41		A	PE    	1	
+220	11	French Polynesia	jabregu		27/03/2009 18:28:41		A	PF    	1	
+221	11	Papua New Guinea	jabregu		27/03/2009 18:28:41		A	PG    	1	
+222	11	Philippines	jabregu		27/03/2009 18:28:41		A	PH    	1	
+223	11	Pakistan	jabregu	jabregu	27/03/2009 18:28:41	07/04/2011 10:22:53	A	PK    	1	
+224	11	Poland	jabregu		27/03/2009 18:28:41		A	PL    	1	
+225	11	Saint Pierre And Miquelon	jabregu		27/03/2009 18:28:41		A	PM    	1	
+226	11	Pitcairn	jabregu		27/03/2009 18:28:41		A	PN    	1	
+227	11	Puerto Rico	jabregu		27/03/2009 18:28:41		A	PR    	1	
+228	11	Portugal	jabregu		27/03/2009 18:28:41		A	PT    	1	
+229	11	Palau	jabregu		27/03/2009 18:28:41		A	PW    	1	
+230	11	Paraguay	jabregu		27/03/2009 18:28:41		A	PY    	1	
+231	11	Qatar	jabregu		27/03/2009 18:28:41		A	QA    	1	
+232	11	Reunion	jabregu		27/03/2009 18:28:41		A	RE    	1	
+233	11	Romania	jabregu		27/03/2009 18:28:41		A	RO    	1	
+234	11	Russian Federation	jabregu		27/03/2009 18:28:41		A	RU    	1	
+235	11	Rwanda	jabregu		27/03/2009 18:28:41		A	RW    	1	
+236	11	Saudi Arabia	jabregu	jabregu	27/03/2009 18:28:41	07/04/2011 09:25:10	A	SA    	1	
+237	11	Solomon Islands	jabregu	jabregu	27/03/2009 18:28:42	07/04/2011 09:25:01	A	SB    	1	
+238	11	Seychelles	jabregu		27/03/2009 18:28:42		A	SC    	1	
+239	11	Sudan	jabregu		27/03/2009 18:28:42		A	SD    	1	
+240	11	Sweden	jabregu		27/03/2009 18:28:42		A	SE    	1	
+241	11	Singapore	jabregu		27/03/2009 18:28:42		A	SG    	1	
+242	11	Saint Helena	jabregu		27/03/2009 18:28:42		A	SH    	1	
+243	11	Slovenia	jabregu		27/03/2009 18:28:42		A	SI    	1	
+244	11	Svalbard And Jan Mayen Islands	jabregu		27/03/2009 18:28:42		A	SJ    	1	
+245	11	Slovakia	jabregu		27/03/2009 18:28:42		A	SK    	1	
+246	11	Sierra Leone	jabregu		27/03/2009 18:28:42		A	SL    	1	
+247	11	San Marino	jabregu		27/03/2009 18:28:42		A	SM    	1	
+248	11	Senegal	jabregu		27/03/2009 18:28:42		A	SN    	1	
+249	11	Somalia	jabregu		27/03/2009 18:28:42		A	SO    	1	
+250	11	Suriname	jabregu		27/03/2009 18:28:42		A	SR    	1	
+251	11	Sao Tome And Principe	jabregu		27/03/2009 18:28:42		A	ST    	1	
+252	11	El Salvador	jabregu		27/03/2009 18:28:42		A	SV    	1	
+253	11	Syrian Arab Republic	jabregu		27/03/2009 18:28:42		A	SY    	1	
+254	11	Swaziland	jabregu		27/03/2009 18:28:42		A	SZ    	1	
+255	11	Turks And Caicos Islands	jabregu		27/03/2009 18:28:42		A	TC    	1	
+256	11	Chad	jabregu		27/03/2009 18:28:42		A	TD    	1	
+257	11	French Southern Territories	jabregu		27/03/2009 18:28:42		A	TF    	1	
+258	11	Togo	jabregu		27/03/2009 18:28:42		A	TG    	1	
+259	11	Thailand	jabregu		27/03/2009 18:28:42		A	TH    	1	
+260	11	Tajikistan	jabregu		27/03/2009 18:28:42		A	TJ    	1	
+261	11	Tokelau	jabregu		27/03/2009 18:28:42		A	TK    	1	
+262	11	Turkmenistan	jabregu		27/03/2009 18:28:42		A	TM    	1	
+263	11	Tunisia	jabregu		27/03/2009 18:28:42		A	TN    	1	
+264	11	Tonga	jabregu		27/03/2009 18:28:42		A	TO    	1	
+265	11	East Timor	jabregu		27/03/2009 18:28:42		A	TP    	1	
+266	11	Turkey	jabregu		27/03/2009 18:28:42		A	TR    	1	
+267	11	Trinidad And Tobago	jabregu		27/03/2009 18:28:42		A	TT    	1	
+268	11	Tuvalu	jabregu		27/03/2009 18:28:42		A	TV    	1	
+269	11	Taiwan	jabregu		27/03/2009 18:28:42		A	TW    	1	
+270	11	Tanzania, United Republic Of	jabregu		27/03/2009 18:28:42		A	TZ    	1	
+271	11	Ukraine	jabregu		27/03/2009 18:28:42		A	UA    	1	
+272	11	Uganda	jabregu		27/03/2009 18:28:42		A	UG    	1	
+273	11	United States Minor Outlying Islands	jabregu		27/03/2009 18:28:42		A	UM    	1	
+274	11	United States	jabregu		27/03/2009 18:28:42		A	US    	1	
+275	11	Uruguay	jabregu		27/03/2009 18:28:42		A	UY    	1	
+276	11	Uzbekistan	jabregu		27/03/2009 18:28:42		A	UZ    	1	
+277	11	Vatican City State (Holy See)	jabregu		27/03/2009 18:28:42		A	VA    	1	
+278	11	Saint Vincent And The Grenadines	jabregu		27/03/2009 18:28:42		A	VC    	1	
+279	11	Venezuela	jabregu		27/03/2009 18:28:42		A	VE    	1	
+280	11	Virgin Islands (British)	jabregu		27/03/2009 18:28:42		A	VG    	1	
+281	11	Virgin Islands (U.S.)	jabregu		27/03/2009 18:28:42		A	VI    	1	
+282	11	Viet Nam	jabregu		27/03/2009 18:28:42		A	VN    	1	
+283	11	Vanuatu	jabregu		27/03/2009 18:28:42		A	VU    	1	
+284	11	Wallis And Futuna Islands	jabregu		27/03/2009 18:28:42		A	WF    	1	
+285	11	Samoa	jabregu		27/03/2009 18:28:42		A	WS    	1	
+286	11	Internacional Zone	jabregu		27/03/2009 18:28:42		A	XZ    	1	
+287	11	Yemen	jabregu		27/03/2009 18:28:42		A	YE    	1	
+288	11	Mayotte	jabregu		27/03/2009 18:28:42		A	YT    	1	
+289	11	Yugoslavia	jabregu		27/03/2009 18:28:42		A	YU    	1	
+290	11	South Africa	jabregu		27/03/2009 18:28:42		A	ZA    	1	
+291	11	Zambia	jabregu		27/03/2009 18:28:42		A	ZM    	1	
+292	11	Zaire	jabregu		27/03/2009 18:28:42		A	ZR    	1	
+293	11	Zimbabwe	jabregu		27/03/2009 18:28:42		A	ZW    	1	
+294	11	Checoslovaquia	jabregu		27/03/2009 18:28:42		A	1A    	1	
+295	11	Zonas Francas Del Peru	jabregu		27/03/2009 18:28:42		A	1B    	1	
+333	1	MATERIAL ESPECIAL	rpanizo		29/04/2010 16:02:55		A		1	
+297	11	Aguas Internacionales	jabregu		27/03/2009 18:28:42		A	1D    	1	
+298	11	No Declarados	jabregu		27/03/2009 18:28:42		A	1E    	1	
+299	11	Gaza Y Jerico	jabregu		27/03/2009 18:28:42		A	1F    	1	
+300	11	Escocia	jabregu		27/03/2009 18:28:42		A	1G    	1	
+301	11	Urss	jabregu		27/03/2009 18:28:42		A	1H    	1	
+302	11	Vietnam (Del Norte)	jabregu		27/03/2009 18:28:42		A	1I    	1	
+303	11	Comunidad Economica Europea	jabregu		27/03/2009 18:28:42		A	1J    	1	
+304	11	Costa De Marfil	jabregu		27/03/2009 18:28:42		A	1K    	1	
+305	11	Zona Del Canal De Panama	jabregu		27/03/2009 18:28:42		A	1L    	1	
+306	11	Alemania	jabregu		27/03/2009 18:28:42		A	1M    	1	
+307	11	Canal (Normandas), Islas	jabregu		27/03/2009 18:28:42		A	1N    	1	
+308	11	Canton Y Enderburry	jabregu		27/03/2009 18:28:42		A	1O    	1	
+309	11	Honduras Britanicas	jabregu		27/03/2009 18:28:42		A	1P    	1	
+310	11	Jonston, Islas	jabregu		27/03/2009 18:28:42		A	1Q    	1	
+311	11	Macedonia	jabregu		27/03/2009 18:28:42		A	1R    	1	
+312	11	Midway, Islas	jabregu		27/03/2009 18:28:42		A	1S    	1	
+313	11	Pacifico, Islas Del	jabregu		27/03/2009 18:28:42		A	1T    	1	
+314	11	Republica Arabe Unida	jabregu		27/03/2009 18:28:42		A	1U    	1	
+315	11	Wake, Isla	jabregu		27/03/2009 18:28:42		A	1V    	1	
+316	11	Territorio Autonomo De Palestina	jabregu	jabregu	27/03/2009 18:28:42	05/04/2011 19:53:54	A	1W    	1	
+390	8	Política	rpanizo		07/05/2012 08:54:07		A		1	0
+31	3	Compra	rpanizo	jabregu	01/02/2008 11:37:18	12/05/2011 19:14:54	A		1	
+32	3	Donación	rpanizo		01/02/2008 11:37:49		A		1	
+33	3	Canje	rpanizo		01/02/2008 11:37:55		A		1	
+34	3	Suscripción	rpanizo	jabregu	01/02/2008 11:38:21	27/02/2009 14:20:04	A		1	
+35	4	Diaria	rpanizo	jabregu	01/02/2008 11:38:30	08/04/2011 20:30:07	A		1	
+36	4	Semanal	rpanizo	jabregu	01/02/2008 11:38:35	15/04/2011 19:35:22	A		1	
+37	4	Quincenal	rpanizo	jabregu	01/02/2008 11:38:40	13/03/2012 11:27:42	A		1	0
+38	4	Mensual	rpanizo	jabregu	01/02/2008 11:38:45	17/02/2009 16:27:43	A		1	
+39	4	Bimestral	rpanizo		01/02/2008 11:38:50		A		1	
+40	4	Trimestral	rpanizo		01/02/2008 11:38:55		A		1	
+41	4	Cuatrimestral	rpanizo		01/02/2008 11:39:01		A		1	
+42	4	Anual	rpanizo		01/02/2008 11:39:05		A		1	
+43	4	Semestral	rpanizo	jabregu	01/02/2008 11:39:11	17/02/2009 16:27:41	A		1	
+385	13	Centro de Documentación e Información Electoral 	ADMIN		13/03/2012 10:56:28		A	CEDIE 	1	
+386	13	Escuela Electoral y de Gobierno	admin		13/03/2012 10:57:30		A	ESEG  	1	
+387	13	Museo electoral y de la Democracia	admin		13/03/2012 10:58:00		A	MUSEO 	1	
+367	1	Libro	rpanizo	rpanizo	25/05/2011 11:52:17	14/06/2011 11:28:36	I		1	
+48	5	Jurado Nacional de Elecciones	jabregu	jabregu	22/12/2008 15:42:38	15/03/2012 11:08:57	A	JNE   	1	385
+0	0	  	rpanizo		24/03/2009 00:40:17		I		1	
+51	5	Dirección General de Normatividad y Asuntos Jurídicos	rpanizo	jabregu	27/04/2010 13:49:44	15/03/2012 11:09:06	A		1	385
+44	1	VHS	rpanizo	jabregu	26/05/2008 15:10:21	15/04/2011 15:57:42	A		1	
+49	5	Escuela Electoral y de Gobernabilidad	jabregu	jabregu	22/12/2008 15:54:29	15/03/2012 11:09:16	A	EEG   	1	386
+50	5	Registro de Organizaciones Políticas	jabregu	jabregu	22/12/2008 15:54:54	15/03/2012 11:09:25	A	ROP   	1	385
+380	8	Opinión	rpanizo		14/11/2011 12:39:50		A		1	
+381	8	Editorial	rpanizo		14/11/2011 12:40:24		A		1	
+389	1	Cuadriptico	rpanizo		12/04/2012 14:55:04		A		1	0
+28	1	Libro	jabregu	jabregu	30/01/2008 12:05:14	27/04/2010 17:41:42	A		1	
+29	1	CD	jabregu	jabregu	30/01/2008 12:05:21	15/04/2011 19:34:49	A		1	
+30	1	DVD	jabregu	jabregu	30/01/2008 12:05:25	06/04/2011 16:23:19	A		1	
+391	5	Pleno 5	rpanizo	rpanizo	26/10/2012 11:14:08	26/10/2012 11:14:50	A		1	0
+392	8	Actualidad	rpanizo		23/08/2013 08:39:16		A		1	0
+393	11	República Dominicana	rpanizo		08/09/2015 16:12:04		A		1	0
+394	8	Especial	rpanizo		08/06/2016 12:25:16		A		1	0
+395	8	Separata especial	rpanizo		08/06/2016 12:25:36		A		1	0
+396	5	Fondo Editorial	rpanizo		17/10/2017 16:10:10		A		1	0
+397	8	Historia	rpanizo		18/10/2017 16:31:31		A		1	0
+398	12	Tesis	rpanizo	rpanizo	27/08/2018 14:23:09	27/08/2018 14:25:01	I	T     	1	0
+399	1	Tesis	rpanizo		27/08/2018 14:24:44		A		1	0
+1	2	Español	rpanizo	jabregu	12/09/2008 14:51:42	04/08/2011 11:02:48	A		1	
+2	2	Ingles	rpanizo	jabregu	12/09/2008 14:51:42	30/01/2008 11:25:54	A		1	
+3	2	Frances	rpanizo	jabregu	12/09/2008 14:51:42	27/04/2010 14:17:50	A		1	
+4	2	Italiano	rpanizo	jabregu	12/09/2008 14:51:42	27/04/2010 14:27:33	A		1	
+5	2	Portugues	rpanizo	jabregu	12/09/2008 14:51:42	06/04/2011 19:46:37	A		1	
+6	2	Quechua	rpanizo	jabregu	12/09/2008 14:51:42	06/04/2011 19:46:21	A		1	
+379	5	Museo Electoral y de la Democracia	rpanizo	jabregu	07/10/2011 10:07:55	13/03/2012 11:29:33	A		1	387
+384	11	peru	jabregu		12/03/2012 10:09:33		A		1	
+47	4	Irregular	rpanizo	jabregu	12/09/2008 14:51:42	08/09/2011 08:48:04	A		1	
+374	11	Estados Unidos	rpanizo		11/07/2011 11:01:22		A		1	
+373	11	España	rpanizo	rpanizo	11/07/2011 10:46:49	11/07/2011 10:46:52	A		1	
+371	12	carta	rpanizo		13/06/2011 16:46:32		A		1	
+317	5	Dirección Nacional de Educación y Formación Cívica Ciudadana	jabregu	jabregu	27/04/2010 15:21:47	13/03/2012 11:42:35	A		1	385
+318	5	Dirección Nacional de Fiscalización y Procesos Electorales	jabregu	jabregu	27/04/2010 15:22:10	13/03/2012 11:42:43	A		1	385
+319	5	Procuraduría Pública	jabregu	jabregu	27/04/2010 15:22:32	13/03/2012 11:42:55	A	PP    	1	385
+320	5	Dirección General de Planeamiento  Innovación y Desarrollo	jabregu	jabregu	27/04/2010 15:23:02	13/03/2012 11:43:32	A		1	385
+321	5	Secretaría General	jabregu	jabregu	27/04/2010 15:23:15	13/03/2012 11:43:48	A		1	385
+322	5	Dirección Central de Gestión Institucional	jabregu	jabregu	27/04/2010 15:23:36	15/03/2012 11:06:19	A		1	385
+323	5	Servicios al Ciudadano	jabregu	jabregu	27/04/2010 15:23:56	15/03/2012 11:06:25	A		1	385
+324	5	Dirección General de Recursos y Servicios	jabregu	jabregu	27/04/2010 15:24:25	15/03/2012 11:06:33	A		1	385
+325	5	Dirección de Cooperación y Relaciones Internacionales	jabregu	jabregu	27/04/2010 15:24:50	15/03/2012 11:06:40	A		1	385
+326	5	Oficina de Comunicaciones	jabregu	jabregu	27/04/2010 15:25:03	15/03/2012 11:06:51	A		1	385
+327	5	Dirección de Estadistica y Desarrollo Técnologico	jabregu	jabregu	27/04/2010 15:25:28	15/03/2012 11:06:58	A		1	385
+328	5	Presidencia	jabregu	jabregu	27/04/2010 15:25:37	15/03/2012 11:07:05	A		1	385
+329	5	Pleno 1	jabregu	jabregu	27/04/2010 15:25:49	15/03/2012 11:07:12	A		1	385
+330	5	Pleno 2	jabregu	jabregu	27/04/2010 15:25:59	15/03/2012 11:07:29	A		1	385
+331	5	Pleno 3	jabregu	jabregu	27/04/2010 15:26:06	15/03/2012 11:07:35	A		1	385
+332	5	Pleno 4	jabregu	jabregu	27/04/2010 15:26:13	15/03/2012 11:07:41	A		1	385
+334	1	Folleto	rpanizo	jabregu	29/11/2010 10:07:18	08/09/2011 17:50:38	A		1	
+335	1	Documento	rpanizo	jabregu	29/11/2010 10:07:44	15/04/2011 15:57:29	A		1	
+336	1	Tríptico	rpanizo	jabregu	29/11/2010 10:08:18	08/09/2011 17:50:27	A		1	
+337	1	Afiche	rpanizo	jabregu	29/11/2010 10:08:30	16/08/2011 15:50:28	A		1	
+372	11	Perú	rpanizo		11/07/2011 10:07:14		A		1	
+339	5	Organo de Control Institucional	jabregu	jabregu	29/11/2010 10:11:02	15/03/2012 11:07:21	A		1	385
+375	11	Colombia	rpanizo		22/07/2011 15:00:52		A		1	
+340	5	Logística	rpanizo	jabregu	19/01/2011 11:15:09	15/03/2012 11:08:49	A		1	385
+370	12	Circular	jabregu		07/06/2011 12:21:11		A		1	
+388	1	Díptico	rpanizo		03/04/2012 12:30:35		A		1	0
+382	8	Internacional	rpanizo		16/12/2011 10:22:20		A		1	
+368	12	Memorandum	jabregu	jabregu	07/06/2011 12:10:02	07/06/2011 12:20:36	A		1	
+369	12	Oficio	jabregu		07/06/2011 12:10:40		A		1	
+383	8	Politika	rpanizo		09/02/2012 12:27:33		A		1	
+45	1	Disquete	rpanizo	jabregu	29/05/2008 10:12:35	09/06/2010 11:37:33	A		1	
+52	11	Andorra	jabregu	jabregu	27/03/2009 18:28:41	07/04/2011 09:24:53	A	AD    	1	
+53	11	United Arab Emirates	jabregu		27/03/2009 18:28:41		A	AE    	1	
+54	11	Afghanistan	jabregu		27/03/2009 18:28:41		A	AF    	1	
+55	11	Antigua And Barbuda	jabregu		27/03/2009 18:28:41		A	AG    	1	
+56	11	Anguilla	jabregu		27/03/2009 18:28:41		A	AI    	1	
+57	11	Albania	jabregu		27/03/2009 18:28:41		A	AL    	1	
+58	11	Armenia	jabregu		27/03/2009 18:28:41		A	AM    	1	
+59	11	Netherlands Antilles	jabregu		27/03/2009 18:28:41		A	AN    	1	
+60	11	Angola	jabregu		27/03/2009 18:28:41		A	AO    	1	
+61	11	Antarctica	jabregu		27/03/2009 18:28:41		A	AQ    	1	
+62	11	Argentina	jabregu		27/03/2009 18:28:41		A	AR    	1	
+63	11	American Samoa	jabregu		27/03/2009 18:28:41		A	AS    	1	
+64	11	Austria	jabregu		27/03/2009 18:28:41		A	AT    	1	
+65	11	Australia	jabregu		27/03/2009 18:28:41		A	AU    	1	
+66	11	Aruba	jabregu		27/03/2009 18:28:41		A	AW    	1	
+67	11	Azerbaijan	jabregu		27/03/2009 18:28:41		A	AZ    	1	
+68	11	Bosnia And Herzegovina	jabregu		27/03/2009 18:28:41		A	BA    	1	
+69	11	Barbados	jabregu		27/03/2009 18:28:41		A	BB    	1	
+70	11	Bangladesh	jabregu		27/03/2009 18:28:41		A	BD    	1	
+71	11	Belgium	jabregu		27/03/2009 18:28:41		A	BE    	1	
+72	11	Burkina Faso	jabregu		27/03/2009 18:28:41		A	BF    	1	
+73	11	Bulgaria	jabregu		27/03/2009 18:28:41		A	BG    	1	
+74	11	Bahrain	jabregu		27/03/2009 18:28:41		A	BH    	1	
+75	11	Burundi	jabregu		27/03/2009 18:28:41		A	BI    	1	
+76	11	Benin	jabregu		27/03/2009 18:28:41		A	BJ    	1	
+77	11	Bermuda	jabregu		27/03/2009 18:28:41		A	BM    	1	
+78	11	Brunei Darussalam	jabregu		27/03/2009 18:28:41		A	BN    	1	
+79	11	Bolivia	jabregu		27/03/2009 18:28:41		A	BO    	1	
+80	11	Brasil	jabregu		27/03/2009 18:28:41		A	BR    	1	
+81	11	Bahamas	jabregu		27/03/2009 18:28:41		A	BS    	1	
+82	11	Bhutan	jabregu		27/03/2009 18:28:41		A	BT    	1	
+83	11	Bouvet Island	jabregu		27/03/2009 18:28:41		A	BV    	1	
+84	11	Botswana	jabregu		27/03/2009 18:28:41		A	BW    	1	
+85	11	Belarus	jabregu		27/03/2009 18:28:41		A	BY    	1	
+86	11	Belize	jabregu		27/03/2009 18:28:41		A	BZ    	1	
+87	11	Canada	jabregu		27/03/2009 18:28:41		A	CA    	1	
+88	11	Cocos (Keeling) Islands	jabregu		27/03/2009 18:28:41		A	CC    	1	
+89	11	Central African Republic	jabregu		27/03/2009 18:28:41		A	CF    	1	
+90	11	Congo	jabregu		27/03/2009 18:28:41		A	CG    	1	
+91	11	Switzerland	jabregu		27/03/2009 18:28:41		A	CH    	1	
+92	11	Cote D'Ivoire	jabregu		27/03/2009 18:28:41		A	CI    	1	
+93	11	Cook Islands	jabregu		27/03/2009 18:28:41		A	CK    	1	
+94	11	Chile	jabregu		27/03/2009 18:28:41		A	CL    	1	
+95	11	Cameroon	jabregu		27/03/2009 18:28:41		A	CM    	1	

@@ -1,0 +1,85 @@
+﻿/* ================================================================ 
+This copyright notice must be kept untouched in the stylesheet at 
+all times.
+
+The original version of this stylesheet and the associated (x)html
+is available at http://www.stunicholls.com/menu/pro_drop_2.html
+Copyright (c) 2005-2007 Stu Nicholls. All rights reserved.
+This stylesheet and the associated (x)html may be modified in any 
+way to fit your requirements.
+=================================================================== */
+#menu 
+{
+    border:none;
+}
+.preload1 {background: url(../images/header/three_1.jpg);}
+.preload2 {background: url(../images/header/three_1a.jpg);}
+
+#nav {padding:0; margin:0; list-style:none; height:38px; background:#fff url(../images/header/three_0.jpg) repeat-x; position:relative; z-index:500; font-family:arial, verdana, sans-serif; text-align:left;}
+#nav li.top {display:block; float:left; position:relative; height:38px;}
+#nav li a.top_link {display:block; float:left; height:35px; line-height:33px; color:#FFFFFF; text-decoration:none; font-size:11px; font-weight:bold; padding:0 0 0 12px; cursor:pointer;background: url(../images/header/three_0.jpg);}
+#nav li a.top_link span {float:left; display:block; padding:0 24px 0 12px; height:35px; background: url(../images/header/three_0.jpg) right top no-repeat;}
+#nav li a.top_link span.down {float:left; display:block; padding:0 24px 0 12px; height:35px; background: url(../images/header/three_0a.jpg) no-repeat right top;}
+
+#nav li:hover a.top_link
+{
+	color: #99FF33;
+	background: url(../images/header/three_1.jpg) no-repeat;
+}
+#nav li:hover a.top_link span {background:url(../images/header/three_1.jpg) no-repeat right top;}
+#nav li:hover a.top_link span.down {background:url(../images/header/three_1a.jpg) no-repeat right top;}
+
+/* Default list styling */
+
+#nav li:hover {position:relative; z-index:200;}
+
+#nav li:hover ul.sub
+{
+	background-position: #043A63;
+	left: 1px;
+	top: 38px;
+	background: #043A63;
+	padding: 3px;
+	border: 1px solid #999999;
+	white-space: nowrap;
+	width: 170px;
+	height: auto;
+	z-index: 300;
+	color: #FFFFFF;
+}
+#nav li:hover ul.sub li
+{display:block; height:20px; position:relative; float:left; width:170px; font-weight:normal;}
+#nav li:hover ul.sub li a
+{display:block; font-size:11px; height:18px; width:170px; line-height:18px; text-indent:5px; color:#FFFFFF; text-decoration:none;border:1px solid #043A63;}
+#nav li ul.sub li a.fly
+{background:#043A63 url(../images/header/arrow.gif) 160px 6px no-repeat;}
+#nav li:hover ul.sub li a:hover 
+{background:#000000; color:#FFFFFF; border-color:#fff;}
+#nav li:hover ul.sub li a.fly:hover
+{background:#000000 url(../images/header/arrow_over.gif) 160px 6px no-repeat; color:#FFFFFF;}
+
+
+#nav li:hover li:hover ul,
+#nav li:hover li:hover li:hover ul,
+#nav li:hover li:hover li:hover li:hover ul,
+#nav li:hover li:hover li:hover li:hover li:hover ul
+{left:170px; top:-4px; background: #043A63; padding:3px; border:1px solid #999999; white-space:nowrap; width:170px; z-index:400; height:auto;}
+
+#nav ul, 
+#nav li:hover ul ul,
+#nav li:hover li:hover ul ul,
+#nav li:hover li:hover li:hover ul ul,
+#nav li:hover li:hover li:hover li:hover ul ul
+{position:absolute; left:-9999px; top:-9999px; width:0; height:0; margin:0; padding:0; list-style:none;}
+
+#nav li:hover li:hover a.fly,
+#nav li:hover li:hover li:hover a.fly,
+#nav li:hover li:hover li:hover li:hover a.fly,
+#nav li:hover li:hover li:hover li:hover li:hover a.fly
+{background:#000000 url(../images/header/arrow_over.gif) 160px 6px no-repeat; color:#FFFFFF; border-color:#fff;} 
+
+#nav li:hover li:hover li a.fly,
+#nav li:hover li:hover li:hover li a.fly,
+#nav li:hover li:hover li:hover li:hover li a.fly
+{background:#043A63 url(../images/header/arrow.gif) 160px 6px no-repeat; color:#FFFFFF; border-color:#043A63;} 
+

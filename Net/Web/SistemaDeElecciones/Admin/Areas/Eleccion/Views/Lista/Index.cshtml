@@ -1,0 +1,172 @@
+@model ListaModel
+@{
+    ViewBag.Title = Yo.NoEmpresa + " - Lista";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ContentModel Content = new()
+            {
+                Id = "Lista",
+                Title = new() { TxTitle = "Listas", TxDescription = "Mantenimiento de Listas" },
+                Toolbar = new()
+                {
+                    Filter = new()
+                }
+            };
+    ViewBag.Content = Content;
+}
+
+@section filterheader {
+    <div class="mb-10">
+        <label for="IDELECCION" class="form-label fw-bold required"> Elección:</label>
+        <div>
+            <select id="IDELECCION" name="IDELECCION" data-mz-name-field="TXELECCION" data-type="int" required class="form-select" asp-items="@ViewBag.EleccionLst">
+                <option value="">.:Seleccionar:.</option>
+            </select>
+        </div>
+    </div>
+}
+
+    <div id="Content@(Content.Id)Container" class="container">
+        <div class="card">
+            <div class="card-header border-0 pt-6">
+                <div class="card-title">
+                    <div class="d-flex align-items-center position-relative my-1">
+                        @(new IconModel(IconType.General.Gen021) { OtherCss = "position-absolute ms-4" }.Get())
+                    <input type="text" id="TxInputSearch" name="TxInputSearch" class="form-control w-250px ps-15" placeholder="Buscar" />
+                </div>
+            </div>
+            <div class="card-toolbar">
+                <div class="d-flex justify-content-end">
+                    <button type="button" id="Btn@(Content.Id)Exportar" skin="export" is="mz-button"></button>
+                    <button type="button" id="Btn@(Content.Id)Nuevo" accesskey="N" data-codigo='@Html2.Codigo(new {CoEstadoPagina = Enu.EstadoPagina.Nuevo })' skin="new" is="mz-button"></button>
+                </div>
+            </div>
+        </div>
+        <div id="All@(Content.Id)Container" class="card-body"></div>
+    </div>
+</div>
+
+@section scripts {
+    <script src="~/assetscustom/js/area/eleccion/candidato/index.js" type="text/javascript"></script>
+    <script type="text/javascript">
+
+        (function (xyz, undefined) {
+            let ctn = new prefijElementStandart("Lista");
+            let winLista;
+
+            let filter1 = param => {
+                let data = extend(param, toJson(ctn.filterHeader));
+                getV('Eleccion/Lista/Title', { d: data }).then(d => {
+                    if (nvl(d, null) !== null) {
+                        _(ctn.title).html(d);
+                        xyz.getAll();
+                        _(ctn.container).fadeIn();
+                    } else {
+                        _(ctn.container).fadeOut();
+                    }
+                });
+            };
+
+            let getParam = param => {
+                //ContentTipoHijoFilter2
+                let filter = extend(toJson(ctn.breadCrumb), param);
+                filter.TxInputSearch = _(ctn.containerY("TxInputSearch"))[0].value;
+                //let data = {};
+                //data.Filter = filter;
+                return filter;
+            }
+
+
+            xyz.init = () => {
+                _(ctn.container).hide();
+
+                _(ctn.filterHeaderFilter).on("click", filter1);
+                _(ctn.filterHeaderReset).on("click", () => {
+                    _(ctn.filterHeaderY("IDELECCION"))[0].value = "";
+                    filter1();
+                });
+
+                _(ctn.containerY("TxInputSearch")).on("keypress", getAll2);
+                _(ctn.containerY("BtnListaNuevo")).on("click", xyz.getById);
+            };
+
+            let getAll2 = (data, e) => {
+                let code = e.keyCode || e.which;
+                if (code === 13) {
+                    e.preventDefault();
+                    xyz.getAll();
+                }
+            };
+
+            xyz.getAll = param => {
+                let data = getParam(param);
+                getV("Eleccion/Lista/GetAll", { d: data }).then(d => {
+                    MzCmd("lista",
+                        {
+                            ctn: ctn,
+                            all: "getAll",
+                            view: d,
+                            list: [["state", "updateState"], ["delete", "delete"], ["edit", "getById"]]
+                        });
+                });
+            };
+
+            xyz.getById = param => {
+                let data = extend(toJson(ctn.breadCrumb), param);
+                getV("Eleccion/Lista/GetById", { d: data }).then(d => {
+                    winLista = new MzWin(d,
+                        {
+                            id: "ListaGetById",
+                            //title: "Lista",
+                            //size: mz.sizeModal.full,
+                            saveButton: {
+                                function: ctn.nameSpace + "insertAndUpdate"
+                            },
+                            activePlugin: {
+                                formList: ["FrmListaGetById"],
+                                validateForm: true
+                            }
+                        });
+
+                    injectCandidatoContainer();
+                });
+            };
+
+            let injectCandidatoContainer = () => {
+                let data = _('#FrmListaGetById').param();
+                getV('Eleccion/Candidato/Index', { d: data }).then(d => {
+                    _('#FrmListaGetById #InjectCandidatoContainer').html(d);
+                    candidato.init();
+                });
+            };
+
+            xyz.insertAndUpdate = () => {
+                if (winLista.getValidateForm().valid()) {
+                    let data = toJson("#FrmListaGetById");
+                    postV("Eleccion/ListaApi/" + saveState(data), { d: data, ctn: ctn }).then(item => {
+                        msgExito();
+                        xyz.getById(item);
+                        xyz.getAll();
+                    });
+                }
+            };
+
+            xyz.delete = x => {
+                postV("Eleccion/ListaApi/Delete", { d: x }).then(item => {
+                    msgExito("Se elimino el registro.");
+                    xyz.getAll();
+                });
+            };
+
+            xyz.updateState = x => {
+                postV("Eleccion/ListaApi/UpdateState", { d: x }).then(item => {
+                    msgExito();
+                    xyz.getAll();
+                });
+            };
+
+        }(window.lista = window.xyz || {}));
+
+        lista.init();
+
+    </script>
+}

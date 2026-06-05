@@ -1,0 +1,636 @@
+/*Tipos de archivo*/
+.doc, .docx, .pdf, .jpg, .html, .zip {
+    display: inline-block;
+    text-indent: -9999px;
+    width: 24px;
+    height: 24px;
+    background-size: 24px 24px;
+    padding-left: 18px !important;
+    /*display: block;
+  text-indent: -9999px;
+  width: 100px;
+  height: 82px;
+  background: url(kiwi.svg);
+  background-size: 100px 82px;*/
+}
+
+.docx {
+    background: url(../../assets/media/svg/files/doc.svg);
+}
+
+.doc {
+    background: url(../../assets/media/svg/files/doc.svg);
+}
+
+.pdf {
+    background: url(../../assets/media/svg/files/pdf.svg);
+}
+
+.jpg {
+    background: url(../../assets/media/svg/files/jpg.svg);
+}
+
+.html {
+    background: url(../../assets/media/svg/files/html.svg);
+}
+
+
+/**Input clearable**/
+.clearable {
+    background: #fff url(data:image/gif;base64,R0lGODlhBwAHAIAAAP///5KSkiH5BAAAAAAALAAAAAAHAAcAAAIMTICmsGrIXnLxuDMLADs) no-repeat right -10px center;
+    /*border: 1px solid #999;
+    padding: 3px 18px 3px 4px;*/ /* Use the same right padding (18) in jQ! */
+    /*border-radius: 3px;
+    transition: background 0.4s;*/
+}
+
+input::-webkit-search-cancel-button {
+    -webkit-appearance: searchfield-cancel-button;
+}
+    .clearable.x {
+        background-position: right 5px center;
+    }
+    /* (jQ) Show icon */
+    .clearable.onX {
+        cursor: pointer;
+    }
+    /* (jQ) hover cursor style */
+    .clearable::-ms-clear {
+        display: none;
+        width: 0;
+        height: 0;
+    }
+/* Remove IE default X */
+/**Fin clearable**/
+
+
+
+#mz_overlay {
+    display: none;
+    background-color: #fff;
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    opacity: 0.5;
+    z-index: 20000;
+    background: rgba( 255, 255, 255, .3 ) url(data:image/png;base64,R0lGODlhIAAgAPMAAP///wAAAMbGxoSEhLa2tpqamjY2NlZWVtjY2OTk5Ly8vB4eHgQEBAAAAAAAAAAAACH/C05FVFNDQVBFMi4wAwEAAAAh/hpDcmVhdGVkIHdpdGggYWpheGxvYWQuaW5mbwAh+QQJCgAAACwAAAAAIAAgAAAE5xDISWlhperN52JLhSSdRgwVo1ICQZRUsiwHpTJT4iowNS8vyW2icCF6k8HMMBkCEDskxTBDAZwuAkkqIfxIQyhBQBFvAQSDITM5VDW6XNE4KagNh6Bgwe60smQUB3d4Rz1ZBApnFASDd0hihh12BkE9kjAJVlycXIg7CQIFA6SlnJ87paqbSKiKoqusnbMdmDC2tXQlkUhziYtyWTxIfy6BE8WJt5YJvpJivxNaGmLHT0VnOgSYf0dZXS7APdpB309RnHOG5gDqXGLDaC457D1zZ/V/nmOM82XiHRLYKhKP1oZmADdEAAAh+QQJCgAAACwAAAAAIAAgAAAE6hDISWlZpOrNp1lGNRSdRpDUolIGw5RUYhhHukqFu8DsrEyqnWThGvAmhVlteBvojpTDDBUEIFwMFBRAmBkSgOrBFZogCASwBDEY/CZSg7GSE0gSCjQBMVG023xWBhklAnoEdhQEfyNqMIcKjhRsjEdnezB+A4k8gTwJhFuiW4dokXiloUepBAp5qaKpp6+Ho7aWW54wl7obvEe0kRuoplCGepwSx2jJvqHEmGt6whJpGpfJCHmOoNHKaHx61WiSR92E4lbFoq+B6QDtuetcaBPnW6+O7wDHpIiK9SaVK5GgV543tzjgGcghAgAh+QQJCgAAACwAAAAAIAAgAAAE7hDISSkxpOrN5zFHNWRdhSiVoVLHspRUMoyUakyEe8PTPCATW9A14E0UvuAKMNAZKYUZCiBMuBakSQKG8G2FzUWox2AUtAQFcBKlVQoLgQReZhQlCIJesQXI5B0CBnUMOxMCenoCfTCEWBsJColTMANldx15BGs8B5wlCZ9Po6OJkwmRpnqkqnuSrayqfKmqpLajoiW5HJq7FL1Gr2mMMcKUMIiJgIemy7xZtJsTmsM4xHiKv5KMCXqfyUCJEonXPN2rAOIAmsfB3uPoAK++G+w48edZPK+M6hLJpQg484enXIdQFSS1u6UhksENEQAAIfkECQoAAAAsAAAAACAAIAAABOcQyEmpGKLqzWcZRVUQnZYg1aBSh2GUVEIQ2aQOE+G+cD4ntpWkZQj1JIiZIogDFFyHI0UxQwFugMSOFIPJftfVAEoZLBbcLEFhlQiqGp1Vd140AUklUN3eCA51C1EWMzMCezCBBmkxVIVHBWd3HHl9JQOIJSdSnJ0TDKChCwUJjoWMPaGqDKannasMo6WnM562R5YluZRwur0wpgqZE7NKUm+FNRPIhjBJxKZteWuIBMN4zRMIVIhffcgojwCF117i4nlLnY5ztRLsnOk+aV+oJY7V7m76PdkS4trKcdg0Zc0tTcKkRAAAIfkECQoAAAAsAAAAACAAIAAABO4QyEkpKqjqzScpRaVkXZWQEximw1BSCUEIlDohrft6cpKCk5xid5MNJTaAIkekKGQkWyKHkvhKsR7ARmitkAYDYRIbUQRQjWBwJRzChi9CRlBcY1UN4g0/VNB0AlcvcAYHRyZPdEQFYV8ccwR5HWxEJ02YmRMLnJ1xCYp0Y5idpQuhopmmC2KgojKasUQDk5BNAwwMOh2RtRq5uQuPZKGIJQIGwAwGf6I0JXMpC8C7kXWDBINFMxS4DKMAWVWAGYsAdNqW5uaRxkSKJOZKaU3tPOBZ4DuK2LATgJhkPJMgTwKCdFjyPHEnKxFCDhEAACH5BAkKAAAALAAAAAAgACAAAATzEMhJaVKp6s2nIkolIJ2WkBShpkVRWqqQrhLSEu9MZJKK9y1ZrqYK9WiClmvoUaF8gIQSNeF1Er4MNFn4SRSDARWroAIETg1iVwuHjYB1kYc1mwruwXKC9gmsJXliGxc+XiUCby9ydh1sOSdMkpMTBpaXBzsfhoc5l58Gm5yToAaZhaOUqjkDgCWNHAULCwOLaTmzswadEqggQwgHuQsHIoZCHQMMQgQGubVEcxOPFAcMDAYUA85eWARmfSRQCdcMe0zeP1AAygwLlJtPNAAL19DARdPzBOWSm1brJBi45soRAWQAAkrQIykShQ9wVhHCwCQCACH5BAkKAAAALAAAAAAgACAAAATrEMhJaVKp6s2nIkqFZF2VIBWhUsJaTokqUCoBq+E71SRQeyqUToLA7VxF0JDyIQh/MVVPMt1ECZlfcjZJ9mIKoaTl1MRIl5o4CUKXOwmyrCInCKqcWtvadL2SYhyASyNDJ0uIiRMDjI0Fd30/iI2UA5GSS5UDj2l6NoqgOgN4gksEBgYFf0FDqKgHnyZ9OX8HrgYHdHpcHQULXAS2qKpENRg7eAMLC7kTBaixUYFkKAzWAAnLC7FLVxLWDBLKCwaKTULgEwbLA4hJtOkSBNqITT3xEgfLpBtzE/jiuL04RGEBgwWhShRgQExHBAAh+QQJCgAAACwAAAAAIAAgAAAE7xDISWlSqerNpyJKhWRdlSAVoVLCWk6JKlAqAavhO9UkUHsqlE6CwO1cRdCQ8iEIfzFVTzLdRAmZX3I2SfZiCqGk5dTESJeaOAlClzsJsqwiJwiqnFrb2nS9kmIcgEsjQydLiIlHehhpejaIjzh9eomSjZR+ipslWIRLAgMDOR2DOqKogTB9pCUJBagDBXR6XB0EBkIIsaRsGGMMAxoDBgYHTKJiUYEGDAzHC9EACcUGkIgFzgwZ0QsSBcXHiQvOwgDdEwfFs0sDzt4S6BK4xYjkDOzn0unFeBzOBijIm1Dgmg5YFQwsCMjp1oJ8LyIAACH5BAkKAAAALAAAAAAgACAAAATwEMhJaVKp6s2nIkqFZF2VIBWhUsJaTokqUCoBq+E71SRQeyqUToLA7VxF0JDyIQh/MVVPMt1ECZlfcjZJ9mIKoaTl1MRIl5o4CUKXOwmyrCInCKqcWtvadL2SYhyASyNDJ0uIiUd6GGl6NoiPOH16iZKNlH6KmyWFOggHhEEvAwwMA0N9GBsEC6amhnVcEwavDAazGwIDaH1ipaYLBUTCGgQDA8NdHz0FpqgTBwsLqAbWAAnIA4FWKdMLGdYGEgraigbT0OITBcg5QwPT4xLrROZL6AuQAPUS7bxLpoWidY0JtxLHKhwwMJBTHgPKdEQAACH5BAkKAAAALAAAAAAgACAAAATrEMhJaVKp6s2nIkqFZF2VIBWhUsJaTokqUCoBq+E71SRQeyqUToLA7VxF0JDyIQh/MVVPMt1ECZlfcjZJ9mIKoaTl1MRIl5o4CUKXOwmyrCInCKqcWtvadL2SYhyASyNDJ0uIiUd6GAULDJCRiXo1CpGXDJOUjY+Yip9DhToJA4RBLwMLCwVDfRgbBAaqqoZ1XBMHswsHtxtFaH1iqaoGNgAIxRpbFAgfPQSqpbgGBqUD1wBXeCYp1AYZ19JJOYgH1KwA4UBvQwXUBxPqVD9L3sbp2BNk2xvvFPJd+MFCN6HAAIKgNggY0KtEBAAh+QQJCgAAACwAAAAAIAAgAAAE6BDISWlSqerNpyJKhWRdlSAVoVLCWk6JKlAqAavhO9UkUHsqlE6CwO1cRdCQ8iEIfzFVTzLdRAmZX3I2SfYIDMaAFdTESJeaEDAIMxYFqrOUaNW4E4ObYcCXaiBVEgULe0NJaxxtYksjh2NLkZISgDgJhHthkpU4mW6blRiYmZOlh4JWkDqILwUGBnE6TYEbCgevr0N1gH4At7gHiRpFaLNrrq8HNgAJA70AWxQIH1+vsYMDAzZQPC9VCNkDWUhGkuE5PxJNwiUK4UfLzOlD4WvzAHaoG9nxPi5d+jYUqfAhhykOFwJWiAAAIfkECQoAAAAsAAAAACAAIAAABPAQyElpUqnqzaciSoVkXVUMFaFSwlpOCcMYlErAavhOMnNLNo8KsZsMZItJEIDIFSkLGQoQTNhIsFehRww2CQLKF0tYGKYSg+ygsZIuNqJksKgbfgIGepNo2cIUB3V1B3IvNiBYNQaDSTtfhhx0CwVPI0UJe0+bm4g5VgcGoqOcnjmjqDSdnhgEoamcsZuXO1aWQy8KAwOAuTYYGwi7w5h+Kr0SJ8MFihpNbx+4Erq7BYBuzsdiH1jCAzoSfl0rVirNbRXlBBlLX+BP0XJLAPGzTkAuAOqb0WT5AH7OcdCm5B8TgRwSRKIHQtaLCwg1RAAAOwAAAAAAAAAAAA==) 50% 50% no-repeat;
+}
+
+
+/**Zoom Image**/
+#imgZoom {
+    /*myImg*/
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+    #imgZoom:hover {
+        /*imgZoom*/
+        opacity: 0.7;
+    }
+
+/* The Modal (background) */
+#divZoom, .divZoom {
+    /*.modal*/
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 10000; /* Sit on top */
+    padding-top: 100px; /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    /*background-color: rgb(0,0,0); /* Fallback color */
+    background-color: rgba(0,0,0,0.9); /* Black w/ opacity */
+}
+
+
+
+
+/* Modal Content (image) */
+.modalcontentzoom {
+    /*.modal-content*/
+    margin: auto;
+    display: block;
+    width: 80%;
+    max-width: 700px;
+    z-index: 19000;
+    /*margin: auto;
+    padding: 20px;    
+    width: 80%;*/
+}
+
+/* Caption of Modal Image */
+#captionZoom {
+    /*#caption*/
+    margin: auto;
+    display: block;
+    width: 80%;
+    max-width: 700px;
+    text-align: center;
+    color: #ccc;
+    padding: 10px 0;
+    height: 150px;
+}
+
+/* Add Animation */
+.modalcontentzoom, #captionZoom {
+    /*.modal-content, #caption*/
+    -webkit-animation-name: zoom;
+    -webkit-animation-duration: 0.6s;
+    animation-name: zoom;
+    animation-duration: 0.6s;
+}
+
+@-webkit-keyframes zoom {
+    from {
+        -webkit-transform: scale(0)
+    }
+
+    to {
+        -webkit-transform: scale(1)
+    }
+}
+
+@keyframes zoom {
+    from {
+        transform: scale(0)
+    }
+
+    to {
+        transform: scale(1)
+    }
+}
+
+/* The Close Button */
+.closezoom {
+    position: absolute;
+    top: 15px;
+    right: 35px;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+    .closezoom:hover, .closezoom:focus {
+        color: #bbb;
+        text-decoration: none;
+        cursor: pointer;
+    }
+
+
+/* 100% Image Width on Smaller Screens */
+@media only screen and (max-width: 700px) {
+    .modalcontentzoom {
+        width: 100%;
+    }
+}
+
+/**Fin Zoom Image**/
+
+
+
+
+/*Grid Table
+   
+
+*/
+
+.div-table-cell-relleno {
+    border-bottom: 1px solid #ffffff !important;
+    border-top: 1px solid #ffffff !important;
+    border-left: 1px solid #d0d6db;
+    padding-top: 2px;
+    margin-right: -1px;
+    margin-bottom: -1px;
+}
+
+.div-table-cell-ajusta > div {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/*.grid-body [class^="col"] {
+ 
+}*/
+
+@media screen and (min-width: 767px) {
+    .grid-body [class^="col"], .grid-head [class^="col"] {
+        border-left: var(--bs-border-width) var(--bs-border-style) var(--bs-border-color) !important;
+        border-left: -1px;
+
+        padding-top: .2rem;
+        padding-bottom: .2rem;
+    }
+}
+
+/*@media screen and (min-width: 768px) {
+    .grid-body [class^="col"] {
+    }
+}*/
+        /*/*.grid2-body .col {
+    border: 1px solid #c9c9c9;
+}
+
+
+
+.grid2-body .col:not(:last-child) {
+    border-right-width: 0;
+}
+
+.grid2-body .row:not(:last-child) .col {
+    border-bottom-width: 0;
+}*/
+        /*@media screen and (max-width: 767px) {
+    .grid2-body > div, .grid2-head > div, .grid2-foot > div {
+        border: 1px solid #eff2f5;
+        outline: 1px solid #eff2f5;
+    }
+    .grid2-body, .grid2-head, .grid2-foot {
+        border: 1px solid #eff2f5;
+        outline: 1px solid #eff2f5;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .grid2-body > div, .grid2-head > div, .grid2-foot > div {
+        border: 1px solid #eff2f5;
+        padding-top: 1px;*/
+        /*padding-left: 2px;*/
+        /*margin-right: -1px;
+        margin-bottom: -1px;
+        margin-top: -1px;
+        margin-left: -1px;
+        outline: 1px solid #eff2f5;*/
+        /*word-wrap: break-word;*/
+        /* color: black;*/
+        /*}
+}*/
+        .grid2-body, .grid2-head {
+    background-color: transparent;
+}
+    div.row-hover:nth-child(n):hover { /* It works properly */
+        background-color:honeydew;
+    }    
+
+.grid2-head > div {
+    text-align: center;
+    font-weight: bold;
+}
+  
+
+
+
+.div-table-info {
+    padding-top: 4px;
+    padding-bottom: 10px;
+    padding-left: 1px;
+    white-space: nowrap;
+    vertical-align: central;
+}
+
+.div-table-paginate {
+    margin: 0;
+    white-space: nowrap;
+    text-align: right;
+    padding-top: 2px;
+}
+
+    .div-table-paginate ul.pagination {
+        margin: 0px;
+        padding-top: 4px;
+        padding-bottom: 10px;
+        white-space: nowrap;
+        justify-content: flex-end
+    }
+
+@media screen and (max-width: 767px) {
+    /*Para poner negrita al texto cuando se achique la pantalla*/
+    div.title-phone {
+        font-weight: bold;
+    }
+
+    .div-table-info {
+        text-align: center;
+    }
+
+
+
+    .div-table-paginate ul.pagination {
+        text-align: center;
+        justify-content: center !important;
+        -webkit-box-pack: center !important;
+    }
+}
+
+.fondo-dark > div {
+    color: #E6E6E6;
+    font-weight: normal;
+    background-color: #444343;
+    border: 0;
+}
+
+[accesskey]::after {
+    content: " [" attr(accesskey) "]";
+}
+
+
+
+
+/**Control upload**/
+
+/*******************tabla grilla**********/
+table.progressTable {
+    border-collapse: collapse;
+    border: 0px;
+    width: 100%;
+}
+
+    table.progressTable tbody td {
+        border-collapse: collapse;
+        border: 1px solid #ddd;
+        line-height: normal;
+        text-align: left;
+        cursor: pointer;
+        vertical-align: middle;
+    }
+
+    table.progressTable tbody th {
+        border: 1px solid #666666;
+        padding: 5px 2px;
+        text-align: left;
+        vertical-align: top;
+    }
+
+    table.progressTable thead th {
+        border-collapse: collapse;
+        border: 1px solid #808080;
+        text-align: center;
+        font-weight: normal;
+        background-color: #CCCCCC;
+        vertical-align: middle;
+        font-weight: bold;
+    }
+
+        table.progressTable thead th:empty {
+            background: transparent;
+            border: none;
+        }
+
+
+@media only screen and (max-width: 760px), (min-device-width: 768px) and (max-device-width: 1024px) {
+
+    /* Force table to not be like tables anymore */
+    table.progressTable,
+    table.progressTable thead,
+    table.progressTable tbody,
+    table.progressTable th,
+    table.progressTable td,
+    table.progressTable tr {
+        display: block;
+        overflow: hidden;
+        -webkit-box-sizing: border-box;
+        -moz-box-sizing: border-box;
+        box-sizing: border-box;
+        float: left;
+        clear: left;
+        width: 100%
+    }
+
+        /* Hide table headers (but not display: none;, for accessibility) */
+        table.progressTable thead tr {
+            position: absolute;
+            top: -9999px;
+            left: -9999px;
+        }
+
+        table.progressTable tr {
+            margin: 0 0 1rem 0;
+        }
+
+            table.progressTable tr:nth-child(odd) {
+                background: #ccc;
+            }
+
+        table.progressTable td {
+            /* Behave  like a "row" */
+            border: none;
+            border-bottom: 1px solid #eee;
+            position: relative;
+            padding-left: 50%;
+        }
+
+            table.progressTable td:before {
+                /* Now like a table header */
+                position: absolute;
+                /* Top/left values mimic padding */
+                top: 0;
+                left: 6px;
+                width: 45%;
+                padding-right: 10px;
+                white-space: nowrap;
+            }
+
+            /*
+		Label the data
+    You could also use a data-* attribute and content for this. That way "bloats" the HTML, this way means you need to keep HTML and CSS in sync. Lea Verou has a clever way to handle with text-shadow.
+		*/
+            table.progressTable td:nth-of-type(1):before {
+                content: "Archivo";
+            }
+
+            table.progressTable td:nth-of-type(2):before {
+                content: "Tamaño";
+            }
+
+            table.progressTable td:nth-of-type(3):before {
+                content: "Progreso";
+            }
+
+            table.progressTable td:nth-of-type(4):before {
+                content: "Eliminar";
+            }
+}
+
+
+/*table.progressTable tfoot th {
+        font-weight: bold;
+        color: #000000;
+        border: 1px solid #ddd;
+        padding: 3px;
+        text-align: right;
+        vertical-align: top;
+        font-size: 11px;
+        background-color: powderblue;
+    }*/
+
+/*table.progressTable tfoot th.total, table.progressTable tbody td.total {
+            background-color: darkgrey;
+            padding: 3px;
+        }*/
+
+
+
+
+
+
+/*.total-progress {
+    text-align: right;
+    font-weight: bold;
+    background-color: chartreuse;
+    margin: 0px;
+    height: 20px
+}*/
+
+/**Fin Control upload**/
+.svg-success {
+    filter: invert(48%) sepia(79%) saturate(2476%) hue-rotate(86deg) brightness(118%) contrast(119%);
+    height: 50px;
+    width: 50px;
+}
+
+.svg-danger {
+    filter: invert(17%) sepia(97%) saturate(5214%) hue-rotate(357deg) brightness(97%) contrast(118%);
+    height: 50px;
+    width: 50px;
+}
+
+
+.mz-btn-xxs {
+    width: 20px !important;
+    height: 20px !important;
+}
+
+.mz-menu-dropdowm-height {
+    height: 20px !important;
+}
+
+
+/**Begin: treeview**/
+ul.treex li {
+    list-style-type: none;
+    position: relative;
+}
+
+    /*table:not(.dojoxGrid) {
+    color: red; except
+}*/
+
+
+
+    ul.treex li ul:not(.treex-except) {
+        /* display: block;*/
+    }
+
+    ul.treex li.open > ul:not(.treex-except) {
+        display: block;
+    }
+
+    ul.treex li a {
+        color: black;
+        text-decoration: none;
+    }
+
+        ul.treex li a:before {
+            height: 1em;
+            padding: 0 .1em;
+            font-size: .8em;
+            display: block;
+            position: absolute;
+            left: -1.3em;
+            top: .2em;
+
+        }
+
+    ul.treex li > a:not(:last-child):before {
+        font-weight: bolder;
+        content: '+';
+    }
+
+    ul.treex li.open > a:not(:last-child):before {
+        font-weight: bolder;
+        content: '-';
+    }
+
+/**End: treeview**/
+
+/**Begin: Progress label center**/
+/*.progress {
+    position: relative;
+}
+
+    .progress span {
+        position: absolute;
+        display: block;
+        width: 100%;
+        color: black;
+    }*/
+
+/**End: Progress label center**/
+
+/**Begin: lengthText**/
+.length-text {
+    /*position: absolute;*/
+    top: 100%;
+    z-index: 5;
+    max-width: 100%;
+    padding: .25rem .5rem;
+    margin-top: .1rem;
+    font-size: .875rem;
+    color: #6c757d;
+    background-color: #dee2e6;
+    border-radius: .25rem;
+    float: right;
+}
+
+.length-text-visible {
+    display: block;
+}
+.length-text-hide {
+    display: none;
+}
+
+/**End: lengthText**/
+
+/*Begin: custom toast*/
+.toast-pink {
+    background-color: #a12a80;
+}
+
+/*.toast-pink .toast-title {
+        color: #a12a80;
+}*/
+/*End: custom toast*/
+
+/*Begin: legend*/
+fieldset.mz {
+    border: 1px solid #ddd !important;
+    margin: 0;
+    min-width: 0;
+    padding: 5px;
+    position: relative;  
+    padding-left: 10px !important;
+}
+
+legend.mz {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 0px;
+    padding: 0px 5px 0px 5px;
+    background-color: #ffffff;
+    float: none !important;
+    width: auto !important;
+}
+/*End: legend*/
+
+/*Begin: colores*/
+.text-indigo {
+    color: var(--bs-indigo);
+}
+/*End: colores*/

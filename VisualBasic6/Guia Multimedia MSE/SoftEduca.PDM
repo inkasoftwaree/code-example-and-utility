@@ -1,0 +1,891 @@
+[Root]
+Most Recent Package=MSE
+
+[Package|Paquete de instalación estándar 1|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Instalador Guia MTD
+
+[Package|Paquete de instalación estándar 1|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Paquete de instalación estándar 1|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Paquete de instalación estándar 1|Files Found]
+
+[Package|Paquete de instalación estándar 1|Files Released]
+
+[Package|Paquete de instalación estándar 1|Missing Dependency Information]
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\TSCC.exe=
+
+[Package|Paquete de instalación estándar 1|Out-of-Date Dependency Information]
+
+[Package|Paquete de instalación estándar 1|Files Added]
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\TSCC.exe=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\archivados.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\buscar.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\consultar correspondencia.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\despachar correspondencia.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\documentos externos.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\documentos internos.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviados.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviar copias.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviar correspondencia.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\generar codigo.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\ingresar.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu consulta.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu operativo.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu TecnicoRegistrador OTDA.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\pendientes.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\recepcionar.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\registrar.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\remitente.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\transferir.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\visor.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\visualizar.avi=
+
+[Package|Paquete de instalación estándar 1|Files Removed]
+
+[Package|Paquete de instalación estándar 1|Files In Project]
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\Guia Multimedia MTD.exe=Yes
+C:\WINNT\system32\msvbvm60.dll=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINNT\system32\VB6ES.DLL=Yes
+C:\WINNT\system32\MCI32.OCX=Yes
+C:\WINNT\system32\MCIES.DLL=Yes
+C:\WINNT\system32\wmp.dll=Yes
+C:\WINNT\system32\MSADODC.OCX=Yes
+C:\WINNT\system32\msstdfmt.dll=Yes
+C:\WINNT\system32\STDFTES.DLL=Yes
+C:\WINNT\system32\ADODCES.DLL=Yes
+C:\Archivos de programa\Archivos comunes\System\ado\msado25.tlb=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINNT\system32\VB6STKIT.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\TSCC.exe=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\archivados.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\buscar.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\consultar correspondencia.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\despachar correspondencia.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\documentos externos.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\documentos internos.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviados.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviar copias.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviar correspondencia.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\generar codigo.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\ingresar.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu consulta.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu operativo.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu TecnicoRegistrador OTDA.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\pendientes.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\recepcionar.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\registrar.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\remitente.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\transferir.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\visor.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\visualizar.avi=Yes
+
+[Package|Paquete de instalación estándar 1|Configure Registry Files]
+Applicable=No
+
+[Package|Paquete de instalación estándar 1|Configure Remote Servers]
+Applicable=No
+
+[Package|Paquete de instalación estándar 1|Install Locations]
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\Guia Multimedia MTD.exe=$(AppPath)
+C:\WINNT\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\VB6ES.DLL=$(WinSysPath)
+C:\WINNT\system32\MCI32.OCX=$(WinSysPath)
+C:\WINNT\system32\MCIES.DLL=$(WinSysPath)
+C:\WINNT\system32\wmp.dll=$(WinSysPath)
+C:\WINNT\system32\MSADODC.OCX=$(WinSysPath)
+C:\WINNT\system32\msstdfmt.dll=$(WinSysPath)
+C:\WINNT\system32\STDFTES.DLL=$(WinSysPath)
+C:\WINNT\system32\ADODCES.DLL=$(WinSysPath)
+C:\Archivos de programa\Archivos comunes\System\ado\msado25.tlb=$(WinSysPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINNT\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\TSCC.exe=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\archivados.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\buscar.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\consultar correspondencia.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\despachar correspondencia.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\documentos externos.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\documentos internos.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviados.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviar copias.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviar correspondencia.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\generar codigo.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\ingresar.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu consulta.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu operativo.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu TecnicoRegistrador OTDA.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\pendientes.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\recepcionar.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\registrar.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\remitente.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\transferir.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\visor.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\visualizar.avi=$(AppPath)
+
+[Package|Paquete de instalación estándar 1|Configure Shared Files]
+Applicable=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\Guia Multimedia MTD.exe=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\TSCC.exe=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\archivados.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\buscar.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\consultar correspondencia.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\despachar correspondencia.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\documentos externos.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\documentos internos.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviados.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviar copias.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviar correspondencia.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\generar codigo.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\ingresar.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu consulta.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu operativo.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu TecnicoRegistrador OTDA.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\pendientes.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\recepcionar.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\registrar.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\remitente.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\transferir.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\visor.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\visualizar.avi=Yes
+
+[Package|Paquete de instalación estándar 1|Distribution]
+Type=single
+Size=
+Title=Guía Multimedia MTD
+
+[Package|Paquete de instalación estándar 1|IconGroups]
+Group0=Guía Multimedia MTD
+PrivateGroup0=-1
+Parent0=$(Programs)
+
+[Package|Paquete de instalación estándar 1|Guía Multimedia MTD]
+Icon1="Guia Multimedia MTD.exe"
+Title1=Guía Multimedia MTD
+StartIn1=$(AppPath)
+Key1=Icon1
+
+
+[Package|Paquete de instalación estándar 2|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Instalador
+
+[Package|Paquete de instalación estándar 2|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Paquete de instalación estándar 2|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Paquete de instalación estándar 2|Files Found]
+
+[Package|Paquete de instalación estándar 2|Files Released]
+
+[Package|Paquete de instalación estándar 2|Missing Dependency Information]
+
+[Package|Paquete de instalación estándar 2|Out-of-Date Dependency Information]
+
+[Package|Paquete de instalación estándar 2|Files Added]
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\archivados.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\buscar.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\consultar correspondencia.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\despachar correspondencia.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\documentos externos.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\documentos internos.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviados.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviar copias.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviar correspondencia.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\generar codigo.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\ingresar.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu consulta.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu operativo.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu TecnicoRegistrador OTDA.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\pendientes.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\recepcionar.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\registrar.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\remitente.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\transferir.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\visor.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\visualizar.avi=
+
+[Package|Paquete de instalación estándar 2|Files Removed]
+c:\archivos de programa\archivos comunes\system\ado\msado25.tlb=
+
+[Package|Paquete de instalación estándar 2|Files In Project]
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\Guia Multimedia MTD.exe=Yes
+C:\WINNT\system32\msvbvm60.dll=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINNT\system32\VB6ES.DLL=Yes
+C:\WINNT\system32\MCI32.OCX=Yes
+C:\WINNT\system32\MCIES.DLL=Yes
+C:\Archivos de programa\Archivos comunes\System\ado\msado25.tlb=No
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINNT\system32\VB6STKIT.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\archivados.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\buscar.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\consultar correspondencia.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\despachar correspondencia.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\documentos externos.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\documentos internos.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviados.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviar copias.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviar correspondencia.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\generar codigo.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\ingresar.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu consulta.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu operativo.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu TecnicoRegistrador OTDA.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\pendientes.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\recepcionar.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\registrar.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\remitente.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\transferir.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\visor.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\visualizar.avi=Yes
+
+[Package|Paquete de instalación estándar 2|Configure Registry Files]
+Applicable=No
+
+[Package|Paquete de instalación estándar 2|Configure Remote Servers]
+Applicable=No
+
+[Package|Paquete de instalación estándar 2|Install Locations]
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\Guia Multimedia MTD.exe=$(AppPath)
+C:\WINNT\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\VB6ES.DLL=$(WinSysPath)
+C:\WINNT\system32\MCI32.OCX=$(WinSysPath)
+C:\WINNT\system32\MCIES.DLL=$(WinSysPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINNT\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\archivados.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\buscar.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\consultar correspondencia.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\despachar correspondencia.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\documentos externos.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\documentos internos.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviados.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviar copias.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviar correspondencia.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\generar codigo.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\ingresar.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu consulta.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu operativo.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu TecnicoRegistrador OTDA.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\pendientes.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\recepcionar.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\registrar.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\remitente.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\transferir.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\visor.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\visualizar.avi=$(AppPath)
+
+[Package|Paquete de instalación estándar 2|Configure Shared Files]
+Applicable=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\Guia Multimedia MTD.exe=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\archivados.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\buscar.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\consultar correspondencia.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\despachar correspondencia.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\documentos externos.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\documentos internos.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviados.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviar copias.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviar correspondencia.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\generar codigo.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\ingresar.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu consulta.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu operativo.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu TecnicoRegistrador OTDA.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\pendientes.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\recepcionar.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\registrar.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\remitente.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\transferir.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\visor.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\visualizar.avi=Yes
+
+[Package|Paquete de instalación estándar 2|Distribution]
+Type=single
+Size=
+Title=Guía Multimedia MTD
+
+[Package|Paquete de instalación estándar 2|IconGroups]
+Group0=Guía Multimedia MTD
+PrivateGroup0=-1
+Parent0=$(Programs)
+
+[Package|Paquete de instalación estándar 2|Guía Multimedia MTD]
+Icon1="Guia Multimedia MTD.exe"
+Title1=Guía Multimedia MTD
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Paquete de instalación estándar 2|Package]
+PackageFolder=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Instalador
+ProjectFolder=C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo
+ServerSideCab=
+File1=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Instalador\setup.exe
+File2=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Instalador\Setup.Lst
+File3=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Instalador\Guia Multimedia MTD.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|Guia Multimedia de MTD|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Solo
+
+[Package|Guia Multimedia de MTD|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Guia Multimedia de MTD|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Guia Multimedia de MTD|Files Found]
+
+[Package|Guia Multimedia de MTD|Files Released]
+
+[Package|Guia Multimedia de MTD|Missing Dependency Information]
+
+[Package|Guia Multimedia de MTD|Out-of-Date Dependency Information]
+
+[Package|Guia Multimedia de MTD|Files Added]
+
+[Package|Guia Multimedia de MTD|Files Removed]
+c:\archivos de programa\archivos comunes\system\ado\msado25.tlb=
+
+[Package|Guia Multimedia de MTD|Files In Project]
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\Guia Multimedia MTD.exe=Yes
+C:\WINNT\system32\msvbvm60.dll=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINNT\system32\VB6ES.DLL=Yes
+C:\WINNT\system32\MCI32.OCX=Yes
+C:\WINNT\system32\MCIES.DLL=Yes
+C:\Archivos de programa\Archivos comunes\System\ado\msado25.tlb=No
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINNT\system32\VB6STKIT.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+
+[Package|Guia Multimedia de MTD|Configure Registry Files]
+Applicable=No
+
+[Package|Guia Multimedia de MTD|Configure Remote Servers]
+Applicable=No
+
+[Package|Guia Multimedia de MTD|Install Locations]
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\Guia Multimedia MTD.exe=$(AppPath)
+C:\WINNT\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\VB6ES.DLL=$(WinSysPath)
+C:\WINNT\system32\MCI32.OCX=$(WinSysPath)
+C:\WINNT\system32\MCIES.DLL=$(WinSysPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINNT\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+
+[Package|Guia Multimedia de MTD|Configure Shared Files]
+Applicable=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\Guia Multimedia MTD.exe=Yes
+
+[Package|Guia Multimedia de MTD|Distribution]
+Type=single
+Size=
+Title=Guía Multimedia MTD
+
+[Package|Guia Multimedia de MTD|IconGroups]
+Group0=Guía Multimedia MTD
+PrivateGroup0=-1
+Parent0=$(Programs)
+
+[Package|Guia Multimedia de MTD|Guía Multimedia MTD]
+Icon1="Guia Multimedia MTD.exe"
+Title1=Guía Multimedia MTD
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Guia Multimedia de MTD|Package]
+PackageFolder=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Solo
+ProjectFolder=C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo
+ServerSideCab=
+File1=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Solo\setup.exe
+File2=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Solo\Setup.Lst
+File3=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Solo\Guia Multimedia MTD.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+[Package|MTD|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Instalador
+
+[Package|MTD|Configure DAO ISAMs]
+Applicable=No
+
+[Package|MTD|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|MTD|Files Found]
+
+[Package|MTD|Files Released]
+
+[Package|MTD|Missing Dependency Information]
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\TSCC.exe=
+
+[Package|MTD|Out-of-Date Dependency Information]
+
+[Package|MTD|Files Added]
+c:\documents and settings\administrador.secgen24\mis documentos\software educativo\tscc.exe=
+c:\documents and settings\administrador.secgen24\mis documentos\software educativo\archivados.avi=
+c:\documents and settings\administrador.secgen24\mis documentos\software educativo\buscar.avi=
+c:\documents and settings\administrador.secgen24\mis documentos\software educativo\consultar correspondencia.avi=
+c:\documents and settings\administrador.secgen24\mis documentos\software educativo\despachar correspondencia.avi=
+c:\documents and settings\administrador.secgen24\mis documentos\software educativo\documentos externos.avi=
+c:\documents and settings\administrador.secgen24\mis documentos\software educativo\documentos internos.avi=
+c:\documents and settings\administrador.secgen24\mis documentos\software educativo\enviados.avi=
+c:\documents and settings\administrador.secgen24\mis documentos\software educativo\enviar copias.avi=
+c:\documents and settings\administrador.secgen24\mis documentos\software educativo\enviar correspondencia.avi=
+c:\documents and settings\administrador.secgen24\mis documentos\software educativo\generar codigo.avi=
+c:\documents and settings\administrador.secgen24\mis documentos\software educativo\ingresar.avi=
+c:\documents and settings\administrador.secgen24\mis documentos\software educativo\menu consulta.avi=
+c:\documents and settings\administrador.secgen24\mis documentos\software educativo\menu operativo.avi=
+c:\documents and settings\administrador.secgen24\mis documentos\software educativo\menu tecnicoregistrador otda.avi=
+c:\documents and settings\administrador.secgen24\mis documentos\software educativo\pendientes.avi=
+c:\documents and settings\administrador.secgen24\mis documentos\software educativo\recepcionar.avi=
+c:\documents and settings\administrador.secgen24\mis documentos\software educativo\registrar.avi=
+c:\documents and settings\administrador.secgen24\mis documentos\software educativo\remitente.avi=
+c:\documents and settings\administrador.secgen24\mis documentos\software educativo\transferir.avi=
+c:\documents and settings\administrador.secgen24\mis documentos\software educativo\visor.avi=
+c:\documents and settings\administrador.secgen24\mis documentos\software educativo\visualizar.avi=
+
+[Package|MTD|Files Removed]
+
+[Package|MTD|Files In Project]
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\Guia Multimedia MTD.exe=Yes
+C:\WINNT\system32\msvbvm60.dll=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINNT\system32\VB6ES.DLL=Yes
+C:\WINNT\system32\MCI32.OCX=Yes
+C:\WINNT\system32\MCIES.DLL=Yes
+C:\Archivos de programa\Archivos comunes\System\ado\msado25.tlb=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINNT\system32\VB6STKIT.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\TSCC.exe=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\archivados.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\buscar.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\consultar correspondencia.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\despachar correspondencia.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\documentos externos.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\documentos internos.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviados.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviar copias.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviar correspondencia.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\generar codigo.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\ingresar.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu consulta.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu operativo.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu TecnicoRegistrador OTDA.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\pendientes.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\recepcionar.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\registrar.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\remitente.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\transferir.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\visor.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\visualizar.avi=Yes
+
+[Package|MTD|Configure Registry Files]
+Applicable=No
+
+[Package|MTD|Configure Remote Servers]
+Applicable=No
+
+[Package|MTD|Install Locations]
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\Guia Multimedia MTD.exe=$(AppPath)
+C:\WINNT\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\VB6ES.DLL=$(WinSysPath)
+C:\WINNT\system32\MCI32.OCX=$(WinSysPath)
+C:\WINNT\system32\MCIES.DLL=$(WinSysPath)
+C:\WINNT\system32\wmp.dll=$(WinSysPath)
+C:\WINNT\system32\MSADODC.OCX=$(WinSysPath)
+C:\WINNT\system32\msstdfmt.dll=$(WinSysPath)
+C:\WINNT\system32\STDFTES.DLL=$(WinSysPath)
+C:\WINNT\system32\ADODCES.DLL=$(WinSysPath)
+C:\Archivos de programa\Archivos comunes\System\ado\msado25.tlb=$(WinSysPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINNT\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\TSCC.exe=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\archivados.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\buscar.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\consultar correspondencia.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\despachar correspondencia.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\documentos externos.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\documentos internos.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviados.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviar copias.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviar correspondencia.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\generar codigo.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\ingresar.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu consulta.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu operativo.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu TecnicoRegistrador OTDA.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\pendientes.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\recepcionar.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\registrar.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\remitente.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\transferir.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\visor.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\visualizar.avi=$(AppPath)
+
+[Package|MTD|Configure Shared Files]
+Applicable=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\Guia Multimedia MTD.exe=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\TSCC.exe=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\archivados.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\buscar.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\consultar correspondencia.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\despachar correspondencia.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\documentos externos.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\documentos internos.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviados.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviar copias.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\enviar correspondencia.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\generar codigo.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\ingresar.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu consulta.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu operativo.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\menu TecnicoRegistrador OTDA.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\pendientes.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\recepcionar.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\registrar.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\remitente.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\transferir.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\visor.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\visualizar.avi=Yes
+
+[Package|MTD|Distribution]
+Type=single
+Size=
+Title=Guía Multimedia MTD
+
+[Package|MTD|Package]
+PackageFolder=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Instalador
+ProjectFolder=C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo
+ServerSideCab=
+File1=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Instalador\setup.exe
+File2=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Instalador\Setup.Lst
+File3=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Instalador\Guia Multimedia MTD.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+[Package|MTD|IconGroups]
+Group0=Guía Multimedia MTD
+PrivateGroup0=-1
+Parent0=$(Programs)
+
+[Package|MTD|Guía Multimedia MTD]
+Icon1="Guia Multimedia MTD.exe"
+Title1=Guía Multimedia MTD
+StartIn1=$(AppPath)
+Key1=Icon1
+
+
+[Package|Paquete de instalación estándar 3|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Otro
+
+[Package|Paquete de instalación estándar 3|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Paquete de instalación estándar 3|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Paquete de instalación estándar 3|Files Found]
+
+[Package|Paquete de instalación estándar 3|Files Released]
+
+[Package|Paquete de instalación estándar 3|Missing Dependency Information]
+
+[Package|Paquete de instalación estándar 3|Out-of-Date Dependency Information]
+
+[Package|Paquete de instalación estándar 3|Files Added]
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\TSCC.exe=
+
+[Package|Paquete de instalación estándar 3|Files Removed]
+c:\archivos de programa\archivos comunes\system\ado\msado25.tlb=
+
+[Package|Paquete de instalación estándar 3|Files In Project]
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\Guia Multimedia MTD.exe=Yes
+C:\WINNT\system32\msvbvm60.dll=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINNT\system32\VB6ES.DLL=Yes
+C:\WINNT\system32\MCI32.OCX=Yes
+C:\WINNT\system32\MCIES.DLL=Yes
+C:\Archivos de programa\Archivos comunes\System\ado\msado25.tlb=No
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINNT\system32\VB6STKIT.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\TSCC.exe=Yes
+
+[Package|Paquete de instalación estándar 3|Configure Registry Files]
+Applicable=No
+
+[Package|Paquete de instalación estándar 3|Configure Remote Servers]
+Applicable=No
+
+[Package|Paquete de instalación estándar 3|Install Locations]
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\Guia Multimedia MTD.exe=$(AppPath)
+C:\WINNT\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\VB6ES.DLL=$(WinSysPath)
+C:\WINNT\system32\MCI32.OCX=$(WinSysPath)
+C:\WINNT\system32\MCIES.DLL=$(WinSysPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINNT\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\TSCC.exe=$(AppPath)
+
+[Package|Paquete de instalación estándar 3|Configure Shared Files]
+Applicable=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\Guia Multimedia MTD.exe=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo\TSCC.exe=Yes
+
+[Package|Paquete de instalación estándar 3|Distribution]
+Type=single
+Size=
+Title=Guía Multimedia MTD
+
+[Package|Paquete de instalación estándar 3|IconGroups]
+Group0=Guía Multimedia MTD
+PrivateGroup0=-1
+Parent0=$(Programs)
+
+[Package|Paquete de instalación estándar 3|Guía Multimedia MTD]
+Icon1="Guia Multimedia MTD.exe"
+Title1=Guía Multimedia MTD
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Paquete de instalación estándar 3|Package]
+PackageFolder=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Otro
+ProjectFolder=C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Software Educativo
+ServerSideCab=
+File1=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Otro\setup.exe
+File2=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Otro\Setup.Lst
+File3=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Otro\Guia Multimedia MTD.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|MSE|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Instalador MSE
+
+[Package|MSE|Configure DAO ISAMs]
+Applicable=No
+
+[Package|MSE|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|MSE|Files Found]
+
+[Package|MSE|Files Released]
+
+[Package|MSE|Missing Dependency Information]
+
+[Package|MSE|Out-of-Date Dependency Information]
+
+[Package|MSE|Files Added]
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\TSCC.exe=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU01-RegistroDeExpedientes.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU02-VincularExpedientes.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU03-Incompletos.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU04-Transferir.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU5-AsignarAbogado.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU6-RecepcionarExpedientes.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU7-DerivarExpAbogado.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU-BuscarExpedientes.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU-GraficoEstadisticos.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU-GraficoOtros.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU-Ingreso.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU-Menu OTDA.avi=
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU-MenuSG.avi=
+
+[Package|MSE|Files Removed]
+c:\archivos de programa\archivos comunes\system\ado\msado25.tlb=
+
+[Package|MSE|Files In Project]
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\Guia Multimedia MSE.exe=Yes
+C:\WINNT\system32\msvbvm60.dll=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINNT\system32\VB6ES.DLL=Yes
+C:\WINNT\system32\MCI32.OCX=Yes
+C:\WINNT\system32\MCIES.DLL=Yes
+C:\Archivos de programa\Archivos comunes\System\ado\msado25.tlb=No
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINNT\system32\VB6STKIT.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\TSCC.exe=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU01-RegistroDeExpedientes.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU02-VincularExpedientes.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU03-Incompletos.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU04-Transferir.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU5-AsignarAbogado.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU6-RecepcionarExpedientes.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU7-DerivarExpAbogado.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU-BuscarExpedientes.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU-GraficoEstadisticos.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU-GraficoOtros.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU-Ingreso.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU-Menu OTDA.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU-MenuSG.avi=Yes
+
+[Package|MSE|Configure Registry Files]
+Applicable=No
+
+[Package|MSE|Configure Remote Servers]
+Applicable=No
+
+[Package|MSE|Install Locations]
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\Guia Multimedia MSE.exe=$(AppPath)
+C:\WINNT\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\VB6ES.DLL=$(WinSysPath)
+C:\WINNT\system32\MCI32.OCX=$(WinSysPath)
+C:\WINNT\system32\MCIES.DLL=$(WinSysPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINNT\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\TSCC.exe=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU01-RegistroDeExpedientes.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU02-VincularExpedientes.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU03-Incompletos.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU04-Transferir.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU5-AsignarAbogado.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU6-RecepcionarExpedientes.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU7-DerivarExpAbogado.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU-BuscarExpedientes.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU-GraficoEstadisticos.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU-GraficoOtros.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU-Ingreso.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU-Menu OTDA.avi=$(AppPath)
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU-MenuSG.avi=$(AppPath)
+
+[Package|MSE|Configure Shared Files]
+Applicable=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\Guia Multimedia MSE.exe=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\TSCC.exe=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU01-RegistroDeExpedientes.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU02-VincularExpedientes.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU03-Incompletos.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU04-Transferir.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU5-AsignarAbogado.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU6-RecepcionarExpedientes.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU7-DerivarExpAbogado.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU-BuscarExpedientes.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU-GraficoEstadisticos.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU-GraficoOtros.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU-Ingreso.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU-Menu OTDA.avi=Yes
+C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE\CU-MenuSG.avi=Yes
+
+[Package|MSE|Distribution]
+Type=single
+Size=
+Title=Guía Multimedia MSE
+
+[Package|MSE|IconGroups]
+Group0=Guía Multimedia MSE
+PrivateGroup0=-1
+Parent0=$(Programs)
+
+[Package|MSE|Guía Multimedia MSE]
+Icon1="Guia Multimedia MSE.exe"
+Title1=Guía Multimedia MSE
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|MSE|Package]
+PackageFolder=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Instalador MSE
+ProjectFolder=C:\Documents and Settings\Administrador.SECGEN24\Mis documentos\Guia Multimedia MSE
+ServerSideCab=
+File1=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Instalador MSE\setup.exe
+File2=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Instalador MSE\Setup.Lst
+File3=C:\Documents and Settings\Administrador.SECGEN24\Escritorio\Instalador MSE\Guia Multimedia MSE.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz

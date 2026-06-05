@@ -1,0 +1,49 @@
+﻿@model (TipoModel, TipoModel)
+@{
+    Layout = null;
+    // (TipoModel, TipoModel, TipoModel) Modelo = (GrupoPadre, GrupoHijo, c);
+
+    TipoModel Grupo = Model.Item1;    
+    TipoModel Tipo = Model.Item2;
+   
+}
+
+@await Component.InvokeAsync("ModalPageTitle", new TitleModalModel()
+{
+    TxTitle = Grupo.TXDESCRIPCION,
+    TxDescription = "Mantenimiento"
+})
+
+<form class="row gy-4" data-codigo='@Html2.Codigo(new {Tipo.IDGRUPO, Tipo.IDTIPO, Tipo.IdEstadoPagina })' id="FrmTipoGetById">
+    <label class="col-md-3 form-label required" for="NUORDEN">Orden</label>
+    <div class="col-md-9">
+        <input type="number" class="form-control " id="NUORDEN" name="NUORDEN" value="@Tipo.NUORDEN" required="required" />
+    </div>
+    <label class="col-md-3 form-label required" for="TXTIPO">Nombre:</label>
+    <div class="col-md-9">
+        <input type="text" class="form-control " id="TXTIPO" maxlength="150" name="TXTIPO" value="@Tipo.TXTIPO" required="required" />
+    </div>
+    <label class="col-md-3 form-label" for="TXSIGLA">Sigla:</label>
+    <div class="col-md-9">
+        <input type="text" maxlength="5" class="form-control " id="TXSIGLA" name="TXSIGLA" value="@Tipo.TXSIGLA" />
+    </div>
+    <label class="col-md-3 form-label" for="TXVALOR">Valor:</label>
+    <div class="col-md-9">
+        <input type="text" maxlength="20" class="form-control " id="TXVALOR" name="TXVALOR" value="@Tipo.TXVALOR" />
+    </div>
+    <label class="col-md-3 form-label" for="TXDESCRIPCION">Descripción:</label>
+    <div class="col-md-9">
+        <textarea id="TXDESCRIPCION" name="TXDESCRIPCION" rows="4" maxlength='1000' class='form-control '>@Tipo.TXDESCRIPCION</textarea>
+    </div>
+    <div class="col-md-12">
+        <div class="form-check form-switch form-check-custom form-check-solid pt-2 me-10">
+            <input class="form-check-input h-20px w-30px" type="checkbox" value="" name="FlDefault" id="FlDefault" @(Tipo.FlDefault == 1 ? "checked=checked" : "") />
+            <label class="form-check-label" for="FlDefault">
+                Por defecto
+            </label>
+        </div>
+    </div>
+    <div class="d-md-flex justify-content-md-end">
+        <button type="button" id="BtnTipoSave" data-codigo='@Html2.Codigo(new {CoEstadoPagina = Enu.EstadoPagina.Nuevo })' skin="save" is="mz-button"></button>
+    </div>
+</form>

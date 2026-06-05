@@ -1,0 +1,246 @@
+﻿
+/*Autocomplete Datalist*/
+.Autocomplete_DataList
+{
+	border: #0066cc 1px solid;
+	font-size: 10pt;
+	font-family: sans-serif,Arial;
+	background-color: #99ccff;
+	padding:0px;
+}
+/*Autocomplete Datalist*/
+
+body {margin:0,0,0,0;}
+
+/*Link Con formas de botton*/
+.lnk_Edit
+{
+	font-family: sans-serif, Arial, Verdana;
+	font-size: 10pt;
+	border-style:inset;
+	border-width: 2px;
+	border-color:#a9a9a9;
+	padding: 2px, 4px,2px,4px;	
+	color: #000000;
+	background-color: #ffffff;
+	text-decoration: none;
+}
+
+.lnk_Edit:visited
+{
+	color: #000000;
+}
+
+.lnk_Edit:hover
+{
+	border-style:inset;
+	border-width: 2px;
+	padding: 2px, 4px,2px,4px;	
+	border-color:#a9a9a9;
+	font-family: sans-serif, Arial, Verdana;
+	color: #000000;
+	background-color: #ffffff;
+	text-decoration: none;
+}
+
+.lnk_Edit:active
+{
+	color: #000000;
+}
+/*Fin Link Con formas de botton*/
+
+/*Link Con formas de botton*/
+.lnk_button
+{
+	border: #538cc6 2px solid;
+	padding: 0px, 4px,0px,4px;
+	
+	color: #ffffff;
+	 
+	font: normal 90% sans-serif,Arial Verdana;
+	
+	background-color: #336699;
+	text-decoration: none;
+}
+
+.lnk_button:visited
+{
+	color: #ffffff;
+}
+
+.lnk_button:hover
+{
+	border: #336699 2px solid;
+	padding: 0px, 4px,0px,4px;
+	font: normal 90% sans-serif,Arial Verdana;
+	color: #ffffff;
+	background-color: #000000;
+	text-decoration: none;
+}
+
+.lnk_button:active
+{
+	color: #ffffff;
+}
+/*Fin Link Con formas de botton*/
+/*Links genericos*/
+a
+{
+	color: black;
+	text-decoration: none;
+}
+
+a:visited
+{
+	color: black;
+}
+
+a:hover
+{	
+}
+
+a:active
+{
+	color: black;
+}
+/*Fin Links genericos*/
+/*Border de los imagenes*/
+img {border:none;}
+/*Fin Border de los imagenes*/
+
+bodyBoletin {	
+		font-family:Courier;
+		font-size:12px;
+		margin:0,0,0,0; 
+}
+
+
+
+.DataItems
+	{
+		font-family:Arial, Helvetica, sans-serif;
+		font-size:12px;
+		color:Black;
+	}
+/*Login*/
+#divLogin {position:relative;
+          	}
+.tLogin{position:relative;		
+		vertical-align:top;
+		z-index:101;
+		left:120px;
+		}
+#divLogon
+		{
+		position: absolute;        
+		top: 10px;
+		left:0;      
+		z-index:100;
+		}
+/*Fin Login*/
+
+/*input 2009*/
+.text, .texthora, .textfecha, .textnumerico, .texthorarequerido, .textfecharequerido,
+ .textnumericorequerido, .textrequerido, .textpais, .texteditorial
+{
+	font-family: sans-serif, Arial, Verdana;
+	font-size: 10pt;
+	border-style:inset;
+	border-width: 2px;
+}
+.select .selectrequerido
+{
+	font-family: sans-serif, Arial, Verdana;
+	font-size: 10pt;
+}
+
+.link_btn
+{
+	border-style: none;
+	color: #0000FF;
+	text-decoration: underline;
+	cursor: hand;
+	background-color:transparent;
+}
+
+.submit
+{
+	border: #538cc6 4px solid;
+	font-weight: normal;
+	font-size: 11pt;
+	text-transform: none;
+	cursor: hand;
+	color: #ffffff;
+	font-family: sans-serif, Arial, Verdana;
+	background-color: #336699;
+}
+/*input 2009*/
+
+
+
+#p_Bienvenida
+{
+	font-size:24px;
+	font-family:Arial; 	
+}
+
+
+
+/*Estilos de los contenidos */
+#divTitulo800,#divTitulo100por,#divBotones100por,#divBotones800,#divContenido100por,#divContenido800,.divBotones100por
+	{
+	background-color:#d3d2d3;
+	font-size: 15pt;
+	font-weight: bold;
+	border-width: 1px;
+	border-style: outset;
+	padding: 2px;
+	height: auto;
+	margin:0 auto;
+	text-align:center;
+	font-family: sans-serif, Arial, Verdana;
+}
+
+#divTitulo100por, #divBotones100por,#divContenido100por{width:100%;}
+#divTitulo800,#divBotones800,#divContenido800{width:800px;}
+
+
+#divBotones100por,#divBotones800
+	{
+	 height: 30px;	
+	 text-align:center;	
+			
+	}	
+	
+#divContenido100por,#divContenido800
+	{
+	vertical-align: text-top;
+	background-color: #FFFFFF;
+	text-align:left;
+}	
+/*Fin Estilos de los contenidos*/
+
+/*Fondo de todas las paginas*/
+#Fondo
+	{	background:#b3def8 url("../imagenes/fondo.gif") repeat-x;
+		width:100%;
+		height:100%;
+		text-align:center;
+		border:0;
+		padding:0;		
+		}
+		#Fondo td{vertical-align:top;}
+/*Fin Fondo de todas las paginas*/
+
+#pError
+{
+	font-size: 12pt;
+	color: red;
+	font-family: Arial;
+	background-color: white;
+}
+	
+#EncabezadoPagina
+{	text-align:center;}
+	
+

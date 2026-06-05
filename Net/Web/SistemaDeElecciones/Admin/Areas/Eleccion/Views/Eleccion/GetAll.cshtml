@@ -1,0 +1,48 @@
+﻿@model Paging<EleccionModel>
+@{
+    Layout = null;
+}
+
+@await Html.PartialAsync("~/Views/General/ProblemDetails.cshtml")
+@if (Model.Any())
+{
+    <div mz-grid="head">
+        <div class="col-md-3">Fecha</div>
+        <div class="col-md-8">Nombre elección</div>
+        <div class="col-md-1"></div>
+    </div>
+    @foreach (EleccionModel item in Model)
+    {
+        <div mz-grid="body" scope="row">
+            <div class="d-md-none d-lg-none d-xl-none d-sm-block col-3 col-sm-3">Fecha</div>
+            <div class="col-12 col-sm-12 col-md-3">
+                @item.FEELECCION.FechaHora()
+            </div>
+            <div class="d-md-none d-lg-none d-xl-none d-sm-block col-3 col-sm-3">Elección</div>
+            <div class="col-7 col-sm-7 col-md-8">
+                @Html2.StateRow(item.IdEstReg)
+                @if (item.FLDEFAULT == 1)
+                {
+                    @(new IconModel(IconType.General.Default) { Title = "Item por defecto", OtherCss = "ms-1" }.Get())
+                }
+                @item.TXELECCION
+            </div>
+            <div class="col-sm-2 col-2 col-md-1">
+                <div is="mz-menu" data-mz-nmspc="eleccion">
+                    <ul>
+                        <li skin="edit"><a data-codigo='@Html2.Codigo(new { item.IDELECCION, IdEstadoPagina = Enu.EstadoPagina.Edicion})'></a></li>
+                        <li skin="check"><a data-codigo='@Html2.Codigo(new {item.IDELECCION, item.IdEstReg})'></a></li>
+                        <li skin="delete"><a data-codigo='@Html2.Codigo(new { item.IDELECCION })'></a></li>
+                        <li skin="check"><a data-mz-cmd="default" data-codigo='@Html2.Codigo(new { item.IDELECCION,  IdEstReg = item.FLDEFAULT,  FLDEFAULT = (item.FLDEFAULT==1?0:1) })'>Por defecto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    }
+}
+@Model.Pager()
+
+
+
+
+

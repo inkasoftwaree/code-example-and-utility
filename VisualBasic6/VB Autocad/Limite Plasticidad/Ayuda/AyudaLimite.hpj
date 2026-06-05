@@ -1,0 +1,8 @@
+[OPTIONS]
+LCID=0x809 0x0 0x0 ; Inglés (Reino Unido)
+REPORT=Yes
+BMROOT=DIBUJOS
+HLP=AyudaLimite.hlp
+
+[FILES]
+Ayuda de Programa Limite de Plasticidad.rtf

@@ -1,0 +1,4 @@
+USERID = bnuser/ftp@sirc2004
+CONTROL = carga.ctl
+
+sqlldr userid=bnuser/ftpbn@opint control=D:\BN\carga.ctl data=D:\BN\jne1603.txt log=/LO/MISMO bad=/A/DONDE/VAN/LOS/DATOS/MALOS discard=/A/DONDE/VAN/LOS/DATOS/DESCARTADOS EJEMPLO

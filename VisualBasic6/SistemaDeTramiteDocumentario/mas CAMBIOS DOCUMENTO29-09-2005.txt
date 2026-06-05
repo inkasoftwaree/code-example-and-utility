@@ -1,0 +1,4 @@
+Aumentar en tabla Parsonal:
+reponsableexpediente
+telefono cambiar por telefono1
+telefono2

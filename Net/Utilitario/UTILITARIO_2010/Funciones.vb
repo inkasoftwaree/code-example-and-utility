@@ -1,0 +1,535 @@
+Option Strict On
+Option Explicit On
+Imports System
+Imports System.Runtime.Serialization.Json
+Imports System.Runtime.Serialization
+Imports System.Runtime.Serialization.Formatters.Binary
+Imports System.IO
+Imports System.Diagnostics
+Imports System.Web.UI.WebControls
+Imports System.Reflection
+Public Enum UtilitarioMuestraFecha As Integer
+    Ninguno = 0
+    ClienteFecha24Hora = 1
+    ClienteFecha12Hora
+    ClienteFecha
+    Cliente12Hora
+    Cliente24Hora
+    ClienteDiaNumero
+    ClienteMesNumero
+    ClienteAnnoNumero
+    ClienteDiaNombre
+    ClienteMesNombre
+End Enum
+
+Public Class Funciones
+    Implements IComparer(Of ListItem)
+    Public Function Compare(ByVal x As ListItem, ByVal y As ListItem) As Integer _
+        Implements IComparer(Of ListItem).Compare
+        Dim c As New CaseInsensitiveComparer
+        Return c.Compare(x.Text, y.Text)
+    End Function
+    Public Shared Function Traslado(ByVal XstrCad As String) As String
+        Dim strResp As String = ""
+        If Not XstrCad Is System.DBNull.Value And Not XstrCad Is Nothing Then
+            strResp = XstrCad
+            strResp = strResp.Replace("á", "&#225;")
+            strResp = strResp.Replace("é", "&#233;")
+            strResp = strResp.Replace("í", "&#237;")
+            strResp = strResp.Replace("ó", "&#243;")
+            strResp = strResp.Replace("ú", "&#250;")
+            strResp = strResp.Replace("ñ", "&#241;")
+            strResp = strResp.Replace("Ñ", "&#209;")
+            strResp = strResp.Replace("ü", "&#252;")
+            strResp = strResp.Replace("Ü", "&#220;")
+            strResp = strResp.Replace("'", "&#96;")
+            strResp = strResp.Replace("Á", "&#193;")
+            strResp = strResp.Replace("É", "&#201;")
+            strResp = strResp.Replace("Í", "&#205;")
+            strResp = strResp.Replace("Ó", "&#211;")
+            strResp = strResp.Replace("Ú", "&#218;")
+            strResp = strResp.Replace("°", "&#176;")
+            strResp = strResp.Replace("º", "&#186;")
+        Else
+            strResp = ""
+        End If
+        Return strResp
+    End Function
+    Public Shared Function Traslado_Invertido(ByVal XstrCad As String) As String
+        Dim strResp As String = ""
+        If Not XstrCad Is System.DBNull.Value Then ''
+            strResp = XstrCad
+            strResp = strResp.Replace("&#225;", "á")
+            strResp = strResp.Replace("&#233;", "é")
+            strResp = strResp.Replace("&#237;", "í")
+            strResp = strResp.Replace("&#243;", "ó")
+            strResp = strResp.Replace("&#250;", "ú")
+            strResp = strResp.Replace("&#241;", "ñ")
+            strResp = strResp.Replace("&#209;", "Ñ")
+            strResp = strResp.Replace("&#252;", "ü")
+            strResp = strResp.Replace("&#220;", "Ü")
+            strResp = strResp.Replace("&#96;", "'")
+            strResp = strResp.Replace("&#211;", "Ó")
+            strResp = strResp.Replace("&#193;", "Á")
+            strResp = strResp.Replace("&#201;", "É")
+            strResp = strResp.Replace("&#205;", "Í")
+            strResp = strResp.Replace("&#218;", "Ú")
+            strResp = strResp.Replace("&#176;", "°")
+            strResp = strResp.Replace("&#186;", "º")
+        End If
+        Return strResp
+    End Function
+
+    Public Shared Function Dame_Texto(ByVal XobjValue As Object) As String
+        If XobjValue Is System.DBNull.Value Then
+            Return Nothing
+        ElseIf XobjValue Is Nothing Then
+            Return Nothing
+        ElseIf XobjValue.ToString.Trim.Equals("") Then
+            Return Nothing
+        End If
+        Return Convert.ToString(XobjValue)
+    End Function
+
+    Public Shared Function Dame_Decimal(ByVal XobjValue As Object) As Decimal
+        If XobjValue Is System.DBNull.Value Then
+            Return 0
+        ElseIf XobjValue Is Nothing Then
+            Return 0
+        ElseIf XobjValue.ToString.Trim.Equals("") Then
+            Return 0
+        End If
+        Dim r As New Globalization.CultureInfo("es-PE")
+        r.NumberFormat.CurrencyDecimalSeparator = "."
+        r.NumberFormat.CurrencyGroupSeparator = "."
+        r.NumberFormat.NumberDecimalSeparator = "."
+        r.NumberFormat.PercentDecimalSeparator = "."
+        System.Threading.Thread.CurrentThread.CurrentCulture = r
+        Return CType(XobjValue, Decimal)
+    End Function
+
+    Public Shared Function Dame_Entero(ByVal XobjValue As Object) As Integer
+        If XobjValue Is System.DBNull.Value Then
+            Return Nothing
+        ElseIf XobjValue Is Nothing Then
+            Return Nothing
+        ElseIf XobjValue.ToString.Trim.Equals("") Then
+            Return Nothing
+        End If
+        Return Convert.ToInt32(XobjValue)
+    End Function
+    Public Shared Function Fecha_BD(ByVal XobjValue As Object) As String
+        If XobjValue Is System.DBNull.Value Then
+            Return Nothing
+        ElseIf XobjValue Is Nothing Then
+            Return Nothing
+        ElseIf XobjValue.ToString.Trim.Equals("") = True Then
+            Return Nothing
+        ElseIf XobjValue.ToString.Trim.Length <> 10 Then
+            Return Nothing
+        Else
+            Return XobjValue.ToString.Substring(6, 4) & XobjValue.ToString.Substring(3, 2) & XobjValue.ToString.Substring(0, 2)
+        End If
+    End Function
+
+
+    Public Shared Function Hora_Sistema() As String
+        Dim tx_hora As String = Date.Now.Hour.ToString("00")
+        Dim txampm As String = Date.Now.ToString("tt").Replace(".", "").ToUpper
+        Dim fl_cambio As Boolean = False
+        If tx_hora.ToString.Equals("13") = True Then tx_hora = "01" : fl_cambio = True
+        If tx_hora.ToString.Equals("14") = True Then tx_hora = "02" : fl_cambio = True
+        If tx_hora.ToString.Equals("15") = True Then tx_hora = "03" : fl_cambio = True
+        If tx_hora.ToString.Equals("16") = True Then tx_hora = "04" : fl_cambio = True
+        If tx_hora.ToString.Equals("17") = True Then tx_hora = "05" : fl_cambio = True
+        If tx_hora.ToString.Equals("18") = True Then tx_hora = "06" : fl_cambio = True
+        If tx_hora.ToString.Equals("19") = True Then tx_hora = "07" : fl_cambio = True
+        If tx_hora.ToString.Equals("20") = True Then tx_hora = "08" : fl_cambio = True
+        If tx_hora.ToString.Equals("21") = True Then tx_hora = "09" : fl_cambio = True
+        If tx_hora.ToString.Equals("22") = True Then tx_hora = "10" : fl_cambio = True
+        If tx_hora.ToString.Equals("23") = True Then tx_hora = "11" : fl_cambio = True
+        If tx_hora.ToString.Equals("00") = True Then tx_hora = "12" : fl_cambio = True
+        If fl_cambio = True Then
+            tx_hora = tx_hora & ":" & Date.Now.Minute.ToString("00") & txampm
+        Else
+            tx_hora = tx_hora & ":" & Date.Now.Minute.ToString("00") & txampm
+        End If
+        Return tx_hora
+    End Function
+    Public Shared Function Fecha_Hora_BD(ByVal XobjValueFecha As Object, Optional ByVal XobjValueHora As Object = Nothing) As String
+        If XobjValueFecha Is System.DBNull.Value And XobjValueHora Is System.DBNull.Value Then
+            Return ""
+        ElseIf XobjValueFecha Is Nothing And XobjValueHora Is Nothing Then
+            Return ""
+        ElseIf XobjValueFecha.ToString.Trim.Length = 10 And XobjValueHora Is Nothing Then
+            Return XobjValueFecha.ToString.Substring(6, 4) & XobjValueFecha.ToString.Substring(3, 2) & XobjValueFecha.ToString.Substring(0, 2) & "000000"
+        ElseIf XobjValueFecha.ToString.Trim.Equals("") And XobjValueHora.ToString.Trim.Equals("") Then
+            Return ""
+        ElseIf XobjValueHora.ToString.Trim.Equals("") = True And XobjValueFecha.ToString.Trim.Length = 10 Then
+            Return XobjValueFecha.ToString.Substring(6, 4) & XobjValueFecha.ToString.Substring(3, 2) & XobjValueFecha.ToString.Substring(0, 2) & "000000"
+        ElseIf XobjValueHora.ToString.Trim.Length <> 7 And XobjValueFecha.ToString.Trim.Length = 10 Then
+            Return XobjValueFecha.ToString.Substring(6, 4) & XobjValueFecha.ToString.Substring(3, 2) & XobjValueFecha.ToString.Substring(0, 2) & "000000"
+        ElseIf XobjValueFecha.ToString.Trim.Length = 10 And XobjValueHora.ToString.Trim.Length = 7 Then
+            Dim tx_hora As String = XobjValueHora.ToString.Substring(0, 2)
+            Dim tx_minuto As String = XobjValueHora.ToString.Substring(3, 2)
+            Dim tx_segundo As String = "00"
+            Dim tx_AMPM As String = XobjValueHora.ToString.Substring(5, 2)
+            If XobjValueHora.ToString.Trim.Length = 10 Then
+                tx_segundo = XobjValueHora.ToString.Substring(6, 2)
+            End If
+            If tx_AMPM.Equals("PM") Then
+                If tx_hora.Equals("01") = True Then tx_hora = "13"
+                If tx_hora.Equals("02") = True Then tx_hora = "14"
+                If tx_hora.Equals("03") = True Then tx_hora = "15"
+                If tx_hora.Equals("04") = True Then tx_hora = "16"
+                If tx_hora.Equals("05") = True Then tx_hora = "17"
+                If tx_hora.Equals("06") = True Then tx_hora = "18"
+                If tx_hora.Equals("07") = True Then tx_hora = "19"
+                If tx_hora.Equals("08") = True Then tx_hora = "20"
+                If tx_hora.Equals("09") = True Then tx_hora = "21"
+                If tx_hora.Equals("10") = True Then tx_hora = "22"
+                If tx_hora.Equals("11") = True Then tx_hora = "23"
+                'If tx_hora.Equals("12") = True Then tx_hora = "00"
+            ElseIf tx_AMPM.Equals("AM") Then
+                If tx_hora.Equals("12") = True Then tx_hora = "00"
+            End If
+            Return XobjValueFecha.ToString.Substring(6, 4) & XobjValueFecha.ToString.Substring(3, 2) & XobjValueFecha.ToString.Substring(0, 2) & tx_hora & tx_minuto & tx_segundo
+        Else
+            Return ""
+        End If
+    End Function
+
+    Public Shared Function Fecha(ByVal XobjValue As Object, Optional ByVal _Mostrar As UtilitarioMuestraFecha = UtilitarioMuestraFecha.ClienteFecha12Hora, Optional ByVal FL_SEGUNDO As Boolean = False) As String
+        If XobjValue Is System.DBNull.Value Then Return ""
+        If XobjValue Is Nothing Then Return ""
+        If XobjValue.ToString.Equals("") = True Then Return ""
+        If _Mostrar = Nothing Then Return ""
+
+        If XobjValue.ToString.Trim.Length = 14 Then
+            Dim tx_dia As String = XobjValue.ToString.Substring(6, 2)
+            Dim tx_mes As String = XobjValue.ToString.Substring(4, 2)
+            Dim tx_anno As String = XobjValue.ToString.Substring(0, 4)
+
+            Dim tx_fecha_hora As String = ""
+            Dim tx_hora As String = XobjValue.ToString.Substring(8, 2)
+            Dim tx_minuto As String = XobjValue.ToString.Substring(10, 2)
+            Dim tx_segundo As String = XobjValue.ToString.Substring(12, 2)
+
+            If _Mostrar = UtilitarioMuestraFecha.Cliente24Hora Or _Mostrar = UtilitarioMuestraFecha.ClienteFecha24Hora Then
+                If FL_SEGUNDO = True Then
+                    tx_fecha_hora = tx_hora & ":" & tx_minuto & ":" & tx_segundo
+                Else
+                    tx_fecha_hora = tx_hora & ":" & tx_minuto
+                End If
+            ElseIf _Mostrar = UtilitarioMuestraFecha.Cliente12Hora Or _Mostrar = UtilitarioMuestraFecha.ClienteFecha12Hora Then
+                Dim TX_AM_PM As String = "AM"
+                If tx_hora.Equals("12") = True Then TX_AM_PM = "PM"
+                If tx_hora.Equals("13") = True Then tx_hora = "01" : TX_AM_PM = "PM"
+                If tx_hora.Equals("14") = True Then tx_hora = "02" : TX_AM_PM = "PM"
+                If tx_hora.Equals("15") = True Then tx_hora = "03" : TX_AM_PM = "PM"
+                If tx_hora.Equals("16") = True Then tx_hora = "04" : TX_AM_PM = "PM"
+                If tx_hora.Equals("17") = True Then tx_hora = "05" : TX_AM_PM = "PM"
+                If tx_hora.Equals("18") = True Then tx_hora = "06" : TX_AM_PM = "PM"
+                If tx_hora.Equals("19") = True Then tx_hora = "07" : TX_AM_PM = "PM"
+                If tx_hora.Equals("20") = True Then tx_hora = "08" : TX_AM_PM = "PM"
+                If tx_hora.Equals("21") = True Then tx_hora = "09" : TX_AM_PM = "PM"
+                If tx_hora.Equals("22") = True Then tx_hora = "10" : TX_AM_PM = "PM"
+                If tx_hora.Equals("23") = True Then tx_hora = "11" : TX_AM_PM = "PM"
+                If tx_hora.Equals("00") = True Then tx_hora = "12"
+
+
+
+                If FL_SEGUNDO = True Then
+                    tx_fecha_hora = tx_hora & ":" & tx_minuto & ":" & tx_segundo & TX_AM_PM
+                Else
+                    tx_fecha_hora = tx_hora & ":" & tx_minuto & TX_AM_PM
+                End If
+
+
+            End If
+
+            If _Mostrar = UtilitarioMuestraFecha.ClienteFecha Then
+                Return tx_dia & "/" & tx_mes & "/" & tx_anno
+            ElseIf _Mostrar = UtilitarioMuestraFecha.ClienteFecha12Hora Then
+                Return tx_dia & "/" & tx_mes & "/" & tx_anno & " " & tx_fecha_hora
+            ElseIf _Mostrar = UtilitarioMuestraFecha.ClienteFecha24Hora Then
+                Return tx_dia & "/" & tx_mes & "/" & tx_anno & " " & tx_fecha_hora
+            ElseIf _Mostrar = UtilitarioMuestraFecha.ClienteDiaNumero Then
+                Return tx_dia
+            ElseIf _Mostrar = UtilitarioMuestraFecha.ClienteMesNumero Then
+                Return tx_dia
+            ElseIf _Mostrar = UtilitarioMuestraFecha.ClienteAnnoNumero Then
+                Return tx_dia
+            ElseIf _Mostrar = UtilitarioMuestraFecha.ClienteMesNombre Then
+                Dim ARR_MES() As String = {"Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"}
+                Return ARR_MES(CType(tx_mes, Integer) - 1)
+            ElseIf _Mostrar = UtilitarioMuestraFecha.Cliente12Hora Then
+                Return tx_fecha_hora
+            ElseIf _Mostrar = UtilitarioMuestraFecha.Cliente24Hora Then
+                Return tx_fecha_hora
+            End If
+        ElseIf XobjValue.ToString.Trim.Length = 8 Then
+            Dim tx_dia As String = XobjValue.ToString.Substring(6, 2)
+            Dim tx_mes As String = XobjValue.ToString.Substring(4, 2)
+            Dim tx_anno As String = XobjValue.ToString.Substring(0, 4)
+            Return tx_dia & "/" & tx_mes & "/" & tx_anno
+        End If
+        Return Nothing
+    End Function
+
+    Public Shared Function esNulo(ByVal XobjValue As Object) As Boolean
+        Dim blnRes As Boolean = False
+        If XobjValue Is System.DBNull.Value Then
+            blnRes = True
+        ElseIf XobjValue Is Nothing Then
+            blnRes = True
+        ElseIf XobjValue.ToString.Length = 0 Then
+            blnRes = True
+        End If
+        Return blnRes
+    End Function
+
+    Public Shared Function CloneObject(ByVal obj As Object) As Object
+        Try
+            Dim ms As New System.IO.MemoryStream
+            Dim bf As New BinaryFormatter(Nothing, New StreamingContext(StreamingContextStates.Clone))
+            bf.Serialize(ms, obj)
+            ms.Seek(0, SeekOrigin.Begin)
+            Dim o As Object = bf.Deserialize(ms)
+            ms.Close()
+            Return o
+        Catch ex As Exception
+            Throw ex
+        Finally
+        End Try
+    End Function
+
+  
+    Private Declare Auto Function SetProcessWorkingSetSize Lib "kernel32.dll" (ByVal procHandle As IntPtr, ByVal min As Int32, ByVal max As Int32) As Boolean
+    Public Shared Sub ClearMemory()
+        Try
+            Dim Mem As Process
+            Mem = Process.GetCurrentProcess()
+            SetProcessWorkingSetSize(Mem.Handle, -1, -1)
+        Catch ex As Exception
+            'Control de errores
+        End Try
+    End Sub
+
+    Public Shared Function GetSentenciaSQL(ByVal TX_STORE As String, ByVal prm() As Oracle.DataAccess.Client.OracleParameter) As String
+        Dim sb As New System.Text.StringBuilder("")
+        Dim i As Integer
+        For i = 0 To prm.Length - 1
+            Dim coma As String = ","
+            If i = prm.Length - 1 Then
+                coma = ""
+            End If
+            If Not prm(i).Value Is Nothing Then
+                If prm(i).Direction = ParameterDirection.Input Or prm(i).Direction = ParameterDirection.InputOutput Then
+                    sb.Append("'")
+                    sb.Append(Dame_Texto(prm(i).Value))
+                    sb.Append("'" & coma)
+                Else
+                    sb.Append("'_OUTPUT_'" & coma)
+                End If
+            Else
+                sb.Append("'_NOTHING_'" & coma)
+            End If
+        Next
+        Return TX_STORE & ": " & sb.ToString
+    End Function
+
+    Public Shared Function Asignar_Propiedad_JSON(ByVal string_json As String, ByVal id_propiedad As String, ByVal id_valor As String) As String
+        Dim il As IList = string_json.Split(Convert.ToChar(","))
+        Dim I As Integer = 0
+        For I = 0 To il.Count - 1
+            If il(I).ToString.Split(Convert.ToChar(":")).GetValue(0).ToString.Equals(id_propiedad) Then
+                il(I) = id_propiedad & ":" & id_valor
+            End If
+        Next
+
+        Dim sb As New System.Text.StringBuilder("")
+        For I = 0 To il.Count - 1
+            sb.Append(il(I).ToString & ",")
+        Next
+        Return sb.ToString
+    End Function
+    Public Shared Function JSON(ByVal XstrCad As String) As String
+        Dim sb As New System.Text.StringBuilder(XstrCad)
+        Dim I As Integer = 0
+        Dim n As Integer = 0
+        Dim chars As String = "1234567890abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZÑñáéíóúÁÉÍÓÚ@-_."
+
+        For I = 0 To sb.ToString.Length - 1
+            'n = Convert.ToInt32(sb.Chars(I))
+            If chars.IndexOf(sb.Chars(I)) < 0 Then
+                sb.Chars(I) = Convert.ToChar(" ")
+            End If
+        Next
+        Return sb.ToString
+    End Function
+
+    Public Shared Sub pInicializaVariables(ByVal obj As Object)
+        Dim t As Type = obj.GetType
+        Try
+            Dim pr As PropertyInfo() = t.GetProperties
+            For Each m As PropertyInfo In pr
+                If DirectCast(m.PropertyType, System.Type).Name = "String" Then
+                    If m.GetValue(obj, Nothing) Is Nothing Then
+                        m.SetValue(obj, "", Nothing)
+                    End If
+                ElseIf DirectCast(m.PropertyType, System.Type).Name = "Int32" Then
+                    If m.GetValue(obj, Nothing) Is Nothing Then
+                        m.SetValue(obj, 0, Nothing)
+                    End If
+                End If
+            Next
+        Catch ex As Exception
+            Dim o As Object = ex
+        End Try
+    End Sub
+
+    Public Shared Sub pDestruyeVariables(ByVal obj As Object)
+        Dim t As Type = obj.GetType
+        Try
+            Dim pr As PropertyInfo() = t.GetProperties
+            For Each m As PropertyInfo In pr
+                If DirectCast(m.PropertyType, System.Type).Name = "String" Or _
+                   DirectCast(m.PropertyType, System.Type).Name = "Int32" Then
+                    m.SetValue(obj, Nothing, Nothing)
+                End If
+            Next
+        Catch ex As Exception
+            Dim o As Object = ex
+        End Try
+    End Sub
+    Public Shared Function fDesSerializarLista(Of T)(ByVal TX_DATA As String) As List(Of T)
+        Dim ms As System.IO.MemoryStream = Nothing
+        Dim serializer As DataContractJsonSerializer = Nothing
+        Try
+            Dim e As New List(Of T)
+            ms = New System.IO.MemoryStream(Text.Encoding.Unicode.GetBytes(TX_DATA))
+            serializer = New DataContractJsonSerializer(e.GetType)
+            Return CType(serializer.ReadObject(ms), List(Of T))
+        Catch ex As Exception
+            Throw ex
+        Finally
+            ms.Close()
+            ms = Nothing
+            serializer = Nothing
+        End Try
+    End Function
+    Public Shared Function fCerosIzquierda(ByVal obj As String, ByVal QT_CEROS As Integer) As String
+        If obj Is Nothing Then
+            Dim temp As String = ""
+            Return String.Concat(temp.PadLeft(QT_CEROS, Convert.ToChar("0")), "0")
+        Else
+            Return obj.PadLeft(QT_CEROS, Convert.ToChar("0"))
+        End If
+    End Function
+
+    Public Shared Function fDesSerializar(Of T)(ByVal TX_DATA As String) As T
+        Dim ms As System.IO.MemoryStream = Nothing
+        Dim serializer As DataContractJsonSerializer = Nothing
+        Try
+            ms = New System.IO.MemoryStream(Text.Encoding.Unicode.GetBytes(TX_DATA))
+            serializer = New DataContractJsonSerializer(GetType(T))
+            Return CType(serializer.ReadObject(ms), T)
+        Catch ex As Exception
+            Throw ex
+        Finally
+            ms.Close()
+            ms = Nothing
+            serializer = Nothing
+        End Try
+    End Function
+
+    Public Shared Function fSerializar(Of T)(ByVal LST As T) As String
+        Dim ms As New System.IO.MemoryStream
+        Dim serializer As DataContractJsonSerializer
+        Try
+            serializer = New DataContractJsonSerializer(LST.GetType)
+            serializer.WriteObject(ms, LST)
+            Return Text.Encoding.UTF8.GetString(ms.ToArray)
+        Catch ex As Exception
+            Throw ex
+        Finally
+            ms.Close()
+            ms = Nothing
+        End Try
+    End Function
+
+    Public Shared Function fSerializar(Of T)(ByVal Lista As List(Of T)) As String
+        If Lista Is Nothing Then Return Nothing
+        Dim ms As New System.IO.MemoryStream
+        Dim serializer As DataContractJsonSerializer
+        Try
+            serializer = New DataContractJsonSerializer(Lista.GetType)
+            serializer.WriteObject(ms, Lista)
+            Return Text.Encoding.UTF8.GetString(ms.ToArray)
+        Catch ex As Exception
+            Throw ex
+        Finally
+            ms.Close()
+            ms = Nothing
+        End Try
+    End Function
+    Public Shared Function fHtmlSelect(Of T)(ByVal CBO As System.Web.UI.HtmlControls.HtmlSelect, ByVal DATA As List(Of T), ByVal CO_CAMPO As String, _
+                                       ByVal NO_CAMPO As String, Optional ByVal FL_ORDENAR As Boolean = False, _
+                                       Optional ByVal FL_MENSAJE As Boolean = False, Optional ByVal FL_DEFAULT As String = Nothing) As System.Web.UI.HtmlControls.HtmlSelect
+        If CBO Is Nothing Then Return Nothing
+        If FL_ORDENAR = True Then
+            DATA.Sort(New Sorter(Of T)(NO_CAMPO))
+        End If
+
+        CBO.DataTextField = NO_CAMPO
+        CBO.DataValueField = CO_CAMPO
+        CBO.DataSource = DATA
+        CBO.DataBind()
+        If FL_MENSAJE = True Then
+            CBO.Items.Insert(0, New ListItem(fMenSeleccionar, "0"))
+        End If
+        If Not FL_DEFAULT Is Nothing And DATA.Count > 0 Then
+            Dim _ITEM As T = DATA.Find(Function(c As T) (c.GetType.GetProperty(FL_DEFAULT).GetValue(c, Nothing).ToString = "1"))
+            If Not _ITEM Is Nothing Then
+                Dim _ITEM_TYPE As Type = _ITEM.GetType
+                Dim CAMPO_CODIGO As PropertyInfo = _ITEM_TYPE.GetProperty(CO_CAMPO)
+                If Not _ITEM Is Nothing Then
+                    CBO.Value = CAMPO_CODIGO.GetValue(_ITEM, Nothing).ToString
+                End If
+            End If
+        End If
+        Return CBO
+    End Function
+    Public Shared Function fMenSeleccionar() As String
+        Return "<Seleccionar>"
+    End Function
+    Public Shared Function fCambiaMayusculas(ByVal TX_ As Object) As String
+        If Not Dame_Texto(TX_) Is Nothing Then
+            Dim TX_BUSCA As String = CType(TX_, String).ToUpper.Trim
+            TX_BUSCA = TX_BUSCA.Replace("Á", "A")
+            TX_BUSCA = TX_BUSCA.Replace("É", "E")
+            TX_BUSCA = TX_BUSCA.Replace("Í", "I")
+            TX_BUSCA = TX_BUSCA.Replace("Ó", "O")
+            TX_BUSCA = TX_BUSCA.Replace("Ú", "U")
+            'ÀÈÌÒÙ
+            TX_BUSCA = TX_BUSCA.Replace("À", "A")
+            TX_BUSCA = TX_BUSCA.Replace("È", "E")
+            TX_BUSCA = TX_BUSCA.Replace("Ì", "I")
+            TX_BUSCA = TX_BUSCA.Replace("Ò", "O")
+            TX_BUSCA = TX_BUSCA.Replace("Ù", "U")
+            Return TX_BUSCA
+        Else
+            Return Nothing
+        End If
+    End Function
+    'Public Shared Function MEE() As BE_SESSION_SISVER
+    '    Dim BE_SESSION As New BE_SESSION_SISVER
+    '    Static NO_VAR_SESSION As String = "SESIONSISVER"
+    '    If Not System.Web.HttpContext.Current.Session.Item(NO_VAR_SESSION) Is Nothing Then
+    '        Return fDesSerializar(Of BE_SESSION_SISVER)(CType(System.Web.HttpContext.Current.Session.Item(NO_VAR_SESSION), String))
+    '    End If
+    '    Return BE_SESSION
+    'End Function
+
+End Class

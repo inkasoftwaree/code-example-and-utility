@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+@{
+    //ViewBag.UrlLogoDarkEmpresa = "~/assetscustom/image/logo/logo-dark.png";
+    //ViewBag.UrlLogoLigthEmpresa = "~/assetscustom/image/logo/logo-light.png";
+    //ViewBag.UrlFotoUsuario = "~/assetscustom/image/avatar/blank.png";    
+
+   ContentModel Content = ViewBag.Content;
+    ToolbarModel Toolbar = null;
+    TitleModel Title = null;
+    if (Content != null)
+    {
+        Toolbar = Content.Toolbar;
+        Title = Content.Title;
+    }
+
+
+    //data-kt-app-toolbar-enabled="true"
+
+    string ToolbarEnabledCss = "true";
+    //string BodyStyle = "--kt-toolbar-height:55px;--kt-toolbar-height-tablet-and-mobile:55px;";
+    if (Toolbar == null)
+    {
+        //BodyCss = "aside-enabled aside-fixed";
+        ToolbarEnabledCss = "false";
+        //BodyStyle = null;
+    }
+
+
+}
+<html lang="en">
+<!-- begin::Head -->
+<head>
+    @await Html.PartialAsync("~/Views/General/_headStyle.cshtml")
+    @RenderSection("styles", required: false)
+</head>
+<!--end::Head-->
+<!--begin::Body page-loading-enabled page-loading -->
+<body id="kt_app_body" data-kt-app-page-loading-enabled="true" data-kt-app-page-loading="on" data-kt-app-layout="dark-sidebar" data-kt-app-header-fixed="true" data-kt-app-sidebar-enabled="true" data-kt-app-sidebar-fixed="true" data-kt-app-sidebar-hoverable="true" data-kt-app-sidebar-push-header="true" data-kt-app-sidebar-push-toolbar="true" data-kt-app-sidebar-push-footer="true" data-kt-app-toolbar-enabled="@ToolbarEnabledCss" class="app-default">
+    <!--layout-partial:partials/theme-mode/_init.html-->
+    <!--begin::Theme mode setup on page load-->
+    <script>var defaultThemeMode = "light"; var themeMode; if (document.documentElement) { if (document.documentElement.hasAttribute("data-theme-mode")) { themeMode = document.documentElement.getAttribute("data-theme-mode"); } else { if (localStorage.getItem("data-theme") !== null) { themeMode = localStorage.getItem("data-theme"); } else { themeMode = defaultThemeMode; } } if (themeMode === "system") { themeMode = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"; } document.documentElement.setAttribute("data-theme", themeMode); }</script>
+    <!--end::Theme mode setup on page load-->
+    <!--layout-partial:layout/partials/_page-loader.html-->
+    <!--begin::loader-->
+    <div class="app-page-loader flex-column">
+        <img alt="@Yo.NoEmpresa" class="mh-75px" src="@Url2.Get(Enu.UrlLogoDarkEmpresa)" />
+        <div class="d-flex align-items-center mt-5">
+            <span class="spinner-border text-primary" role="status"></span>
+            <span class="text-muted fs-6 fw-semibold ms-5">Cargando...</span>
+        </div>
+    </div>
+    <!--end::Loader-->
+    <!--begin::Block-->
+    <div id="mz_overlay"></div>
+    <!--end::Block-->
+    <!--layout-partial:layout/_default.html-->
+    <!--begin::App-->
+    <div class="d-flex flex-column flex-root app-root" id="kt_app_root">
+        <!--begin::Page-->
+        <div class="app-page flex-column flex-column-fluid" id="kt_app_page">
+            <!--layout-partial:layout/partials/_header.html-->
+            <!--begin::Header-->
+            <div id="kt_app_header" class="app-header">
+                <!--begin::Header container-->
+                <div class="app-container container-fluid d-flex align-items-stretch justify-content-between" id="kt_app_header_container">
+                    <!--begin::sidebar mobile toggle-->
+                    <div class="d-flex align-items-center d-lg-none ms-n2 me-2" title="Mostrar menú">
+                        <div class="btn btn-icon btn-active-color-primary w-35px h-35px" id="kt_app_sidebar_mobile_toggle">
+                            <!--begin::Svg Icon | path: icons/duotune/abstract/abs015.svg-->
+                            <span class="svg-icon svg-icon-1">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M21 7H3C2.4 7 2 6.6 2 6V4C2 3.4 2.4 3 3 3H21C21.6 3 22 3.4 22 4V6C22 6.6 21.6 7 21 7Z" fill="currentColor" />
+                                    <path opacity="0.3" d="M21 14H3C2.4 14 2 13.6 2 13V11C2 10.4 2.4 10 3 10H21C21.6 10 22 10.4 22 11V13C22 13.6 21.6 14 21 14ZM22 20V18C22 17.4 21.6 17 21 17H3C2.4 17 2 17.4 2 18V20C2 20.6 2.4 21 3 21H21C21.6 21 22 20.6 22 20Z" fill="currentColor" />
+                                </svg>
+                            </span>
+                            <!--end::Svg Icon-->
+                        </div>
+                    </div>
+                    <!--end::sidebar mobile toggle-->
+                    <!--begin::Mobile logo-->
+                    <div class="d-flex align-items-center flex-grow-1 flex-lg-grow-0">
+                        <a href="@Url.Content("~/Home/Index")" class="d-lg-none">
+                            <img alt="@Yo.NoEmpresa" src="@Url2.Get(Enu.UrlLogoDarkEmpresa)" class="h-30px" />
+                        </a>
+                    </div>
+                    <!--end::Mobile logo-->
+                    <!--begin::Header wrapper-->
+                    <div class="d-flex align-items-stretch justify-content-between flex-lg-grow-1" id="kt_app_header_wrapper">
+                        <!--layout-partial:layout/partials/_page-title.html-->
+                        @if (Title != null)
+                        {
+                            Title.Id = Content.Id;
+                            <!--<div data-kt-swapper="true" id="Title@(Title.Id)Container" data-kt-swapper-mode="{default: 'prepend', lg: 'prepend'}" data-kt-swapper-parent="{default: '#Content@(Title.Id)Container', lg: '#kt_app_header_wrapper'}" class="page-title d-flex flex-column justify-content-center flex-wrap me-3 mb-5 mb-lg-0">-->
+                            <div data-kt-swapper="true" id="Title@(Title.Id)Container" data-kt-swapper-mode="{default: 'prepend', lg: 'prepend'}" data-kt-swapper-parent="{default: '#kt_app_content_container', lg: '#kt_app_header_wrapper'}" class="page-title d-flex flex-column justify-content-center flex-wrap me-3 mb-5 mb-lg-0">
+                                @await Component.InvokeAsync("LayoutPageTitle", Title)
+                            </div>
+                            <div id="kt_app_header_menu" data-kt-menu="true">
+                            </div>
+                        }
+                        <!--layout-partial:layout/partials/header/_navbar.html-->
+                        @await Component.InvokeAsync("LayoutTopBar")
+                    </div>
+                    <!--end::Header wrapper-->
+                </div>
+                <!--end::Header container-->
+            </div>
+            <!--end::Header-->
+            <!--begin::Wrapper-->
+            <div class="app-wrapper flex-column flex-row-fluid" id="kt_app_wrapper">
+                <!--{{<!==layout-partial:layout/partials/_sidebar.html-->
+                <!--begin::Sidebar-->
+                <div id="kt_app_sidebar" class="app-sidebar flex-column" data-kt-drawer="true" data-kt-drawer-name="app-sidebar" data-kt-drawer-activate="{default: true, lg: false}" data-kt-drawer-overlay="true" data-kt-drawer-width="225px" data-kt-drawer-direction="start" data-kt-drawer-toggle="#kt_app_sidebar_mobile_toggle">
+                    <!--layout-partial:layout/partials/sidebar/_logo.html-->
+                    <!--begin::Logo-->
+                    <div class="app-sidebar-logo px-6" id="kt_app_sidebar_logo">
+                        <!--begin::Logo image-->
+                        <a href="@Url.Content("~/Home/Index")">
+                            <img alt="Logo" src="@Url2.Get(Enu.UrlLogoDarkEmpresa)" class="h-25px app-sidebar-logo-default" />
+                            <img alt="Logo" src="@Url2.Get(Enu.UrlLogoDarkEmpresa)" class="h-20px app-sidebar-logo-minimize" />
+                            <!--<img alt="Logo" src="assets/media/logos/default-dark.svg" class="h-25px app-sidebar-logo-default" />-->
+                            <!--<img alt="Logo" src="assets/media/logos/default-small.svg" class="h-20px app-sidebar-logo-minimize" />-->
+                        </a>
+                        <!--end::Logo image-->
+                        <!--begin::Sidebar toggle-->
+                        <div id="kt_app_sidebar_toggle" class="app-sidebar-toggle btn btn-icon btn-shadow btn-sm btn-color-muted btn-active-color-primary body-bg h-30px w-30px position-absolute top-50 start-100 translate-middle rotate" data-kt-toggle="true" data-kt-toggle-state="active" data-kt-toggle-target="body" data-kt-toggle-name="app-sidebar-minimize">
+                            <!--begin::Svg Icon | path: icons/duotune/arrows/arr079.svg-->
+                            <span class="svg-icon svg-icon-2 rotate-180">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path opacity="0.5" d="M14.2657 11.4343L18.45 7.25C18.8642 6.83579 18.8642 6.16421 18.45 5.75C18.0358 5.33579 17.3642 5.33579 16.95 5.75L11.4071 11.2929C11.0166 11.6834 11.0166 12.3166 11.4071 12.7071L16.95 18.25C17.3642 18.6642 18.0358 18.6642 18.45 18.25C18.8642 17.8358 18.8642 17.1642 18.45 16.75L14.2657 12.5657C13.9533 12.2533 13.9533 11.7467 14.2657 11.4343Z" fill="currentColor" />
+                                    <path d="M8.2657 11.4343L12.45 7.25C12.8642 6.83579 12.8642 6.16421 12.45 5.75C12.0358 5.33579 11.3642 5.33579 10.95 5.75L5.40712 11.2929C5.01659 11.6834 5.01659 12.3166 5.40712 12.7071L10.95 18.25C11.3642 18.6642 12.0358 18.6642 12.45 18.25C12.8642 17.8358 12.8642 17.1642 12.45 16.75L8.2657 12.5657C7.95328 12.2533 7.95328 11.7467 8.2657 11.4343Z" fill="currentColor" />
+                                </svg>
+                            </span>
+                            <!--end::Svg Icon-->
+                        </div>
+                        <!--end::Sidebar toggle-->
+                    </div>
+                    <!--end::Logo-->
+                    <!--layout-partial:layout/partials/sidebar/_menu.html-->
+                    @await Component.InvokeAsync("_MenuPrincipal")
+                    <!--layout-partial:layout/partials/sidebar/_footer.html-->
+                    <!--begin::Footer-->
+                    <div class="app-sidebar-footer flex-column-auto pt-2 pb-6 px-6" id="kt_app_sidebar_footer">
+                        <a href="#" class="btn btn-flex flex-center btn-custom btn-primary overflow-hidden text-nowrap px-0 h-40px w-100" data-bs-toggle="tooltip" data-bs-trigger="hover" data-bs-dismiss-="click" title="Ayuda del Módulo">
+                            <span class="btn-label">Ayuda</span>
+                            <!--begin::Svg Icon | path: icons/duotune/general/gen005.svg-->
+                            <span class="svg-icon btn-icon svg-icon-2 m-0">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path opacity="0.3" d="M19 22H5C4.4 22 4 21.6 4 21V3C4 2.4 4.4 2 5 2H14L20 8V21C20 21.6 19.6 22 19 22ZM12.5 18C12.5 17.4 12.6 17.5 12 17.5H8.5C7.9 17.5 8 17.4 8 18C8 18.6 7.9 18.5 8.5 18.5L12 18C12.6 18 12.5 18.6 12.5 18ZM16.5 13C16.5 12.4 16.6 12.5 16 12.5H8.5C7.9 12.5 8 12.4 8 13C8 13.6 7.9 13.5 8.5 13.5H15.5C16.1 13.5 16.5 13.6 16.5 13ZM12.5 8C12.5 7.4 12.6 7.5 12 7.5H8C7.4 7.5 7.5 7.4 7.5 8C7.5 8.6 7.4 8.5 8 8.5H12C12.6 8.5 12.5 8.6 12.5 8Z" fill="currentColor" />
+                                    <rect x="7" y="17" width="6" height="2" rx="1" fill="currentColor" />
+                                    <rect x="7" y="12" width="10" height="2" rx="1" fill="currentColor" />
+                                    <rect x="7" y="7" width="6" height="2" rx="1" fill="currentColor" />
+                                    <path d="M15 8H20L14 2V7C14 7.6 14.4 8 15 8Z" fill="currentColor" />
+                                </svg>
+                            </span>
+                            <!--end::Svg Icon-->
+                        </a>
+                    </div>
+                    <!--end::Footer-->
+                </div>
+                <!--end::sidebar-->
+                <!--begin::Main-->
+                <div class="app-main flex-column flex-row-fluid" id="kt_app_main">
+                    <!--begin::Content wrapper-->
+                    <div class="d-flex flex-column flex-column-fluid">
+                        <!--begin::Toolbar-->
+                        @if (Toolbar != null)
+                        {
+                            Toolbar.Id = Content.Id;
+                            <div id="kt_app_toolbar" class="app-toolbar py-3 py-lg-6">
+                                <!--begin::Toolbar container kt_app_toolbar_container "-->
+                                <div id="Tool@(Toolbar.Id)Container" class="app-container container-fluid d-flex flex-stack">
+                                    <!--begin::Page title-->
+                                    @if (Toolbar.BreadCrumbItemList != null)
+                                    {
+                                        int QtBreadCrumbItem = Toolbar.BreadCrumbItemList.AsNotNull().Count();
+                                        <div class="page-title d-flex flex-column justify-content-center flex-wrap me-3">
+                                            <!--begin::Title-->
+                                            <h1 class="page-heading d-flex text-dark fw-bold fs-3 flex-column justify-content-center my-0">@Toolbar.TxTitle</h1>
+                                            <!--end::Title-->
+                                            <!--begin::Breadcrumb-->
+                                            <ul class="breadcrumb breadcrumb-separatorless fw-semibold fs-7 my-0 pt-1">
+                                                @for (int i = 0; i < QtBreadCrumbItem; i++)
+                                                {
+                                                    BreadCrumbItemModel TitleBreadCrumbItem = Toolbar.BreadCrumbItemList[i];
+                                                    <li class="breadcrumb-item text-@(i == (QtBreadCrumbItem - 1)?"dark":"muted")">@TitleBreadCrumbItem.TxTitle</li>
+                                                    @if (i < (QtBreadCrumbItem - 1))
+                                                    {
+                                                        <li class="breadcrumb-item">
+                                                            <span class="bullet bg-gray-400 w-5px h-2px"></span>
+                                                        </li>
+                                                    }
+                                                }
+                                            </ul>
+                                            <!--end::Breadcrumb-->
+                                        </div>
+                                    }
+                                    <!--end::Page title-->
+                                    @if (Toolbar.Filter != null)
+                                    {
+                                        FilterControlModel Filter = Toolbar.Filter;
+                                        <!--begin::Actions-->
+                                       <div class="d-flex align-items-center gap-2 gap-lg-3">
+                                            <!--begin::Filter menu-->
+                                            <div class="m-0">
+                                                <!--begin::Menu toggle-->
+                                                <button type="submit" id="Btn@(Toolbar.Id)Filtro" skin="filter" size="small" is="mz-button" data-kt-menu-trigger="click" data-kt-menu-placement="bottom-start" data-kt-menu-flip="top-end"></button>
+                                                <div class="menu menu-sub menu-sub-dropdown w-330px w-md-350px" id="FilterHeader@(Toolbar.Id)Container" data-kt-menu="true" data-popper-placement="bottom-start">
+                                                    <div class="px-7 py-5">
+                                                        <span is="mz-span" zlang="layout.filterTitle" class="fs-5 text-dark fw-bolder">@Filter.TxTitle</span>
+                                                    </div>
+                                                    <!--end::Header-->
+                                                    <!--begin::Menu separator-->
+                                                    <div class="separator border-gray-200"></div>
+                                                    <!--end::Menu separator-->
+                                                    <!--begin::Form-->
+                                                    <div class="px-7 py-5">
+                                                        @RenderSection("filterheader", required: false)
+                                                        <div class="d-flex justify-content-end">
+                                                            <button type="reset" id="Btn@(Toolbar.Id)FilterReset" skin="reset" size="small" is="mz-button" data-kt-menu-dismiss="true"></button>
+                                                            <button type="button" id="Btn@(Toolbar.Id)Filter" skin="search" size="small" is="mz-button" data-kt-menu-dismiss="true"></button>
+                                                        </div>
+                                                        <!--end::Actions-->
+                                                    </div>
+                                                </div>
+                                                <!--end::Menu 1-->
+                                                <!--end::Menu-->
+                                            </div>
+                                        </div>
+                                    }
+                                </div>
+                                <!--end::Toolbar container-->
+                            </div>
+                        }
+                        <!--end::Toolbar-->
+                        <!--layout-partial:layout/partials/_content.html-->
+                        <!--begin::Content-->
+                        <div id="kt_app_content" class="app-content flex-column-fluid">
+                            <!--begin::Content container-->
+                            <div id="kt_app_content_container" class="app-container container-fluid">
+                                @RenderBody()
+                            </div>
+                        </div>
+                    </div>
+                    <!--end::Content wrapper-->
+                    <!--layout-partial:layout/partials/_footer.html-->
+                    <!--begin::Footer-->
+                    <div id="kt_app_footer" class="app-footer">
+                        <!--begin::Footer container-->
+                        <div class="app-container container-fluid d-flex flex-column flex-md-row flex-center flex-md-stack py-3">
+                            <!--begin::Copyright-->
+                            <div class="text-dark order-2 order-md-1">
+                                <span class="text-muted fw-semibold me-1">2022©</span>
+                                <a href="#" target="_blank" class="text-gray-800 text-hover-primary">@Yo.NoEmpresa</a>
+                            </div>
+                            <!--end::Copyright-->
+                            <!--begin::Menu-->
+                            <ul class="menu menu-gray-600 menu-hover-primary fw-semibold order-1">
+                                <li class="menu-item">
+                                    <a href="#" target="_blank" class="menu-link px-2" zlang="layout.about">About</a>
+                                </li>
+                                <li class="menu-item">
+                                    <a href="#" target="_blank" class="menu-link px-2" zlang="layout.contact">Support</a>
+                                </li>
+                                <li class="menu-item">
+                                    <a href="#" target="_blank" class="menu-link px-2" zlang="layout.support">Purchase</a>
+                                </li>
+                            </ul>
+                            <!--end::Menu-->
+                        </div>
+                        <!--end::Footer container-->
+                    </div>
+                    <!--end::Footer-->
+                </div>
+                <!--end:::Main-->
+            </div>
+            <!--end::Wrapper-->
+        </div>
+        <!--end::Page-->
+    </div>
+    <!--end::App-->
+    <!--{{<!==layout-partial:partials/_drawers.html-->
+    <!--begin::Scrolltop-->
+    <div id="kt_scrolltop" class="scrolltop" data-kt-scrolltop="true">
+        <!--begin::Svg Icon | path: icons/duotune/arrows/arr066.svg-->
+        <span class="svg-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect opacity="0.5" x="13" y="6" width="13" height="2" rx="1" transform="rotate(90 13 6)" fill="currentColor" />
+                <path d="M12.5657 8.56569L16.75 12.75C17.1642 13.1642 17.8358 13.1642 18.25 12.75C18.6642 12.3358 18.6642 11.6642 18.25 11.25L12.7071 5.70711C12.3166 5.31658 11.6834 5.31658 11.2929 5.70711L5.75 11.25C5.33579 11.6642 5.33579 12.3358 5.75 12.75C6.16421 13.1642 6.83579 13.1642 7.25 12.75L11.4343 8.56569C11.7467 8.25327 12.2533 8.25327 12.5657 8.56569Z" fill="currentColor" />
+            </svg>
+        </span>
+        <!--end::Svg Icon-->
+    </div>
+    <div id="mzToast" class="position-fixed top-0 end-0 p-3" style="z-index:1100;"></div>
+
+    @await Html.PartialAsync("~/Views/General/_footerScript.cshtml")
+    @RenderSection("scripts", required: false)  
+    
+</body>
+
+<!-- end::Body -->
+</html>

@@ -1,0 +1,7 @@
+
+-poner un cuadro de otros recurrentes
+-ponder dni al reporte
+-QUE SE MUESTRE EL CARGO SOLO EN NUEVOY NO EN LOS DEMAS
+-PONER OPCION PARA MAS RECURRENTES
+-a la hora de buscarque ubique todos los escritos pertenecientes a ese expediente
+-poner la ubicacion corrcta del expediente si es de algun ditrtio, provicnia o region

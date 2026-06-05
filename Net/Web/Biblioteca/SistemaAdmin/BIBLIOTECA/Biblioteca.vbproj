@@ -1,0 +1,903 @@
+﻿<Project DefaultTargets="Build" ToolsVersion="3.5" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{E329986A-10E7-4DCA-A837-14BFC8F450F1}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ApplicationIcon>
+    </ApplicationIcon>
+    <AssemblyKeyContainerName>
+    </AssemblyKeyContainerName>
+    <AssemblyName>Biblioteca</AssemblyName>
+    <AssemblyOriginatorKeyFile>
+    </AssemblyOriginatorKeyFile>
+    <AssemblyOriginatorKeyMode>None</AssemblyOriginatorKeyMode>
+    <DefaultClientScript>JScript</DefaultClientScript>
+    <DefaultHTMLPageLayout>Grid</DefaultHTMLPageLayout>
+    <DefaultTargetSchema>IE50</DefaultTargetSchema>
+    <DelaySign>false</DelaySign>
+    <OutputType>Library</OutputType>
+    <OptionCompare>Binary</OptionCompare>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>On</OptionStrict>
+    <RootNamespace>Biblioteca</RootNamespace>
+    <StartupObject>
+    </StartupObject>
+    <WebReference_EnableProperties>true</WebReference_EnableProperties>
+    <WebReference_EnableSQLTypes>false</WebReference_EnableSQLTypes>
+    <WebReference_EnableLegacyEventingModel>true</WebReference_EnableLegacyEventingModel>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <MyType>Windows</MyType>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>Biblioteca.xml</DocumentationFile>
+    <BaseAddress>285212672</BaseAddress>
+    <ConfigurationOverrideFile>
+    </ConfigurationOverrideFile>
+    <DefineConstants>
+    </DefineConstants>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DebugSymbols>true</DebugSymbols>
+    <Optimize>false</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>
+    </NoWarn>
+    <DebugType>full</DebugType>
+    <WarningsAsErrors>41999,42016,42017,42018,42019,42020,42021,42022,42032,42036</WarningsAsErrors>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>Biblioteca.xml</DocumentationFile>
+    <BaseAddress>285212672</BaseAddress>
+    <ConfigurationOverrideFile>
+    </ConfigurationOverrideFile>
+    <DefineConstants>
+    </DefineConstants>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DebugSymbols>false</DebugSymbols>
+    <Optimize>true</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>
+    </NoWarn>
+    <DebugType>none</DebugType>
+    <WarningsAsErrors>41999,42016,42017,42018,42019,42020,42021,42022,42032,42036</WarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System">
+      <Name>System</Name>
+    </Reference>
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.ServiceModel.Web">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Web">
+      <Name>System.Web</Name>
+    </Reference>
+    <Reference Include="System.Web.Extensions, Version=3.5.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Web.Extensions.Design, Version=3.5.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Web.Services">
+      <Name>System.Web.Services</Name>
+    </Reference>
+    <Reference Include="System.XML" />
+    <ProjectReference Include="..\BE\BE.vbproj">
+      <Project>{719B34F7-A31E-42B6-9929-AF1F41E62CDF}</Project>
+      <Name>BE</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BLL\BL.vbproj">
+      <Project>{4E092A38-C918-480B-BB5B-96F2EFC25AD3}</Project>
+      <Name>BL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MS_EXCEL_HTML_2008\MS_EXCEL_HTML.vbproj">
+      <Project>{BBE28FC8-AC02-496A-93E3-2522E3BDFC95}</Project>
+      <Name>MS_EXCEL_HTML</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UTILITARIO_2008\UTILITARIO.vbproj">
+      <Project>{1EE1DF4B-D3D8-4206-98A4-C737136C67AC}</Project>
+      <Name>UTILITARIO</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Configuration" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Web" />
+    <Import Include="System.Web.UI" />
+    <Import Include="System.Web.UI.HtmlControls" />
+    <Import Include="System.Web.UI.WebControls" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AssemblyInfo.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controles\Pager.ascx.designer.vb">
+      <DependentUpon>Pager.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\Pager.ascx.vb">
+      <DependentUpon>Pager.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Controles\ucBuscarMaterial.ascx.designer.vb">
+      <DependentUpon>ucBuscarMaterial.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\ucBuscarMaterial.ascx.vb">
+      <DependentUpon>ucBuscarMaterial.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Controles\ucCargarArchivo.ascx.designer.vb">
+      <DependentUpon>ucCargarArchivo.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\ucCargarArchivo.ascx.vb">
+      <DependentUpon>ucCargarArchivo.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Controles\ucCriterioMaterial.ascx.designer.vb">
+      <DependentUpon>ucCriterioMaterial.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\ucCriterioMaterial.ascx.vb">
+      <DependentUpon>ucCriterioMaterial.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Controles\ucEtiquetaMaterial.ascx.designer.vb">
+      <DependentUpon>ucEtiquetaMaterial.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\ucEtiquetaMaterial.ascx.vb">
+      <DependentUpon>ucEtiquetaMaterial.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Controles\us_Menus.ascx.designer.vb">
+      <DependentUpon>us_Menus.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\us_Menus.ascx.vb">
+      <DependentUpon>us_Menus.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="repXLS_Autor.ashx.vb">
+      <DependentUpon>repXLS_Autor.ashx</DependentUpon>
+    </Compile>
+    <Compile Include="repXLS_Prestamo.ashx.vb">
+      <DependentUpon>repXLS_Prestamo.ashx</DependentUpon>
+    </Compile>
+    <Compile Include="rptXLS_Inventario.ashx.vb">
+      <DependentUpon>rptXLS_Inventario.ashx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_CargarArchivo.aspx.designer.vb">
+      <DependentUpon>wf_CargarArchivo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_CargarArchivo.aspx.vb">
+      <DependentUpon>wf_CargarArchivo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_GestionarPublicacionPeriodica.aspx.designer.vb">
+      <DependentUpon>wf_GestionarPublicacionPeriodica.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_GestionarPublicacionPeriodica.aspx.vb">
+      <DependentUpon>wf_GestionarPublicacionPeriodica.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_GestionarLibro.aspx.designer.vb">
+      <DependentUpon>wf_GestionarLibro.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_GestionarLibro.aspx.vb">
+      <DependentUpon>wf_GestionarLibro.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_articulo.aspx.designer.vb">
+      <DependentUpon>wf_articulo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_articulo.aspx.vb">
+      <DependentUpon>wf_articulo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_fuente.aspx.designer.vb">
+      <DependentUpon>wf_fuente.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_fuente.aspx.vb">
+      <DependentUpon>wf_fuente.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_fuente_busqueda.aspx.designer.vb">
+      <DependentUpon>wf_fuente_busqueda.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_fuente_busqueda.aspx.vb">
+      <DependentUpon>wf_fuente_busqueda.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_adquisicion_otras.aspx.designer.vb">
+      <DependentUpon>wf_adquisicion_otras.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_adquisicion_otras.aspx.vb">
+      <DependentUpon>wf_adquisicion_otras.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_logout.aspx.designer.vb">
+      <DependentUpon>wf_logout.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_logout.aspx.vb">
+      <DependentUpon>wf_logout.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_monografico_preview.aspx.designer.vb">
+      <DependentUpon>wf_monografico_preview.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_monografico_preview.aspx.vb">
+      <DependentUpon>wf_monografico_preview.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="hdlCaratula.ashx.vb">
+      <DependentUpon>hdlCaratula.ashx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_cliente_busqueda.aspx.designer.vb">
+      <DependentUpon>wf_cliente_busqueda.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_cliente_busqueda.aspx.vb">
+      <DependentUpon>wf_cliente_busqueda.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_cliente.aspx.designer.vb">
+      <DependentUpon>wf_cliente.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_cliente.aspx.vb">
+      <DependentUpon>wf_cliente.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_adquisicion_publicacion.aspx.designer.vb">
+      <DependentUpon>wf_adquisicion_publicacion.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_adquisicion_publicacion.aspx.vb">
+      <DependentUpon>wf_adquisicion_publicacion.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_publicacion_preview.aspx.designer.vb">
+      <DependentUpon>wf_publicacion_preview.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_publicacion_preview.aspx.vb">
+      <DependentUpon>wf_publicacion_preview.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_adquisicion_monografico.aspx.designer.vb">
+      <DependentUpon>wf_adquisicion_monografico.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_adquisicion_monografico.aspx.vb">
+      <DependentUpon>wf_adquisicion_monografico.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_descriptor_nuevo.aspx.designer.vb">
+      <DependentUpon>wf_descriptor_nuevo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_descriptor_nuevo.aspx.vb">
+      <DependentUpon>wf_descriptor_nuevo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_editorial_busqueda.aspx.designer.vb">
+      <DependentUpon>wf_editorial_busqueda.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_tipo_nuevo.aspx.designer.vb">
+      <DependentUpon>wf_tipo_nuevo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_tipo_nuevo.aspx.vb">
+      <DependentUpon>wf_tipo_nuevo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="default.aspx.designer.vb">
+      <DependentUpon>default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="default.aspx.vb">
+      <DependentUpon>default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_Analitico.aspx.designer.vb">
+      <DependentUpon>frm_Analitico.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Analitico.aspx.vb">
+      <DependentUpon>frm_Analitico.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_Analitico_Publicacion.aspx.designer.vb">
+      <DependentUpon>frm_Analitico_Publicacion.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Analitico_Publicacion.aspx.vb">
+      <DependentUpon>frm_Analitico_Publicacion.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_BuscarMaterial.aspx.designer.vb">
+      <DependentUpon>wf_BuscarMaterial.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_BuscarMaterial.aspx.vb">
+      <DependentUpon>wf_BuscarMaterial.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_Inventario.aspx.designer.vb">
+      <DependentUpon>wf_Inventario.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_Inventario.aspx.vb">
+      <DependentUpon>wf_Inventario.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_monografico.aspx.designer.vb">
+      <DependentUpon>wf_monografico.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_monografico.aspx.vb">
+      <DependentUpon>wf_monografico.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_NuevoMaterial.aspx.designer.vb">
+      <DependentUpon>wf_NuevoMaterial.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_NuevoMaterial.aspx.vb">
+      <DependentUpon>wf_NuevoMaterial.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_publicacion.aspx.designer.vb">
+      <DependentUpon>wf_publicacion.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_publicacion.aspx.vb">
+      <DependentUpon>wf_publicacion.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Global.asax.vb">
+      <DependentUpon>Global.asax</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ConsultasJSON.aspx.designer.vb">
+      <DependentUpon>ConsultasJSON.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ConsultasJSON.aspx.vb">
+      <DependentUpon>ConsultasJSON.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="PageBase.vb">
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PageBaseUserControl.vb">
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="rx_men.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="wf_autor.aspx.designer.vb">
+      <DependentUpon>wf_autor.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_autor.aspx.vb">
+      <DependentUpon>wf_autor.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_autor_busqueda.aspx.designer.vb">
+      <DependentUpon>wf_autor_busqueda.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_autor_busqueda.aspx.vb">
+      <DependentUpon>wf_autor_busqueda.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_descriptor_busqueda.aspx.designer.vb">
+      <DependentUpon>wf_descriptor_busqueda.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_descriptor_busqueda.aspx.vb">
+      <DependentUpon>wf_descriptor_busqueda.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_descriptor_xls.aspx.designer.vb">
+      <DependentUpon>wf_descriptor_xls.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_descriptor_xls.aspx.vb">
+      <DependentUpon>wf_descriptor_xls.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_distribuidor.aspx.designer.vb">
+      <DependentUpon>wf_distribuidor.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_distribuidor.aspx.vb">
+      <DependentUpon>wf_distribuidor.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_distribuidor_busqueda.aspx.designer.vb">
+      <DependentUpon>wf_distribuidor_busqueda.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_distribuidor_busqueda.aspx.vb">
+      <DependentUpon>wf_distribuidor_busqueda.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_editorial.aspx.designer.vb">
+      <DependentUpon>wf_editorial.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_editorial.aspx.vb">
+      <DependentUpon>wf_editorial.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_editorial_busqueda.aspx.vb">
+      <DependentUpon>wf_editorial_busqueda.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_editorial_xls.aspx.designer.vb">
+      <DependentUpon>wf_editorial_xls.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_editorial_xls.aspx.vb">
+      <DependentUpon>wf_editorial_xls.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_no_autorizado.aspx.designer.vb">
+      <DependentUpon>wf_no_autorizado.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_no_autorizado.aspx.vb">
+      <DependentUpon>wf_no_autorizado.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_prestamo.aspx.designer.vb">
+      <DependentUpon>wf_prestamo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_prestamo.aspx.vb">
+      <DependentUpon>wf_prestamo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_prestamo_busqueda.aspx.designer.vb">
+      <DependentUpon>wf_prestamo_busqueda.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_prestamo_busqueda.aspx.vb">
+      <DependentUpon>wf_prestamo_busqueda.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_prestamo_devolucion.aspx.designer.vb">
+      <DependentUpon>wf_prestamo_devolucion.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_prestamo_devolucion.aspx.vb">
+      <DependentUpon>wf_prestamo_devolucion.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wf_tipo_busca.aspx.designer.vb">
+      <DependentUpon>wf_tipo_busca.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="wf_tipo_busca.aspx.vb">
+      <DependentUpon>wf_tipo_busca.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Content Include="Controles\Pager.ascx" />
+    <Content Include="Controles\ucBuscarMaterial.ascx" />
+    <Content Include="Controles\ucCargarArchivo.ascx" />
+    <Content Include="Controles\ucCriterioMaterial.ascx" />
+    <Content Include="Controles\ucEtiquetaMaterial.ascx" />
+    <Content Include="Controles\us_Menus.ascx" />
+    <Content Include="images\14\jpg.gif" />
+    <Content Include="images\14\pdf.GIF" />
+    <Content Include="images\14\word.GIF" />
+    <Content Include="wf_CargarArchivo.aspx" />
+    <Content Include="wf_GestionarPublicacionPeriodica.aspx" />
+    <Content Include="images\9\line.gif" />
+    <Content Include="images\9\TreeCollapse.gif" />
+    <Content Include="images\9\TreeExpand.gif" />
+    <Content Include="wf_GestionarLibro.aspx" />
+    <Content Include="images\13\0.GIF" />
+    <Content Include="images\13\1.GIF" />
+    <Content Include="images\14\add-item.gif" />
+    <Content Include="images\14\addressbook.gif" />
+    <Content Include="images\14\configuration02.gif" />
+    <Content Include="images\14\delete-item.gif" />
+    <Content Include="images\14\edit.gif" />
+    <Content Include="images\14\file.gif" />
+    <Content Include="images\14\folder-closed.gif" />
+    <Content Include="images\14\folder.gif" />
+    <Content Include="images\14\icn_calendario.gif" />
+    <Content Include="images\14\ok.gif" />
+    <Content Include="images\14\save.gif" />
+    <Content Include="images\14\search.gif" />
+    <Content Include="images\14\searchautocomplete.gif" />
+    <Content Include="images\16\add-item.gif" />
+    <Content Include="images\16\addressbook.gif" />
+    <Content Include="images\16\agent.gif" />
+    <Content Include="images\16\apple.gif" />
+    <Content Include="images\16\arrow-round.gif" />
+    <Content Include="images\16\badge.gif" />
+    <Content Include="images\16\bar-chart-02.gif" />
+    <Content Include="images\16\bar-chart.gif" />
+    <Content Include="images\16\battery-full.gif" />
+    <Content Include="images\16\bird.gif" />
+    <Content Include="images\16\boat.gif" />
+    <Content Include="images\16\bookmark.gif" />
+    <Content Include="images\16\briefcase.gif" />
+    <Content Include="images\16\calculator.gif" />
+    <Content Include="images\16\calendar.gif" />
+    <Content Include="images\16\cassette.gif" />
+    <Content Include="images\16\chain.gif" />
+    <Content Include="images\16\chat-.gif" />
+    <Content Include="images\16\chat-02.gif" />
+    <Content Include="images\16\close.gif" />
+    <Content Include="images\16\cloud-filled.gif" />
+    <Content Include="images\16\cloud-outline.gif" />
+    <Content Include="images\16\comment.png" />
+    <Content Include="images\16\computer.gif" />
+    <Content Include="images\16\configuration.gif" />
+    <Content Include="images\16\configuration02.gif" />
+    <Content Include="images\16\connected.gif" />
+    <Content Include="images\16\connections.gif" />
+    <Content Include="images\16\container.gif" />
+    <Content Include="images\16\copy-item.gif" />
+    <Content Include="images\16\database.gif" />
+    <Content Include="images\16\delete-item.gif" />
+    <Content Include="images\16\disc.gif" />
+    <Content Include="images\16\dollar.gif" />
+    <Content Include="images\16\download.gif" />
+    <Content Include="images\16\edit.gif" />
+    <Content Include="images\16\email.gif" />
+    <Content Include="images\16\error.jpg" />
+    <Content Include="images\16\excel.gif" />
+    <Content Include="images\16\fan.gif" />
+    <Content Include="images\16\fancy-globe.gif" />
+    <Content Include="images\16\female-user.gif" />
+    <Content Include="images\16\fire.gif" />
+    <Content Include="images\16\first-aid.gif" />
+    <Content Include="images\16\flag.gif" />
+    <Content Include="images\16\floppy.png" />
+    <Content Include="images\16\flower.gif" />
+    <Content Include="images\16\folder.png" />
+    <Content Include="images\16\forward.png" />
+    <Content Include="images\16\full-screen.gif" />
+    <Content Include="images\16\glasses.gif" />
+    <Content Include="images\16\globe.gif" />
+    <Content Include="images\16\happy-face.gif" />
+    <Content Include="images\16\headphone.gif" />
+    <Content Include="images\16\heart.gif" />
+    <Content Include="images\16\home.gif" />
+    <Content Include="images\16\home16.png" />
+    <Content Include="images\16\ID.gif" />
+    <Content Include="images\16\info.png" />
+    <Content Include="images\16\information.gif" />
+    <Content Include="images\16\ipod.gif" />
+    <Content Include="images\16\jpg.gif" />
+    <Content Include="images\16\lab.gif" />
+    <Content Include="images\16\lady.gif" />
+    <Content Include="images\16\lamp.gif" />
+    <Content Include="images\16\leaves.gif" />
+    <Content Include="images\16\light.gif" />
+    <Content Include="images\16\line-globe.gif" />
+    <Content Include="images\16\lock.gif" />
+    <Content Include="images\16\locked.png" />
+    <Content Include="images\16\lookup.gif" />
+    <Content Include="images\16\mail.png" />
+    <Content Include="images\16\male-user.gif" />
+    <Content Include="images\16\microphone.gif" />
+    <Content Include="images\16\mobile.gif" />
+    <Content Include="images\16\mobile2.gif" />
+    <Content Include="images\16\mouse.gif" />
+    <Content Include="images\16\multi-agents.gif" />
+    <Content Include="images\16\music-node.gif" />
+    <Content Include="images\16\network-pc.gif" />
+    <Content Include="images\16\network.gif" />
+    <Content Include="images\16\next-item.gif" />
+    <Content Include="images\16\ok.gif" />
+    <Content Include="images\16\ok.png" />
+    <Content Include="images\16\pdf.GIF" />
+    <Content Include="images\16\phone.gif" />
+    <Content Include="images\16\pie-chart.gif" />
+    <Content Include="images\16\pin.gif" />
+    <Content Include="images\16\plane.gif" />
+    <Content Include="images\16\print.gif" />
+    <Content Include="images\16\print16.png" />
+    <Content Include="images\16\processing-02.gif" />
+    <Content Include="images\16\processing.gif" />
+    <Content Include="images\16\push-pin.gif" />
+    <Content Include="images\16\question.png" />
+    <Content Include="images\16\rate.png" />
+    <Content Include="images\16\recycle-empty.gif" />
+    <Content Include="images\16\recycle-full.gif" />
+    <Content Include="images\16\reload.gif" />
+    <Content Include="images\16\rss.gif" />
+    <Content Include="images\16\satellite.gif" />
+    <Content Include="images\16\save.gif" />
+    <Content Include="images\16\scale.gif" />
+    <Content Include="images\16\Scissors.gif" />
+    <Content Include="images\16\screen.gif" />
+    <Content Include="images\16\search.gif" />
+    <Content Include="images\16\server.gif" />
+    <Content Include="images\16\shield.gif" />
+    <Content Include="images\16\shut-down.gif" />
+    <Content Include="images\16\star.gif" />
+    <Content Include="images\16\tag.gif" />
+    <Content Include="images\16\tap.gif" />
+    <Content Include="images\16\tree.gif" />
+    <Content Include="images\16\ui-anim_basic_16x16.gif" />
+    <Content Include="images\16\umbrella.gif" />
+    <Content Include="images\16\unlock.gif" />
+    <Content Include="images\16\unlocked.png" />
+    <Content Include="images\16\unrate.png" />
+    <Content Include="images\16\usb.gif" />
+    <Content Include="images\16\van.gif" />
+    <Content Include="images\16\video.png" />
+    <Content Include="images\16\wallet.png" />
+    <Content Include="images\16\warning.png" />
+    <Content Include="images\16\wifi.gif" />
+    <Content Include="images\16\word.GIF" />
+    <Content Include="images\16\world.gif" />
+    <Content Include="images\16\write.png" />
+    <Content Include="images\7\si.gif" />
+    <Content Include="images\search_autocomplete.GIF" />
+    <Content Include="JSCript\JQuery\css\jquery_superbox.css" />
+    <Content Include="JSCript\JQuery\jquery_superbox.js" />
+    <Content Include="wf_articulo.aspx" />
+    <Content Include="wf_fuente.aspx" />
+    <Content Include="wf_fuente_busqueda.aspx" />
+    <Content Include="images\search_icon.gif" />
+    <Content Include="wf_adquisicion_otras.aspx" />
+    <Content Include="images\search.gif" />
+    <Content Include="wf_logout.aspx" />
+    <Content Include="wf_monografico_preview.aspx" />
+    <Content Include="css\cssTab.css" />
+    <Content Include="images\cancel.png" />
+    <Content Include="images\ok8.png" />
+    <None Include="images\14\Thumbs.db" />
+    <None Include="images\7\Thumbs.db" />
+    <Content Include="wf_cliente_busqueda.aspx" />
+    <Content Include="wf_cliente.aspx" />
+    <Content Include="images\ok32.png" />
+    <Content Include="images\sort.png" />
+    <Content Include="wf_adquisicion_publicacion.aspx" />
+    <Content Include="wf_publicacion_preview.aspx" />
+    <Content Include="wf_adquisicion_monografico.aspx" />
+    <Content Include="images\editar32.png" />
+    <Content Include="images\cancel32.png" />
+    <Content Include="JSCript\JQuery\css\jquery_ui_autocomplete.css" />
+    <Content Include="JSCript\JQuery\images\ui-anim_basic_16x16.gif" />
+    <Content Include="JSCript\JQuery\jquery_ui_autocomplete.js" />
+    <Content Include="JSCript\JQuery\jquery_ui_position.js" />
+    <Content Include="JSCript\JQuery\jquery_ui_widget.js" />
+    <Content Include="JSCript\JQuery\jquery_facelist.js" />
+    <Content Include="wf_descriptor_nuevo.aspx" />
+    <Content Include="images\header\three_1.JPG" />
+    <Content Include="images\search32.png" />
+    <Content Include="JSCript\JQuery\css\jquery_validationEngine.css" />
+    <Content Include="JSCript\JQuery\css\jquery_validationTemplate.css" />
+    <Content Include="JSCript\JQuery\jquery_validationEngine-es.js" />
+    <Content Include="JSCript\JQuery\jquery_validationEngine.js" />
+    <Content Include="wf_tipo_nuevo.aspx" />
+    <Content Include="css\css_all.css" />
+    <Content Include="css\css_form_ingreso.css" />
+    <Content Include="css\css_menu.css" />
+    <Content Include="css\css_paginacion.css" />
+    <Content Include="css\css_tabla.css" />
+    <Content Include="css\indicator.gif" />
+    <Content Include="default.aspx" />
+    <Content Include="frm_Analitico.aspx" />
+    <Content Include="frm_Analitico_Publicacion.aspx" />
+    <Content Include="wf_BuscarMaterial.aspx" />
+    <Content Include="wf_Inventario.aspx" />
+    <Content Include="wf_monografico.aspx" />
+    <Content Include="wf_NuevoMaterial.aspx" />
+    <Content Include="wf_publicacion.aspx" />
+    <Content Include="Global.asax" />
+    <Content Include="images\0.GIF" />
+    <Content Include="images\1.GIF" />
+    <Content Include="images\add.png" />
+    <Content Include="images\add32.png" />
+    <Content Include="images\Analitico.png" />
+    <Content Include="images\arrow_r.gif" />
+    <Content Include="images\Articulo.png" />
+    <Content Include="images\blank.gif" />
+    <Content Include="images\borrar.png" />
+    <Content Include="images\borrar_usuario.png" />
+    <Content Include="images\breadcrumb.gif" />
+    <Content Include="images\button.png" />
+    <Content Include="images\calendar.png" />
+    <Content Include="images\collapse.GIF" />
+    <Content Include="images\comment.png" />
+    <Content Include="images\delete.png" />
+    <Content Include="images\derecha.GIF" />
+    <Content Include="images\document.png" />
+    <Content Include="images\down.png" />
+    <Content Include="images\drop1.gif" />
+    <Content Include="images\drop2.gif" />
+    <Content Include="images\editar.gif" />
+    <Content Include="images\elimPdf.jpg" />
+    <Content Include="images\elimWord.jpg" />
+    <Content Include="images\error.jpg" />
+    <Content Include="images\est_blank.GIF" />
+    <Content Include="images\expand.GIF" />
+    <Content Include="images\flagRojo.gif" />
+    <Content Include="images\floppy.png" />
+    <Content Include="images\folder.png" />
+    <Content Include="images\fondo.gif" />
+    <Content Include="images\fondo_06.gif" />
+    <Content Include="images\fondo_catalogo.jpg" />
+    <Content Include="images\forward.png" />
+    <Content Include="images\header\arrow.gif" />
+    <Content Include="images\header\arrow_over.gif" />
+    <Content Include="images\header\fondo.jpg" />
+    <Content Include="images\header\fondo_1.jpg" />
+    <Content Include="images\header\menu.jpg" />
+    <Content Include="images\header\scroll.gif" />
+    <Content Include="images\header\scroll_a.gif" />
+    <Content Include="images\header\three_0.jpg" />
+    <Content Include="images\header\three_0a.JPG" />
+    <Content Include="images\header\three_1a.JPG" />
+    <Content Include="images\heart.png" />
+    <Content Include="images\home.png" />
+    <Content Include="images\icn_calendario.gif" />
+    <Content Include="images\igualar_on.GIF" />
+    <Content Include="images\imprimir_off.GIF" />
+    <Content Include="images\im_calendar.gif" />
+    <Content Include="images\info.png" />
+    <Content Include="images\izquierda.gif" />
+    <Content Include="images\left1.gif" />
+    <Content Include="images\left2.gif" />
+    <Content Include="images\Libro.png" />
+    <Content Include="images\line.gif" />
+    <Content Include="images\locked.png" />
+    <Content Include="images\logo.jpg" />
+    <Content Include="images\losdos.GIF" />
+    <Content Include="images\mail.png" />
+    <Content Include="images\Mail32.png" />
+    <Content Include="images\masoff.GIF" />
+    <Content Include="images\mason.GIF" />
+    <Content Include="images\menosoff.GIF" />
+    <Content Include="images\menoson.GIF" />
+    <Content Include="images\MSExcel.gif" />
+    <Content Include="images\MSWord.jpg" />
+    <Content Include="images\MSWord2.jpg" />
+    <Content Include="images\next.png" />
+    <Content Include="images\no.gif" />
+    <Content Include="images\ok.jpg" />
+    <Content Include="images\ok.png" />
+    <Content Include="images\person.png" />
+    <Content Include="images\picture.png" />
+    <Content Include="images\pixel.GIF" />
+    <Content Include="images\previous.png" />
+    <Content Include="images\print.png" />
+    <Content Include="images\publicaciones.png" />
+    <Content Include="images\question.png" />
+    <Content Include="images\rate.png" />
+    <Content Include="images\Remove.png" />
+    <Content Include="images\rewind.png" />
+    <Content Include="images\right1.gif" />
+    <Content Include="images\right2.gif" />
+    <Content Include="images\rss.png" />
+    <Content Include="images\save32.png" />
+    <Content Include="images\search.png" />
+    <Content Include="images\separador.GIF" />
+    <Content Include="images\Seperator.gif" />
+    <Content Include="images\si.gif" />
+    <Content Include="images\spacer.gif" />
+    <Content Include="images\spellayt.gif" />
+    <Content Include="images\subirPdf.jpg" />
+    <Content Include="images\subirWord.jpg" />
+    <Content Include="images\tag.png" />
+    <Content Include="images\TreeCollapse.gif" />
+    <Content Include="images\TreeExpand.gif" />
+    <Content Include="images\unlocked.png" />
+    <Content Include="images\unrate.png" />
+    <Content Include="images\up.png" />
+    <Content Include="images\verPdf.jpg" />
+    <Content Include="images\video.png" />
+    <Content Include="images\wallet.png" />
+    <Content Include="images\warning.png" />
+    <Content Include="images\write.png" />
+    <Content Include="JSCript\JQuery\ui_datepicker.js" />
+    <Content Include="JSCript\JQuery\custom.js" />
+    <Content Include="JSCript\JQuery\images\ui-bg_flat_0_aaaaaa_40x100.png" />
+    <Content Include="JSCript\JQuery\images\ui-bg_flat_75_ffffff_40x100.png" />
+    <Content Include="JSCript\JQuery\images\ui-bg_glass_55_fbf9ee_1x400.png" />
+    <Content Include="JSCript\JQuery\images\ui-bg_glass_65_ffffff_1x400.png" />
+    <Content Include="JSCript\JQuery\images\ui-bg_glass_75_dadada_1x400.png" />
+    <Content Include="JSCript\JQuery\images\ui-bg_glass_75_e6e6e6_1x400.png" />
+    <Content Include="JSCript\JQuery\images\ui-bg_glass_95_fef1ec_1x400.png" />
+    <Content Include="JSCript\JQuery\images\ui-bg_highlight-soft_75_cccccc_1x100.png" />
+    <Content Include="JSCript\JQuery\images\ui-icons_222222_256x240.png" />
+    <Content Include="JSCript\JQuery\images\ui-icons_2e83ff_256x240.png" />
+    <Content Include="JSCript\JQuery\images\ui-icons_454545_256x240.png" />
+    <Content Include="JSCript\JQuery\images\ui-icons_888888_256x240.png" />
+    <Content Include="JSCript\JQuery\images\ui-icons_cd0a0a_256x240.png" />
+    <Content Include="JSCript\JQuery\jquery-ui_core.js" />
+    <Content Include="JSCript\JQuery\ui_datepicker-es.js" />
+    <Content Include="JSCript\JQuery\css\ui_datepicker.css" />
+    <Content Include="JSCript\JQuery\images\export_excel.gif" />
+    <Content Include="JSCript\JQuery\images\last.gif" />
+    <Content Include="JSCript\JQuery\images\next.gif" />
+    <Content Include="JSCript\JQuery\images\off-next.gif" />
+    <Content Include="JSCript\JQuery\images\off-prev.gif" />
+    <Content Include="JSCript\JQuery\images\prev.gif" />
+    <Content Include="JSCript\JQuery\images\refresh.gif" />
+    <Content Include="JSCript\JQuery\images\row_add.gif" />
+    <Content Include="JSCript\JQuery\images\ui-bg_flat_55_999999_40x100.png" />
+    <Content Include="JSCript\JQuery\images\ui-bg_flat_75_aaaaaa_40x100.png" />
+    <Content Include="JSCript\JQuery\images\ui-bg_glass_45_0078ae_1x400.png" />
+    <Content Include="JSCript\JQuery\images\ui-bg_glass_55_f8da4e_1x400.png" />
+    <Content Include="JSCript\JQuery\images\ui-bg_glass_75_79c9ec_1x400.png" />
+    <Content Include="JSCript\JQuery\images\ui-bg_gloss-wave_45_e14f1c_500x100.png" />
+    <Content Include="JSCript\JQuery\images\ui-bg_gloss-wave_50_6eac2c_500x100.png" />
+    <Content Include="JSCript\JQuery\images\ui-bg_gloss-wave_75_2191c0_500x100.png" />
+    <Content Include="JSCript\JQuery\images\ui-bg_inset-hard_100_fcfdfd_1x100.png" />
+    <Content Include="JSCript\JQuery\images\ui-icons_0078ae_256x240.png" />
+    <Content Include="JSCript\JQuery\images\ui-icons_056b93_256x240.png" />
+    <Content Include="JSCript\JQuery\images\ui-icons_d8e7f3_256x240.png" />
+    <Content Include="JSCript\JQuery\images\ui-icons_e0fdff_256x240.png" />
+    <Content Include="JSCript\JQuery\images\ui-icons_f5e175_256x240.png" />
+    <Content Include="JSCript\JQuery\images\ui-icons_f7a50d_256x240.png" />
+    <Content Include="JSCript\JQuery\images\ui-icons_fcd113_256x240.png" />
+    <Content Include="JSCript\JQuery\css\jquery-ui.css" />
+    <Content Include="JSCript\JQuery\jquery-ui.js" />
+    <Content Include="JSCript\JQuery\jquery.js" />
+    <Content Include="JSCript\JQuery\jquery_alphanumeric.js" />
+    <Content Include="JSCript\JQuery\jquery_maskedinput.js" />
+    <Content Include="ConsultasJSON.aspx" />
+    <Content Include="hdlCaratula.ashx" />
+    <None Include="images\9\Thumbs.db" />
+    <None Include="My Project\Settings.settings">
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <Content Include="rptXLS_Inventario.ashx" />
+    <Content Include="repXLS_Prestamo.ashx" />
+    <Content Include="repXLS_Autor.ashx" />
+    <Content Include="wf_autor.aspx" />
+    <Content Include="wf_autor_busqueda.aspx" />
+    <Content Include="wf_descriptor_busqueda.aspx" />
+    <Content Include="wf_descriptor_xls.aspx" />
+    <Content Include="wf_distribuidor.aspx" />
+    <Content Include="wf_distribuidor_busqueda.aspx" />
+    <Content Include="wf_editorial.aspx" />
+    <Content Include="wf_editorial_busqueda.aspx" />
+    <Content Include="wf_editorial_xls.aspx" />
+    <Content Include="wf_no_autorizado.aspx" />
+    <Content Include="wf_prestamo.aspx" />
+    <Content Include="wf_prestamo_busqueda.aspx" />
+    <Content Include="wf_prestamo_devolucion.aspx" />
+    <Content Include="wf_tipo_busca.aspx" />
+    <EmbeddedResource Include="rx_men.resx" />
+    <Content Include="Web.config" />
+    <WebReferences Include="Web References\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.VisualBasic.targets" />
+  <PropertyGroup>
+    <PreBuildEvent>
+    </PreBuildEvent>
+    <PostBuildEvent>
+    </PostBuildEvent>
+  </PropertyGroup>
+  <Import Project="$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v9.0\WebApplications\Microsoft.WebApplication.targets" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>2526</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost/Biblioteca</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

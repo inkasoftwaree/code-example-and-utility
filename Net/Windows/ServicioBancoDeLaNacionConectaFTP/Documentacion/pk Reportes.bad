@@ -1,0 +1,51 @@
+CREATE OR REPLACE PACKAGE BODY Pkg_Ftp_Consultabn IS
+
+PROCEDURE Pa_ConsultaResumen(varFecha1 IN TBL_RESUMEN_DIA.TX_FECHA_MOV%TYPE, 
+                                varFecha2 IN TBL_RESUMEN_DIA.TX_FECHA_MOV%TYPE, 
+                                varTributo IN TRF_TRIBUTO.ID_TRIBUTO%TYPE, 
+                                RC OUT RefCursor) IS 
+								
+     varFechaInicio DATE;
+	 varFechaFinal DATE;
+	  
+								
+	BEGIN
+	
+	IF NOT varFecha1 IS NULL THEN
+	   varFechaInicio  := TO_DATE(SUBSTR(varFecha1,7,2) || '/' || SUBSTR(varFecha1,5,2) || '/' || SUBSTR(varFecha1,1,4),'dd/mm/yyyy');
+	END IF;
+	
+	IF NOT varFecha2 IS NULL THEN
+	   varFechaFinal  := TO_DATE(SUBSTR(varFecha2,7,2) || '/' || SUBSTR(varFecha2,5,2) || '/' || SUBSTR(varFecha2,1,4),'dd/mm/yyyy');
+	END IF; 
+	
+	OPEN RC FOR 
+	SELECT TBL_RESUMEN_DIA.ID_TRIBUTO AS CodigoAtributo, TRF_TRIBUTO.TX_NOMBRE AS Atributo, TBL_RESUMEN_DIA.TX_FECHA_MOV AS FechaMovimiento, 	  	
+    TBL_RESUMEN_DIA.NU_TOTAL_IMPORTE AS Importe ,TBL_RESUMEN_DIA.NU_TOTAL_ABONO AS Abono
+	FROM TBL_RESUMEN_DIA, TRF_TRIBUTO 
+    WHERE
+	TBL_RESUMEN_DIA.ID_TRIBUTO = TRF_TRIBUTO.ID_TRIBUTO (+) AND 
+	(TO_DATE(SUBSTR(TBL_RESUMEN_DIA.TX_FECHA_MOV,7,2) || '/' || SUBSTR(TBL_RESUMEN_DIA.TX_FECHA_MOV,5,2) || '/' || SUBSTR(TBL_RESUMEN_DIA.TX_FECHA_MOV,1,4),'dd/mm/yyyy') >=  TO_DATE(varFechaInicio,'dd/mm/yyyy') OR varFechaInicio IS NULL) AND 
+	(TO_DATE(SUBSTR(TBL_RESUMEN_DIA.TX_FECHA_MOV,7,2) || '/' || SUBSTR(TBL_RESUMEN_DIA.TX_FECHA_MOV,5,2) || '/' || SUBSTR(TBL_RESUMEN_DIA.TX_FECHA_MOV,1,4),'dd/mm/yyyy') <=  TO_DATE(varFechaFinal,'dd/mm/yyyy') OR varFechaFinal IS NULL) AND 
+	(TBL_RESUMEN_DIA.ID_TRIBUTO = varTributo OR varTributo IS NULL); 
+
+END Pa_ConsultaResumen;  
+
+--*//////////////////////////////////////////////////////////////////////////////////////*--
+
+PROCEDURE Pa_ConsultaProceso(varFecha1 IN TBL_PROCESO.TX_FECHA_PROCESO%TYPE, 
+                             varFecha2 IN TBL_PROCESO.TX_FECHA_PROCESO%TYPE,
+                             RC OUT RefCursor) IS
+							  
+    varFechaInicio DATE;
+	varFechaFinal DATE;
+							
+	BEGIN 
+
+	IF NOT varFecha1 IS NULL THEN
+	   varFechaInicio := TO_DATE(SUBSTR(varFecha1,7,2) || '/' || SUBSTR(varFecha1,5,2) || '/' || SUBSTR(varFecha1,1,4),'dd/mm/yyyy');
+	END IF;
+	
+	IF NOT varFecha2 IS NULL THEN
+	   varFechaFinal  := TO_DATE(SUBSTR(varFecha2,7,2) || '/' || SUBSTR(varFecha2,5,2) || '/' || SUBSTR(varFecha2,1,4),'dd/mm/yyyy');
+	END IF; 

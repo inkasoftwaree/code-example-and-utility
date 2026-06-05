@@ -1,0 +1,159 @@
+﻿@model EleccionModel
+@{
+    ViewBag.Title = Yo.NoEmpresa + " - Registro de Elecciones";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    // (CompraModel, CompraConfigModel, TipoCambioModel) Modelo = (Compra, CompraConfig, TipoCambio);
+
+
+    ContentModel Content = new()
+            {
+                Id = "Eleccion",
+                Title = new()
+                {
+                    TxTitle = "Elecciones",
+                    TxDescription = "Registro de Elecciones"
+                    //BreadCrumbItemList = new List<BreadCrumbItemModel>() {
+                    //    new BreadCrumbItemModel() { Id="CoLocal", TxValue = CompraConfig.CoLocal.Text(), TxTitle = "Local => " + CompraConfig.NoLocal }
+                    //    //new BreadCrumbItemModel() { Id="CoTipoCambio", TxValue = TipoCambio.CoTipoCambio.Text(), TxTitle = "Venta (Tipo Cambio " + TipoCambio.NoMonedaSigla +  " ) del " + TipoCambio.FeTipoCambio.FechaHora() +" => " + TipoCambio.SsTipoCambioVenta + " " + EnuContabilidad.Moneda.Sol.NoMonedaSigla },
+                    //}
+                },
+                //Toolbar = new()
+                //{
+                //    // Filter = new()
+                //}
+
+            };
+    ViewBag.Content = Content;
+}
+<!--begin::Container-->
+
+<div class="card" id="Content@(Content.Id)Container">
+    <div class="card-header border-0 pt-6">
+        <!--begin::Card title-->
+        <div class="card-title">
+            <!--begin::Search-->
+            <div class="d-flex align-items-center position-relative my-1">
+                @(new IconModel(IconType.General.Gen021) { OtherCss = "position-absolute ms-4" }.Get())
+                <input type="text" id="NoInputSearch" name="NoInputSearch" class="form-control  w-250px ps-15" placeholder="Elección" />
+            </div>
+            <!--end::Search-->
+        </div>
+        <!--begin::Card title-->
+        <!--begin::Card toolbar-->
+        <div class="card-toolbar">
+            <button type="button" id="Btn@(Content.Id)Exportar" skin="export" is="mz-button"></button>
+            <button type="button" id="Btn@(Content.Id)Nuevo" accesskey="N" data-codigo='@Html2.Codigo(new {IdEstadoPagina = Enu.EstadoPagina.Nuevo })' skin="new" is="mz-button"></button>
+        </div>
+        <!--end::Card toolbar-->
+    </div>
+    <div id="All@(Content.Id)Container" class="card-body">
+    </div>
+</div>
+
+<!--end::Container-->
+@section scripts {
+    <script type="text/javascript">
+
+        (function (xyz, undefined) {
+            let ctn = new prefijElementStandart("Eleccion");
+            let winEleccion;
+
+            xyz.init = () => {
+                _(ctn.containerY("NoInputSearch")).on("keypress", getAll2);
+                _(ctn.containerY("BtnEleccionNuevo")).on("click", xyz.getById);
+                xyz.getAll();
+            };
+
+            let getAll2 = (data, e) => {
+                let code = e.keyCode || e.which;
+                if (code === 13) {
+                    e.preventDefault();
+                    xyz.getAll();
+                }
+            };
+
+
+            let getParam = param => {
+                let filter = extend(_(ctn.tool).param(), toJson(ctn.breadCrumb), param);
+                filter.NoInputSearch = _(ctn.containerY("NoInputSearch"))[0].value;
+                let data = {};
+                data.Filter = filter;
+                return data;
+            }
+
+            xyz.getAll = param => {
+                let data = getParam(param);
+                getV('Eleccion/Eleccion/GetAll', { d: data }).then(d => {
+                    MzCmd("eleccion",
+                        {
+                            ctn: ctn,
+                            all: "getAll",
+                            view: d,
+                            list: [["state", "updateState"], ["default", "updateDefault"],  ["delete", "delete"], ["edit", "getById"]]
+                        });
+                });
+            };
+
+            xyz.getById = param => {
+                let data = extend(_(ctn.tool).param(), toJson(ctn.breadCrumb), param);
+                getV('Eleccion/Eleccion/GetById', { d: data }).then(d => {
+                    winEleccion = new MzWin(d,
+                        {
+                            id: 'EleccionGetById',
+                            //title: 'Gastos',
+                            //size: mz.sizeModal.xl,
+                            saveButton: {
+                                function: ctn.nameSpace + 'insertAndUpdate'
+                            },
+                            activePlugin: {
+                                formList: ["FrmEleccionGetById"],
+                                validateForm: true
+                            }
+                        });
+                });
+            };
+
+
+
+
+            xyz.insertAndUpdate = () => {
+                if (winEleccion.getValidateForm().valid()) {
+                    let data = toJson("#FrmEleccionGetById");
+                    postV('Eleccion/EleccionApi/' + saveState(data), { d: data, ctn: ctn }).then(item => {
+                        msgExito();
+                        xyz.getById(item);
+                        xyz.getAll();
+                    });
+                }
+            };
+
+            xyz.delete = x => {
+                postV('Eleccion/EleccionApi/Delete', { d: x }).then(item => {
+                    msgExito('Se elimino el registro.');
+                    xyz.getAll();
+                });
+            };
+
+            xyz.updateState = x => {
+                postV('Eleccion/EleccionApi/UpdateState', { d: x }).then(item => {
+                    msgExito();
+                    xyz.getAll();
+                });
+            };
+
+            xyz.updateDefault = x => {
+                postV('Eleccion/EleccionApi/UpdateDefault', { d: x }).then(item => {
+                    msgExito();
+                    xyz.getAll();
+                });
+            };
+
+
+
+        }(window.eleccion = window.xyz || {}));
+
+        eleccion.init();
+
+
+    </script>
+}

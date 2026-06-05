@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/WS/ActiveDirectory" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" targetNamespace="http://tempuri.org/WS/ActiveDirectory" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/WS/ActiveDirectory">
+      <s:import namespace="http://www.w3.org/2001/XMLSchema" />
+      <s:element name="Autentificar_x0020_Usuario">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="tx_usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="tx_clave" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Autentificar_x0020_UsuarioResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Autentificar_x0020_UsuarioResult" type="s:unsignedByte" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Encabezado" type="tns:Encabezado" />
+      <s:complexType name="Encabezado">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="usuario" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="clave" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="Devuelve_x0020_un_x0020_usuario_x0020_Solicitado">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="tx_usuario" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Devuelve_x0020_un_x0020_usuario_x0020_SolicitadoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Devuelve_x0020_un_x0020_usuario_x0020_SolicitadoResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Devuelve_x0020_Todos_x0020_los_x0020_Usuarios">
+        <s:complexType />
+      </s:element>
+      <s:element name="Devuelve_x0020_Todos_x0020_los_x0020_UsuariosResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Devuelve_x0020_Todos_x0020_los_x0020_UsuariosResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Unidades_x0020_Organizacionales">
+        <s:complexType />
+      </s:element>
+      <s:element name="Unidades_x0020_OrganizacionalesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Unidades_x0020_OrganizacionalesResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Grupos">
+        <s:complexType />
+      </s:element>
+      <s:element name="GruposResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GruposResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="Autentificar_x0020_UsuarioSoapIn">
+    <wsdl:part name="parameters" element="tns:Autentificar_x0020_Usuario" />
+  </wsdl:message>
+  <wsdl:message name="Autentificar_x0020_UsuarioSoapOut">
+    <wsdl:part name="parameters" element="tns:Autentificar_x0020_UsuarioResponse" />
+  </wsdl:message>
+  <wsdl:message name="Autentificar_x0020_UsuarioEncabezado">
+    <wsdl:part name="Encabezado" element="tns:Encabezado" />
+  </wsdl:message>
+  <wsdl:message name="Devuelve_x0020_un_x0020_usuario_x0020_SolicitadoSoapIn">
+    <wsdl:part name="parameters" element="tns:Devuelve_x0020_un_x0020_usuario_x0020_Solicitado" />
+  </wsdl:message>
+  <wsdl:message name="Devuelve_x0020_un_x0020_usuario_x0020_SolicitadoSoapOut">
+    <wsdl:part name="parameters" element="tns:Devuelve_x0020_un_x0020_usuario_x0020_SolicitadoResponse" />
+  </wsdl:message>
+  <wsdl:message name="Devuelve_x0020_un_x0020_usuario_x0020_SolicitadoEncabezado">
+    <wsdl:part name="Encabezado" element="tns:Encabezado" />
+  </wsdl:message>
+  <wsdl:message name="Devuelve_x0020_Todos_x0020_los_x0020_UsuariosSoapIn">
+    <wsdl:part name="parameters" element="tns:Devuelve_x0020_Todos_x0020_los_x0020_Usuarios" />
+  </wsdl:message>
+  <wsdl:message name="Devuelve_x0020_Todos_x0020_los_x0020_UsuariosSoapOut">
+    <wsdl:part name="parameters" element="tns:Devuelve_x0020_Todos_x0020_los_x0020_UsuariosResponse" />
+  </wsdl:message>
+  <wsdl:message name="Devuelve_x0020_Todos_x0020_los_x0020_UsuariosEncabezado">
+    <wsdl:part name="Encabezado" element="tns:Encabezado" />
+  </wsdl:message>
+  <wsdl:message name="Unidades_x0020_OrganizacionalesSoapIn">
+    <wsdl:part name="parameters" element="tns:Unidades_x0020_Organizacionales" />
+  </wsdl:message>
+  <wsdl:message name="Unidades_x0020_OrganizacionalesSoapOut">
+    <wsdl:part name="parameters" element="tns:Unidades_x0020_OrganizacionalesResponse" />
+  </wsdl:message>
+  <wsdl:message name="Unidades_x0020_OrganizacionalesEncabezado">
+    <wsdl:part name="Encabezado" element="tns:Encabezado" />
+  </wsdl:message>
+  <wsdl:message name="GruposSoapIn">
+    <wsdl:part name="parameters" element="tns:Grupos" />
+  </wsdl:message>
+  <wsdl:message name="GruposSoapOut">
+    <wsdl:part name="parameters" element="tns:GruposResponse" />
+  </wsdl:message>
+  <wsdl:message name="GruposEncabezado">
+    <wsdl:part name="Encabezado" element="tns:Encabezado" />
+  </wsdl:message>
+  <wsdl:portType name="ActiveDirectorySoap">
+    <wsdl:operation name="Login">
+      <documentation xmlns="http://schemas.xmlsoap.org/wsdl/">Autentifica elusuario devolviendo 7 resultados en numeros</documentation>
+      <wsdl:input name="Autentificar_x0020_Usuario" message="tns:Autentificar_x0020_UsuarioSoapIn" />
+      <wsdl:output name="Autentificar_x0020_Usuario" message="tns:Autentificar_x0020_UsuarioSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Obtener_Usuario">
+      <documentation xmlns="http://schemas.xmlsoap.org/wsdl/">Devuelve un Usuario con sus grupos y Unidades Organizacionales</documentation>
+      <wsdl:input name="Devuelve_x0020_un_x0020_usuario_x0020_Solicitado" message="tns:Devuelve_x0020_un_x0020_usuario_x0020_SolicitadoSoapIn" />
+      <wsdl:output name="Devuelve_x0020_un_x0020_usuario_x0020_Solicitado" message="tns:Devuelve_x0020_un_x0020_usuario_x0020_SolicitadoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Obtener_Usuarios">
+      <documentation xmlns="http://schemas.xmlsoap.org/wsdl/">Devuelve todos los Usuarios del Active Directory</documentation>
+      <wsdl:input name="Devuelve_x0020_Todos_x0020_los_x0020_Usuarios" message="tns:Devuelve_x0020_Todos_x0020_los_x0020_UsuariosSoapIn" />
+      <wsdl:output name="Devuelve_x0020_Todos_x0020_los_x0020_Usuarios" message="tns:Devuelve_x0020_Todos_x0020_los_x0020_UsuariosSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Obtener_Unidades_Organizacionales">
+      <documentation xmlns="http://schemas.xmlsoap.org/wsdl/">Devuelve todas las Unidades Organizacionales</documentation>
+      <wsdl:input name="Unidades_x0020_Organizacionales" message="tns:Unidades_x0020_OrganizacionalesSoapIn" />
+      <wsdl:output name="Unidades_x0020_Organizacionales" message="tns:Unidades_x0020_OrganizacionalesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Obtener_Grupos">
+      <documentation xmlns="http://schemas.xmlsoap.org/wsdl/">Devuelve todas los Grupos</documentation>
+      <wsdl:input name="Grupos" message="tns:GruposSoapIn" />
+      <wsdl:output name="Grupos" message="tns:GruposSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="ActiveDirectorySoap" type="tns:ActiveDirectorySoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="Login">
+      <soap:operation soapAction="http://tempuri.org/WS/ActiveDirectory/Autentificar Usuario" style="document" />
+      <wsdl:input name="Autentificar_x0020_Usuario">
+        <soap:body use="literal" />
+        <soap:header message="tns:Autentificar_x0020_UsuarioEncabezado" part="Encabezado" use="literal" />
+      </wsdl:input>
+      <wsdl:output name="Autentificar_x0020_Usuario">
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Obtener_Usuario">
+      <soap:operation soapAction="http://tempuri.org/WS/ActiveDirectory/Devuelve un usuario Solicitado" style="document" />
+      <wsdl:input name="Devuelve_x0020_un_x0020_usuario_x0020_Solicitado">
+        <soap:body use="literal" />
+        <soap:header message="tns:Devuelve_x0020_un_x0020_usuario_x0020_SolicitadoEncabezado" part="Encabezado" use="literal" />
+      </wsdl:input>
+      <wsdl:output name="Devuelve_x0020_un_x0020_usuario_x0020_Solicitado">
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Obtener_Usuarios">
+      <soap:operation soapAction="http://tempuri.org/WS/ActiveDirectory/Devuelve Todos los Usuarios" style="document" />
+      <wsdl:input name="Devuelve_x0020_Todos_x0020_los_x0020_Usuarios">
+        <soap:body use="literal" />
+        <soap:header message="tns:Devuelve_x0020_Todos_x0020_los_x0020_UsuariosEncabezado" part="Encabezado" use="literal" />
+      </wsdl:input>
+      <wsdl:output name="Devuelve_x0020_Todos_x0020_los_x0020_Usuarios">
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Obtener_Unidades_Organizacionales">
+      <soap:operation soapAction="http://tempuri.org/WS/ActiveDirectory/Unidades Organizacionales" style="document" />
+      <wsdl:input name="Unidades_x0020_Organizacionales">
+        <soap:body use="literal" />
+        <soap:header message="tns:Unidades_x0020_OrganizacionalesEncabezado" part="Encabezado" use="literal" />
+      </wsdl:input>
+      <wsdl:output name="Unidades_x0020_Organizacionales">
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Obtener_Grupos">
+      <soap:operation soapAction="http://tempuri.org/WS/ActiveDirectory/Grupos" style="document" />
+      <wsdl:input name="Grupos">
+        <soap:body use="literal" />
+        <soap:header message="tns:GruposEncabezado" part="Encabezado" use="literal" />
+      </wsdl:input>
+      <wsdl:output name="Grupos">
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="ActiveDirectory">
+    <wsdl:port name="ActiveDirectorySoap" binding="tns:ActiveDirectorySoap">
+      <soap:address location="http://srvapp3/WSad2/ActiveDirectory.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

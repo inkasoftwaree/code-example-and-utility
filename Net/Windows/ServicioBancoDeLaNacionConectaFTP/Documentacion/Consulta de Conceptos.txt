@@ -1,0 +1,13 @@
+/* Formatted on 2009/02/16 11:24 (Formatter Plus v4.8.6) */
+SELECT tbl_resumen_dia.id_tributo, trf_concepto.tx_nombre AS tx_concepto,
+       trf_tributo.tx_nombre AS tx_tributo, tbl_resumen_dia.tx_fecha_mov,
+       tbl_resumen_dia.nu_total_ingreso, tbl_resumen_dia.nu_total_abono,
+       trf_recaudacion.nu_porcentaje AS tx_procentaje_abono,
+       tbl_resumen_dia.nu_total_cargo, 4 AS tx_porcentaje_cargo,
+       tbl_resumen_dia.nu_total_recurso
+  FROM tbl_resumen_dia LEFT JOIN trf_tributo ON tbl_resumen_dia.id_tributo =
+                                                        trf_tributo.id_tributo
+       LEFT JOIN trf_concepto ON trf_concepto.id_concepto =
+                                                       trf_tributo.id_concepto
+       LEFT JOIN trf_recaudacion ON trf_concepto.id_concepto =
+                                                   trf_recaudacion.id_concepto

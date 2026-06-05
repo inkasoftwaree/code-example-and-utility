@@ -1,0 +1,196 @@
+@model TachaModel
+@{
+    ViewBag.Title = Yo.NoEmpresa + " - Tachas";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ContentModel Content = new()
+            {
+                Id = "Tacha",
+                Title = new() { TxTitle = "Tachas", TxDescription = "Mantenimiento de Tachas" },
+                Toolbar = new()
+                {
+                    Filter = new()
+                }
+            };
+    ViewBag.Content = Content;
+}
+
+@section filterheader {
+    <div class="mb-10">
+        <label for="IDELECCION" class="form-label fw-bold required"> Elección:</label>
+        <div>
+            <select id="IDELECCION" name="IDELECCION" data-mz-name-field="TXELECCION" data-type="int" required class="form-select" asp-items="@ViewBag.EleccionLst">
+                <option value="">.:Seleccionar:.</option>
+            </select>
+        </div>
+    </div>
+}
+
+    <div id="Content@(Content.Id)Container" class="container">
+        <div class="card">
+            <div class="card-header border-0 pt-6">
+                <div class="card-title">
+                    <div class="d-flex align-items-center position-relative my-1">
+                        @(new IconModel(IconType.General.Gen021) { OtherCss = "position-absolute ms-4" }.Get())
+                    <input type="text" id="TxInputSearch" name="TxInputSearch" class="form-control w-250px ps-15" placeholder="Buscar" />
+                </div>
+            </div>
+            <div class="card-toolbar">
+                <div class="d-flex justify-content-end">
+                    <button type="button" id="Btn@(Content.Id)Exportar" skin="export" is="mz-button"></button>
+                    <button type="button" id="Btn@(Content.Id)Nuevo" accesskey="N" data-codigo='@Html2.Codigo(new {CoEstadoPagina = Enu.EstadoPagina.Nuevo })' skin="new" is="mz-button"></button>
+                </div>
+            </div>
+        </div>
+        <div id="All@(Content.Id)Container" class="card-body"></div>
+    </div>
+</div>
+
+@section scripts {
+    <script type="text/javascript">
+
+        (function (xyz, undefined) {
+            let ctn = new prefijElementStandart("Tacha");
+            let winTacha;
+
+            let filter1 = param => {
+                let data = extend(param, toJson(ctn.filterHeader));
+                getV('Eleccion/Tacha/Title', { d: data }).then(d => {
+                    if (nvl(d, null) !== null) {
+                        _(ctn.title).html(d);
+                        xyz.getAll();
+                        _(ctn.container).fadeIn();
+                    } else {
+                        _(ctn.container).fadeOut();
+                    }
+                });
+            };
+
+            let getParam = param => {
+                //ContentTipoHijoFilter2
+                let filter = extend(toJson(ctn.breadCrumb), param);
+                filter.TxInputSearch = _(ctn.containerY("TxInputSearch"))[0].value;
+                //let data = {};
+                //data.Filter = filter;
+                return filter;
+            }
+
+
+            xyz.init = () => {
+                _(ctn.container).hide();
+
+                _(ctn.filterHeaderFilter).on("click", filter1);
+                _(ctn.filterHeaderReset).on("click", () => {
+                    _(ctn.filterHeaderY("IDELECCION"))[0].value = "";
+                    filter1();
+                });
+
+                _(ctn.containerY("TxInputSearch")).on("keypress", getAll2);
+                _(ctn.containerY("BtnTachaNuevo")).on("click", xyz.getById);
+            };
+
+            let getAll2 = (data, e) => {
+                let code = e.keyCode || e.which;
+                if (code === 13) {
+                    e.preventDefault();
+                    xyz.getAll();
+                }
+            };
+
+            xyz.getAll = param => {
+                let data = getParam(param);
+                getV("Eleccion/Tacha/GetAll", { d: data }).then(d => {
+                    MzCmd("tacha",
+                        {
+                            ctn: ctn,
+                            all: "getAll",
+                            view: d,
+                            list: [["state", "updateState"], ["delete", "delete"], ["edit", "getById"]]
+                        });
+                });
+            };
+
+            xyz.getById = param => {
+                let data = extend(toJson(ctn.breadCrumb), param);
+                getV("Eleccion/Tacha/GetById", { d: data }).then(d => {
+                    winTacha = new MzWin(d,
+                        {
+                            id: "TachaGetById",
+                            title: "Tacha",
+                            //size: mz.sizeModal.full,
+                            saveButton: {
+                                function: ctn.nameSpace + "insertAndUpdate"
+                            },
+                            activePlugin: {
+                                formList: ["FrmTachaGetById"],
+                                validateForm: true
+                            }
+                        });
+                    _("#FrmTachaGetById #IDTIPOTACHA").on("change", loadMotivo);
+                    _("#FrmTachaGetById #IDLISTA").on("change", loadCandidato);
+                });
+            };
+
+            xyz.insertAndUpdate = () => {
+                if (winTacha.getValidateForm().valid()) {
+                    let data = toJson("#FrmTachaGetById");
+                    postV("Eleccion/TachaApi/" + saveState(data), { d: data, ctn: ctn }).then(item => {
+                        msgExito();
+                        xyz.getById(item);
+                        xyz.getAll();
+                    });
+                }
+            };
+
+            xyz.delete = x => {
+                postV("Eleccion/TachaApi/Delete", { d: x }).then(item => {
+                    msgExito("Se elimino el registro.");
+                    xyz.getAll();
+                });
+            };
+
+            xyz.updateState = x => {
+                postV("Eleccion/TachaApi/UpdateState", { d: x }).then(item => {
+                    msgExito();
+                    xyz.getAll();
+                });
+            };
+
+
+            let loadCandidato = () => {                
+                let IDCANDIDATO = _("#FrmTachaGetById #IDCANDIDATO").html("<option value=''>.:Seleccionar:.</option>")[0];
+                let data = toJson(ctn.breadCrumb);
+                data.IDLISTA = toInt(_("#FrmTachaGetById #IDLISTA")[0].value);
+                getV("Eleccion/CandidatoApi/GetAllActive", { d: data, responseType: mz.ajax.responseType.json }).then(result => {
+                    result.forEach(item => {
+                        IDCANDIDATO.appendChild(new Option(trim(item.TXNOMBRE) + " " + trim(item.TXAPELLIDOP) + " " + trim(item.TXAPELLIDOM), item.IDCANDIDATO));
+                    });
+                });
+            };
+
+
+            let loadMotivo = () => {
+                let IDTIPOTACHA = toInt(_("#FrmTachaGetById #IDTIPOTACHA")[0].value);
+                let DivCandidato = _("#FrmTachaGetById #DivCandidato")[0];
+                let IDMOTIVO = _("#FrmTachaGetById #IDMOTIVO").html("<option value=''>.:Seleccionar:.</option>")[0];
+                let data = toJson(ctn.breadCrumb);
+                if (IDTIPOTACHA == 1) {
+                    data.IDGRUPO = mz.tipo.motivoTachaLista;
+                    _(DivCandidato).hide();
+                } else {
+                    data.IDGRUPO = mz.tipo.motivoTachaCandidato;
+                    _(DivCandidato).show();
+                }
+                getV("Maestro/TipoApi/GetAllActive", { d: data, responseType: mz.ajax.responseType.json }).then(result => {
+                    result.forEach(item => {
+                        IDMOTIVO.appendChild(new Option(item.TXTIPO, item.IDTIPO));
+                    });
+                });
+            };
+
+
+        }(window.tacha = window.xyz || {}));
+
+        tacha.init();
+
+    </script>
+}
